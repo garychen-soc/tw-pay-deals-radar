@@ -63,7 +63,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "e401996a98baaea7",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -88,7 +88,7 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "0f1e880c0622372c",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -236,7 +236,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b739223c6ab3558c",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -366,7 +366,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b8d2050c88fd4b7a",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -391,7 +391,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "b369c901374a3bbd",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -518,7 +518,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "43c370d20c1b0464",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -543,92 +543,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "cbb7bd3605af8155",
-  "observed_at": "2026-11-29T09:06:11+08:00",
-  "stale": false
- },
- {
-  "id": "ipassmoney-105acb73cd",
-  "provider_id": "ipassmoney",
-  "provider_name": "一卡通 iPASS MONEY",
-  "title": "微風集團【 TWQR 感恩回饋加碼】活動辦法",
-  "aliases": [],
-  "url": "https://www.i-pass.com.tw/Preferential/Detail/GM2DIOAH3B7WI64lO4bY",
-  "period_start": "2026-11-12",
-  "period_end": "2026-11-29",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "請下載「微風積點禮遇會員」，完成指定交易後，系統將自動發送電子酬賓券至會員的手機中。",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額最高 150 萬元，贈完為止。",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 500.0,
-      "unit": "元",
-      "quote": "微風電子酬賓券 500 元"
-     },
-     {
-      "kind": "coupon",
-      "value": 300.0,
-      "unit": "元",
-      "quote": "微風電子酬賓券 300 元"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 5000,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆滿 5,000 元"
-     },
-     {
-      "amount": 3000,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆滿 3,000 元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 5,
-      "unit": "份",
-      "per": "txn",
-      "quote": "每筆交易回饋上限 5 份"
-     },
-     {
-      "amount": 5,
-      "unit": "份",
-      "per": "day",
-      "quote": "每位微風會員每日限參加乙次，每次累計上限 5 份。"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "微風廣場、微風信義、微風南山、微風松高、微風南京受理「iPASS MONEY」及「台灣Pay」交易之櫃位",
-    "how": "使用「iPASS MONEY」、「台灣Pay」(透過參與金融機構「行動銀行APP」或「台灣行動支付APP」)至活動地點消費，出示付款條碼(即被掃交易，限金融卡/帳戶)進行支付之用戶",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額最高 150 萬元，贈完為止。",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
-  "review": [],
-  "content_hash": "2b672d380ffc8eb2",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -697,7 +612,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "cc065afbfa989a20",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -806,7 +721,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "79750ad562c5d187",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -877,7 +792,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "05fe729871eaf25e",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -902,7 +817,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4cc21dff0966b6de",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -1018,7 +933,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "8f5dfec97e6186a1",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -1140,7 +1055,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "da553799c09c896e",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -1209,7 +1124,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "26224a0412c5e0d9",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -1295,7 +1210,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "71c64b97a7ad0345",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -1404,7 +1319,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b0e39c46e3e95916",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -1471,7 +1386,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "89f288eb37c94f4b",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -1554,7 +1469,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "9fb55abe62ecc16d",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -1956,7 +1871,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "91a01dbcc267c71a",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2072,7 +1987,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b90a12081f01b5f5",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2143,7 +2058,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "e98c96abd0760c09",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2303,7 +2218,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "31adcf3bb31e8022",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2381,7 +2296,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "38174ada9b612f2a",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2508,7 +2423,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "16eb53e344db51af",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2544,7 +2459,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "c070cf2db0697e31",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2569,7 +2484,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "1ae47bf74f776ee0",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2636,7 +2551,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "d938c85688c394c1",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2750,7 +2665,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "3b34222eaa6433ce",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2880,7 +2795,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "2edb6dd264d0073a",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -2947,7 +2862,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "71787dd62bd20f3d",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3065,7 +2980,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "cdd85374e17871d4",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3143,7 +3058,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "777784f6d5a1c1c4",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3168,7 +3083,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "b2a18ddddcaf0c2d",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3337,7 +3252,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "43f3e99343c857f0",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3410,7 +3325,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "eef65a3256ec0e01",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3494,7 +3409,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "dfcef520e45d364a",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3583,7 +3498,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "15ba49ff40bf41cc",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3608,7 +3523,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "3c5bb52a59a3f9a4",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3644,7 +3559,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "7c6dd74368ea108a",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3747,7 +3662,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b86bef0e0af8a161",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3809,7 +3724,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "096edfc4971ffcaa",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  },
  {
@@ -3834,7 +3749,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "8ba01e8feb247e8d",
-  "observed_at": "2026-11-29T09:06:11+08:00",
+  "observed_at": "2026-11-30T08:52:56+08:00",
   "stale": false
  }
 ]
