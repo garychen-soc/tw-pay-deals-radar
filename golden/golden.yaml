@@ -448,63 +448,6 @@
   - 須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點。
   - 綁定王道簽帳金融卡新卡消費最高享600元回饋
   note: 須同意加入一卡通綠點計畫才有回饋→required。總回饋1,000萬點/25萬點為總預算不入caps。額滿為條件句(如遇提前額滿)，無已發生聲明。
-- id: ipassmoney-03
-  provider: ipassmoney
-  url: https://www.i-pass.com.tw/Preferential/Detail/GM2DAOALJHZ7V64k0dNf
-  title: 【樂天銀行】iPASS MONEY 連接樂天銀行新戶，享一卡通綠點 800 點回饋
-  content_hash: cc065afbfa989a20
-  is_offer: 'yes'
-  registration: required
-  rewards:
-  - unit: 點
-    value: 800
-  min_spend:
-  - amount: 3
-    unit: 筆
-  caps:
-  - amount: 1
-    unit: 次
-  sold_out: []
-  quotes:
-  - 於活動期間輸入推薦序號「IPASS」首次成功開立樂天國際銀行帳戶，並於開戶次月 10 號前使用 iPASS MONEY 成功付款 3 筆，回饋一卡通綠點 800 點，每名新戶限回饋 1 次（回饋名額無上限
-  - 須先同意加入一卡通綠點計畫後，方可開始累積及獲得一卡通綠點。
-  note: 輸入推薦序號+加入綠點計畫。caps 取『每名新戶限回饋1次』=1次。
-- id: ipassmoney-04
-  provider: ipassmoney
-  url: https://www.i-pass.com.tw/Preferential/Detail/GM2DCNIY373GB64XdhwG
-  title: 【高雄巨蛋智慧杆】登錄活動-捷運巨蛋站進出站筆筆交易享 5 點回饋並加碼領最高 100 回饋
-  content_hash: 31adcf3bb31e8022
-  is_offer: 'yes'
-  registration: required
-  rewards:
-  - unit: 元
-    value: 50
-  - unit: 點
-    value: 50
-  - unit: 點
-    value: 5
-  - unit: 點
-    value: 20
-  min_spend:
-  - amount: 100
-    unit: 元
-  caps:
-  - amount: 1
-    unit: 份
-  - amount: 1
-    unit: 次
-  - amount: 200
-    unit: 點
-  sold_out:
-  - scope_start: null
-    scope_end: null
-    quote: 活動二:前一千名登錄者加贈一卡通綠點 50 點 [本活動回饋上限已於 2026/10/8 16:00 額滿]
-  quotes:
-  - '活動期間內於高雄巨蛋智慧杆觀看一卡通 TWQR 影片，並掃描影片中 QR Code 完成活動登錄，享以下回饋:'
-  - 活動期間每人限領 1 份，總限量 2,000 份
-  - 每人限領 1 次，限前 1,000 名登錄者
-  - 每人每月回饋上限 200 點，活動總限量 10 萬點
-  note: 額滿聲明僅涵蓋活動二(前1000名加贈50點)，其餘活動一/三未額滿；scope 依整個『活動二』記 null/null。總限量2,000份/1,000名/10萬點不入caps。
 - id: ipassmoney-05
   is_offer: true
   registration: required
@@ -634,45 +577,56 @@
   url: https://www.i-pass.com.tw/Preferential/Detail/GM2DGNQMTS7KZ64g6ApJ
   title: '[活動回饋人數上限已於 2026/11/18 08:30 額滿 ]【 TWQR 掃碼繳稅】用 iPASS MONEY APP 繳地價稅即贈 50 元數位券'
   content_hash: 71c64b97a7ad0345
-- id: jkopay-01
+- id: ipassmoney-11
   is_offer: true
-  registration: required
+  registration: unknown
   rewards:
-  - unit: '%'
-    value: 10
   - unit: 元
-    value: 30
-  - unit: 元
-    value: 70
-  - unit: 元
-    value: 5000
-  - unit: '%'
-    value: 2.5
-  - unit: '%'
-    value: 1
-  - unit: '%'
-    value: 3
+    value: 600
   min_spend:
-  - amount: 1000
-    unit: 元
-  - amount: 2000
-    unit: 元
+  - amount: 3
+    unit: 筆
   caps:
-  - amount: 150
-    unit: 元
   - amount: 1
     unit: 次
   sold_out: []
   quotes:
-  - 單筆消費不限金額即可享有 10% 折抵，每人每券折抵上限 $150 元
-  - 獎勵需「手動領取」，每門檻均須領取 1 次，每人每獎勵限領 1 次。
-  - 若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！
-  - 首次於 Apple 帳號綁定街口支付 App，即可獲得當月抽獎資格。次月將抽出 10 名中獎者，每名可獲得街口幣 $5,000。
-  note: 2026-11-30 換新（整筆重標）。滿額獎勵須『手動領取』、華南帳戶須於活動頁登記→required。Apple 服務10%折抵記%（華南10%與其同值只記一次）；滿$1,000/$2,000領$30/$70街口幣（名額2,500/400為總量不記）；首綁抽獎$5,000記元，名單中$6,666/$7,777為過往得獎名單不記。街利存2.5%、豬富卡1%、台新@GoGo 3%為頁面列出之回饋。100%全額折抵街口幣、免1.5%海外手續費非回饋不記。『若無法領取則表示已額滿』為條件句，無已額滿聲明。
-  provider: jkopay
-  url: https://mkt.jkopay.com/zh-TW/campaign/appleservice
-  title: 用街口支付，Apple 服務輕鬆付！
-  content_hash: 75d5c2662ac692bb
+  - 享 iPASS MONEY 儲值金 600 元回饋（每一位一卡通 iPASS MONEY 會員限回饋乙次）
+  - 不限金額滿 3 筆
+  note: 2026-12-01 換新。新戶經指定連結開立王道帳戶＋核卡後30天內刷滿3筆享600元儲值金，每會員限1次→caps 1次。開戶是否算『登錄』原文未寫明（無輸入代碼／報名按鈕以外動作）→unknown。『仍可享有』的王道利率／12.8%現金回饋屬銀行另案優惠，不記。限前830名、『額滿將於官網公告』為條件句，無已額滿聲明。
+  provider: ipassmoney
+  url: https://www.i-pass.com.tw/Preferential/Detail/GMZDONI3CBS27642MKg1
+  title: 【王道銀行】指定連結開立王道帳戶，並符合條件享 600 元回饋
+  content_hash: 89f288eb37c94f4b
+- id: ipassmoney-12
+  is_offer: true
+  registration: required
+  rewards:
+  - unit: other
+    value: null
+  - unit: 點
+    value: 8888
+  - unit: 點
+    value: 888
+  - unit: 點
+    value: 666
+  - unit: 點
+    value: 168
+  min_spend: []
+  caps:
+  - amount: 1
+    unit: 次
+  sold_out: []
+  quotes:
+  - 完成 email 綁定之用戶，即可獲得抽獎機會
+  - 須同意加入一卡通綠點始符合抽獎資格
+  - 每人限中獎 1 次
+  - 一卡通綠點 8,888 點
+  note: 2026-12-01 換新。須綁定email並同意加入一卡通綠點計畫→required。獎項iPhone記other／null、綠點4種。caps＝每人限中獎1次；抽獎機會次數（綁定1次、消費每100元1次）不是每人上限不記。消費每滿100元加碼抽獎為『機會換算』非參加門檻，min_spend不記。
+  provider: ipassmoney
+  url: https://www.i-pass.com.tw/Preferential/Detail/GM2DIOIJDCCU464arnIM
+  title: 【資安大升級】綁定 email 多一道防護，再抽 iPhone 18 Pro 及一卡通綠點 8888 點！
+  content_hash: 9fb55abe62ecc16d
 - id: jkopay-02
   provider: jkopay
   url: https://mkt.jkopay.com/zh-TW/campaign/jkodrink
@@ -712,49 +666,6 @@
   - （每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
   - 活動期間內「首次註冊」街口支付，完成「實名認證或身份認證」，並綁定支付工具後，即可領取專屬$50街口券。
   note: 標題稱最高40%但內文無40%，不記；週回饋金額$6,900為總預算非caps；額滿皆條件句。1次 caps 為「每人每週限回饋一次」。
-- id: jkopay-03
-  is_offer: true
-  registration: required
-  rewards:
-  - unit: '%'
-    value: 2
-  - unit: '%'
-    value: 10
-  - unit: '%'
-    value: 0.15
-  - unit: '%'
-    value: 3
-  - unit: 元
-    value: 50
-  - unit: other
-    value: null
-  min_spend:
-  - amount: 1000
-    unit: 元
-  caps:
-  - amount: 20
-    unit: 元
-  - amount: 30
-    unit: 元
-  - amount: 200
-    unit: 元
-  - amount: 1
-    unit: 次
-  sold_out: []
-  quotes:
-  - 所有付款工具合併計算，每人限領一次
-  - 當月於街口 APP「繳費專區」，繳費滿 $1,000，享 2% 回饋（每月每人上限一張 $20 街口券），本回饋需「手動領取」。
-  - 當月於活動頁面登記後，於街口支付 App 繳費專區，使用華南銀行帳戶繳費付款，享 10% 街口幣回饋，單筆最高上限$30，每人每月上限$200。
-  - 若綁定台新街口豬富卡，於指定繳費項目付款，享 0.15% 街口幣回饋無上限
-  - 享繳費通路筆筆 3% 回饋，每人回饋上限 $200 街口幣回饋
-  - 首次註冊」街口支付，並完成「實名認證或身份認證」後，即可領取並使用專屬 $50 街口券
-  - 綁定街口支付 APP，並設定自動代扣款成功，可享最高 6 折優惠！
-  note: 2026-11-23 換新。2%需『手動領取』、華南10%需『活動頁面登記』→任一子活動需要即 required。rewards：2%街口券、華南10%街口幣、豬富卡0.15%、街利存新戶3%、新戶$50券，other＝停車最高6折＋尊爵會員手續費抵用券。『最高12%』『最高2.15%』為加總，不記。caps：2%每月每人上限一張$20券、華南單筆最高$30、每人每月上限$200（街利存每人上限$200同值，只記一次）；score
-    對照後更正：補『每人限領一次』＝1 次（2%活動每月每人上限一張券），比照11-06仲裁『限各回饋一次』納入 caps。每月限量55,000名為總名額不入caps；『若無法領取則表示已額滿（先領先贏）』是條件句，sold_out 不記。min_spend 只記繳費滿$1,000（2%）。
-  provider: jkopay
-  url: https://mkt.jkopay.com/zh-TW/campaign/jkopayebill
-  title: 地價稅開徵囉！
-  content_hash: 8548c13e814b8509
 - id: jkopay-04
   provider: jkopay
   url: https://mkt.jkopay.com/zh-TW/campaign/mcdonalds
@@ -798,6 +709,98 @@
   - 當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋！（每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
   - 活動期間內，「首次註冊」街口支付，完成「實名認證或身份認證」，並綁定支付工具後，即可領取專屬$50街口券。
   note: 會員日子活動需登記→required。每日限量為總名額非caps；條款另有「每人每週限回饋一次」與每天一次並存，caps 的 1 次為每天一次；額滿皆條件句。
+- id: jkopay-05
+  is_offer: true
+  registration: required
+  rewards:
+  - unit: '%'
+    value: 8
+  - unit: 元
+    value: 100
+  - unit: 元
+    value: 150
+  - unit: '%'
+    value: 10
+  - unit: '%'
+    value: 2.5
+  - unit: '%'
+    value: 1
+  - unit: '%'
+    value: 30
+  - unit: 元
+    value: 50
+  min_spend:
+  - amount: 1000
+    unit: 元
+  - amount: 1500
+    unit: 元
+  - amount: 3000
+    unit: 元
+  - amount: 100
+    unit: 元
+  caps:
+  - amount: 200
+    unit: 元
+  - amount: 1
+    unit: 次
+  - amount: 250
+    unit: 元
+  - amount: 50
+    unit: 元
+  sold_out: []
+  quotes:
+  - 單筆實際支付金額滿 $1,000 享 8% 即時回饋，最高可回饋 $200 街口幣
+  - 每人每週限回饋一次
+  - 需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋
+  - 單日最高累積共可領取 $250 街口幣
+  - 每人最高拿 $50 街口幣
+  note: 2026-12-01 換新（整筆重標）。8%須先登記、滿額獎勵須手動領取→required。rewards：酷澎8%、滿$1,500送$100／滿$3,000送$150街口幣、華南10%、街利存2.5%、豬富卡／街口帳戶1%（只記一次）、會員日30%、新戶$50券。caps：單筆最高$200、每人每週1次、單日最高累積$250、會員日每人最高$50。每週回饋金額$80,000／每週205名／145名為總量不記。『額滿將於活動頁公告』『若無法領獎則表示已額滿』是條件句，無已額滿聲明。
+  provider: jkopay
+  url: https://mkt.jkopay.com/zh-TW/campaign/coupang
+  title: 酷澎週四品牌日
+  content_hash: 57cc105a39f9796d
+- id: jkopay-06
+  is_offer: true
+  registration: required
+  rewards:
+  - unit: '%'
+    value: 8
+  - unit: 元
+    value: 20
+  - unit: '%'
+    value: 10
+  - unit: '%'
+    value: 2.5
+  - unit: '%'
+    value: 1
+  - unit: '%'
+    value: 30
+  - unit: 元
+    value: 50
+  min_spend:
+  - amount: 600
+    unit: 元
+  - amount: 1000
+    unit: 元
+  - amount: 100
+    unit: 元
+  caps:
+  - amount: 50
+    unit: 元
+  - amount: 1
+    unit: 次
+  sold_out: []
+  quotes:
+  - 單筆消費滿 $600 享 8% 優惠，最高可折抵 $50
+  - 每人每券限使用一次
+  - 需先至「街口支付」活動頁領券，付款時才得以折券
+  - 單筆消費滿$1,000之消費門檻 即可獲得 「萬家福、樂家康 $20 折抵券」 一張
+  - 每人最高拿 $50 街口幣
+  note: 2026-12-01 換新（整筆重標）。8%券須先領券→required。rewards：8%券、$20折抵券、華南10%、街利存2.5%、豬富卡／街口帳戶1%（只記一次）、會員日30%、新戶$50券。caps：最高折抵$50（會員日每人最高$50同值只記一次）、每人每券限使用一次=1次。每週860名、每券4500名為總量不記。『如街口券名額尚未額滿』為條件句，無已額滿聲明。
+  provider: jkopay
+  url: https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza
+  title: 週日去萬家福、樂家康最划算！
+  content_hash: d73c467575edfe64
 - id: opay-01
   provider: opay
   url: https://www.opay.tw/Announcement/DetailAnnouncement?nID=2334
