@@ -1,0 +1,262 @@
+{
+ "key": "feaf60901fda2029cb56adfe",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-02T04:57:36+00:00",
+ "title": "Pi 拍錢包🎉11-12月指定通路🛒單筆滿額最高贈611 P幣",
+ "duration_ms": 12484,
+ "cost_usd": 0.0653416,
+ "usage": {
+  "input": 2,
+  "output": 2245,
+  "cache_creation": 10548,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆實付滿 6,000 元 (含) 以上贈 311 P幣"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "本活動需登錄，活動期間僅需登錄 1 次即可參加每月加碼活動，自登錄當月始計算每月消費金額，不溯及既往"
+  },
+  "subs": [
+   {
+    "name": "🔥活動一:露天市集、東森購物、智冠MyCard 單筆實付滿 6,000 元贈 311 P幣",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 311,
+      "unit": "點",
+      "quote": "單筆實付滿 6,000 元 (含) 以上贈 311 P幣"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 6000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆實付滿 6,000 元 (含) 以上贈 311 P幣"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 311,
+      "unit": "點",
+      "per": "month",
+      "quote": "活動一每人每月僅給點一次，上限 311 P幣"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定通路「露天市集」、「東森購物」、「智冠 MyCard」",
+    "how": "持 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡",
+    "limited": {
+     "value": "yes",
+     "quote": "活動一回饋總預算 124,400 元，11 月及 12 月各 62,200 元為限，額滿為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "活動一回饋總預算 124,400 元，11 月及 12 月各 62,200 元為限"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "🔥活動二:比比昂、神腦數位、全國電子 單筆實付滿 12,000 元贈 611 P幣",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 611,
+      "unit": "點",
+      "quote": "單筆實付滿 12,000 元 (含) 以上贈 611 P幣"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 12000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆實付滿 12,000 元 (含) 以上贈 611 P幣"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 611,
+      "unit": "點",
+      "per": "month",
+      "quote": "活動二每人每月僅給點一次，上限 611 P幣"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定通路「比比昂」、「神腦數位」、「全國電子」",
+    "how": "持 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡",
+    "limited": {
+     "value": "yes",
+     "quote": "活動二回饋總預算 366,600 元，11 月及 12 月各 183,300 元為限，額滿為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "活動二回饋總預算 366,600 元，11 月及 12 月各 183,300 元為限"
+    },
+    "sold_out": [
+     {
+      "quote": "11月活動二已於11/23 下午15:50額滿",
+      "scope_label": "11月",
+      "scope_start": {
+       "year": 2026,
+       "month": 11,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "scope_end": {
+       "year": 2026,
+       "month": 11,
+       "day": 30,
+       "hour": null,
+       "minute": null
+      }
+     }
+    ],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "🌟綁定玉山 Pi 拍錢包信用卡支付，單筆滿 499 元登錄享最高 5% P幣回饋 (需登錄)",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5,
+      "unit": "%",
+      "quote": "登錄享最高 5% P幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 499,
+      "unit": "元",
+      "per": "txn",
+      "quote": "於 Pi 拍錢包通路一般消費單筆滿 499 元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 300,
+      "unit": "點",
+      "per": "month",
+      "quote": "每月每歸戶上限 300 P幣"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "於 Pi 拍錢包通路一般消費單筆滿 499 元",
+    "how": "活動期間持玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包 APP",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "once",
+     "quote": "活動期間僅需登錄 1 次即可參加每月加碼活動"
+    },
+    "order": {
+     "value": "retroactive_ok",
+     "quote": "自登錄當月始計算每月消費金額，不溯及既往"
+    }
+   },
+   {
+    "name": "☝️持玉山 Pi 拍錢包信用卡消費累積滿額享加碼回饋，最高回饋 3,000 P幣 (需登錄)",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 0.8,
+      "unit": "%",
+      "quote": "累積滿 10,000 元，享加碼 0.8% P幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 2,
+      "unit": "%",
+      "quote": "累積滿 30,000 元，享加碼 2% P幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 10000,
+      "unit": "元",
+      "per": "month",
+      "quote": "門檻 1:累積滿 10,000 元"
+     },
+     {
+      "amount": 30000,
+      "unit": "元",
+      "per": "month",
+      "quote": "門檻 2:累積滿 30,000 元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3000,
+      "unit": "點",
+      "per": "month",
+      "quote": "每月每歸戶最高回饋 3,000 P幣"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "使用玉山 Pi 拍錢包信用卡消費 (含綁定 Pi 拍錢包支付)，正卡人完成活動登錄",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "once",
+     "quote": "2026/2/28~2026/8/31 已登錄者，無須再次登錄。"
+    },
+    "order": {
+     "value": "retroactive_ok",
+     "quote": "自登錄當月始計算當月國內一般消費累積金額，不溯及既往"
+    }
+   }
+  ]
+ }
+}

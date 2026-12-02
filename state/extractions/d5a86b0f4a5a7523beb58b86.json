@@ -1,0 +1,106 @@
+{
+ "key": "d5a86b0f4a5a7523beb58b86",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-02T04:53:33+00:00",
+ "title": "【爭鮮餐飲集團】輸入指定代碼即可領取 爭鮮優惠券 50 元！",
+ "duration_ms": 5349,
+ "cost_usd": 0.0421936,
+ "usage": {
+  "input": 2,
+  "output": 763,
+  "cache_creation": 8466,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "即可領取爭鮮餐飲集團專屬 50 元優惠券"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "於 iPASS MONEY APP 輸入指定優惠券代碼「到爭鮮吃一波」，即可領取爭鮮餐飲集團專屬 50 元優惠券"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 50,
+      "unit": "元",
+      "quote": "即可於 5 分鐘後使用優惠券兌換儲值金 50 元"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 299,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 299 元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "活動期間每人限領 1 張"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "爭鮮餐飲集團指定門市",
+    "how": "使用 iPASS MONEY APP 開啟「付款碼」",
+    "limited": {
+     "value": "yes",
+     "quote": "活動總領取限量 20,000 張，數量有限領完為止"
+    },
+    "quota": {
+     "seats": 20000,
+     "quote": "活動總領取限量 20,000 張"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "活動期間:2026/12/1 - 2026/12/31",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "活動期間每人限領 1 張"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "本活動採「先領券、後消費」機制。請務必於消費前完成領券"
+    }
+   }
+  ]
+ }
+}

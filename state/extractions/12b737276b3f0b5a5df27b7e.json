@@ -1,0 +1,108 @@
+{
+ "key": "12b737276b3f0b5a5df27b7e",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-02T04:52:55+00:00",
+ "title": "使用乘車碼搭乘桃園捷運最高享10%全點回饋!",
+ "duration_ms": 11597,
+ "cost_usd": 0.0458176,
+ "usage": {
+  "input": 2,
+  "output": 1651,
+  "cache_creation": 7152,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "即最高享10%全點回饋資格(回饋點數以實際支付之車資計算)"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "本活動無需進行活動登錄，惟需使用全支付APP「乘車碼」功能"
+  },
+  "subs": [
+   {
+    "name": "主活動｜活動期間內，使用全支付乘車碼搭乘桃園捷運，最高享10%全點回饋！",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 10,
+      "unit": "%",
+      "quote": "即最高享10%全點回饋資格"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 16,
+      "unit": "點",
+      "per": "week",
+      "quote": "每一全支付帳號每週最高可得16全點"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "本活動為限量回饋，全支付會員皆可參加"
+    },
+    "where": "使用乘車碼搭乘桃園捷運",
+    "how": "選擇全支付帳戶或國泰世華信用卡（不含連結銀行帳戶付款）完成付款",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動每週回饋限量25,000全點，總回饋限量325,000全點，數量有限贈完為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "本活動每週回饋限量25,000全點，總回饋限量325,000全點"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "通勤樂購券活動｜活動期間內，使用全支付乘車碼搭乘並成功扣款，收到樂購券回饋推播後，至適用指定場域消費，最高享5%全點回饋!",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5,
+      "unit": "%",
+      "quote": "最高享5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "no",
+     "quote": "本活動為限量回饋，全支付會員皆可參加"
+    },
+    "where": "至適用指定場域消費",
+    "how": "使用全支付乘車碼搭乘並成功扣款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

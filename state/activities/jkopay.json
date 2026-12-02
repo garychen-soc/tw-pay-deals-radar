@@ -1,5 +1,30 @@
 [
  {
+  "id": "jkopay-03cadafff9",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "RAZER GOLD 年終狂歡",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "category": "",
+  "terms_source": "external",
+  "external_url": "https://gold.razer.com/tw/en/gold/promotions/jkopay26",
+  "is_offer": "unknown",
+  "registration": "unknown",
+  "registration_quote": "",
+  "offers": [],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [
+   "條款在合作方網站，未抽取，請點官方頁確認"
+  ],
+  "content_hash": "589f0cac00a918f5",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
   "id": "jkopay-059e56d7e8",
   "provider_id": "jkopay",
   "provider_name": "街口支付",
@@ -13,23 +38,23 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
+  "registration_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
   "offers": [
    {
-    "name": "指定旅遊、百貨通路消費拿好禮",
+    "name": "PayPay消費拿好禮",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 28500,
-    "quota_quote": "指定百貨通路前28,500名完成任意一筆交易會員可獲得",
+    "quota": 30000,
+    "quota_quote": "每月限量前 30,000 名",
     "review": [],
     "rewards": [
      {
       "kind": "coupon",
-      "value": null,
+      "value": 1.0,
       "unit": "other",
       "quote": "CITY CAFE 特選美式買一送一優惠券乙張。"
      }
@@ -43,12 +68,12 @@
       "quote": "每人每任務每月限獲得乙次"
      }
     ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "旅天下、雄獅旅遊、可樂旅遊各品牌",
-    "how": "使用街口支付",
+    "new_users_only": "no",
+    "new_users_quote": "每月限量前 30,000 名到日本透過 PayPay 用街口支付完成任意一筆交易會員可獲得",
+    "where": "日本店家出現以下兩種標示並使用街口付款",
+    "how": "活動時間內到日本透過 PayPay 使用街口支付完成任意一筆不限金額消費。",
     "limited": "yes",
-    "limited_quote": "先交易先贏，每人每任務每月限獲得乙次",
+    "limited_quote": "每月限量前 30,000 名到日本透過 PayPay 用街口支付完成任意一筆交易會員可獲得",
     "sold_out": []
    },
    {
@@ -60,12 +85,12 @@
     "order": "unknown",
     "order_quote": "",
     "quota": 30000,
-    "quota_quote": "每月限量前 30,000 名完成繳費會員可獲得",
+    "quota_quote": "每月限量前 30,000 名",
     "review": [],
     "rewards": [
      {
       "kind": "coupon",
-      "value": null,
+      "value": 1.0,
       "unit": "other",
       "quote": "CITY CAFE 經典美式買一送一 & 單杯(風味飲品)優惠 49 元優惠券各乙張。"
      }
@@ -79,10 +104,10 @@
       "quote": "每人每任務每月限獲得乙次"
      }
     ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
+    "new_users_only": "no",
+    "new_users_quote": "每月限量前 30,000 名完成繳費會員可獲得",
     "where": "",
-    "how": "活動時間內使用街口支付完成任意一筆不限金額的繳費項目",
+    "how": "活動時間內使用街口支付完成任意一筆不限金額的繳費項目(繳費項目依公告為主)",
     "limited": "yes",
     "limited_quote": "每月限量前 30,000 名完成繳費會員可獲得",
     "sold_out": []
@@ -96,12 +121,12 @@
     "order": "unknown",
     "order_quote": "",
     "quota": 10000,
-    "quota_quote": "每月限量前 10,000 名完成首購會員可獲得",
+    "quota_quote": "每月限量前 10,000 名",
     "review": [],
     "rewards": [
      {
       "kind": "coupon",
-      "value": null,
+      "value": 1.0,
       "unit": "other",
       "quote": "CITY CAFE 經典美式買一送一 & 單杯(風味飲品)優惠 49 元優惠券各乙張。"
      }
@@ -111,7 +136,7 @@
     "new_users_only": "yes",
     "new_users_quote": "未曾使用街口支付完成任一筆交易之會員皆符合資格",
     "where": "",
-    "how": "使用街口支付完成不限金額生涯首購",
+    "how": "活動時間內使用街口支付完成不限金額生涯首購",
     "limited": "yes",
     "limited_quote": "每月限量前 10,000 名完成首購會員可獲得",
     "sold_out": []
@@ -138,7 +163,7 @@
       "kind": "points",
       "value": 3.5,
       "unit": "%",
-      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
+      "quote": "最高享 3.5% 街口幣回饋"
      },
      {
       "kind": "points",
@@ -155,10 +180,10 @@
     ],
     "min_spends": [],
     "caps": [],
-    "new_users_only": "no",
-    "new_users_quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限",
+    "new_users_only": "unknown",
+    "new_users_quote": "",
     "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "how": "若選擇使用「華南銀行帳戶」 付款",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -183,12 +208,12 @@
     "rules": [
      "登記時間:2026/8/1 - 12/5"
     ],
-    "reregister": "each_period",
-    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "reregister": "unknown",
+    "reregister_quote": "",
     "order": "register_before_spend",
     "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
     "quota": null,
-    "quota_quote": "",
+    "quota_quote": "回饋金額有限，先拿先贏",
     "review": [],
     "rewards": [
      {
@@ -210,7 +235,7 @@
      {
       "amount": 50,
       "unit": "元",
-      "per": "month",
+      "per": "unknown",
       "quote": "每人最高拿 $50 街口幣"
      }
     ],
@@ -246,7 +271,7 @@
     "new_users_only": "yes",
     "new_users_quote": "「首次註冊」街口支付",
     "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -255,8 +280,8 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "2ccef62d638c6dee",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "493bddb38a8837d6",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -281,18 +306,18 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4be8f0876616ffd1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
   "id": "jkopay-13a2dcf760",
   "provider_id": "jkopay",
   "provider_name": "街口支付",
-  "title": "2026/11/1 - 11/30 週六百貨日，最高享 30% 優惠",
+  "title": "2026/12/1 - 12/31 週六百貨日，最高享 20% 優惠",
   "aliases": [],
   "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomall2026",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "category": "",
   "terms_source": "official",
   "external_url": "",
@@ -301,10 +326,10 @@
   "registration_quote": "先至本活動頁領券，並於折抵期間至「指定百貨通路」使用街口支付消費付款",
   "offers": [
    {
-    "name": "領街口券｜最高現享 9折",
+    "name": "週六百貨券",
     "slots": [
      {
-      "start": "2026-11-01T00:00:00+08:00",
+      "start": "2026-12-01T00:00:00+08:00",
       "end": null,
       "kind": "opens_at",
       "origin": "rule",
@@ -325,14 +350,14 @@
     "order": "register_before_spend",
     "order_quote": "需先領券，付款時才得以折券。",
     "quota": null,
-    "quota_quote": "數量有限，先折先贏",
+    "quota_quote": "",
     "review": [],
     "rewards": [
      {
       "kind": "discount",
       "value": 9.0,
       "unit": "折",
-      "quote": "單筆消費滿 $2,000 現享 9 折優惠"
+      "quote": "單筆消費滿 $2,000 現享 9 折優惠，最高折抵 $200。"
      }
     ],
     "min_spends": [
@@ -362,66 +387,7 @@
     "where": "指定百貨通路",
     "how": "使用街口支付消費付款",
     "limited": "yes",
-    "limited_quote": "數量有限，先折先贏",
-    "sold_out": []
-   },
-   {
-    "name": "百貨週年慶｜加碼 10% 回饋",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": "2026-11-28T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登記時間:\n2026/11/1 - 11/28",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomall2026"
-      }
-     }
-    ],
-    "rules": [
-     "登記時間:\n2026/11/1 - 11/28"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
-    "quota": null,
-    "quota_quote": "活動採限量名額，額滿將於本活動頁公告",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "享 10% 街口幣即時回饋"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 3000,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆實際支付金額滿 $3,000，享 10% 街口幣即時回饋"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 300,
-      "unit": "元",
-      "per": "unknown",
-      "quote": "每人回饋上限 $300 街口幣"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "實體指定百貨通路",
-    "how": "使用街口支付付款",
-    "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
+    "limited_quote": "數量有限，先折先贏。",
     "sold_out": []
    },
    {
@@ -435,16 +401,22 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "設有總預算上限，若預算使用完畢則將提早結束",
+    "quota_quote": "設有總預算上限，若預算使用完畢則將提早結束。",
     "review": [
      "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
     ],
     "rewards": [
      {
       "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "筆筆消費享 5% 街口幣回饋(小數點後四捨五入)"
+     },
+     {
+      "kind": "points",
       "value": 10.0,
       "unit": "%",
-      "quote": "筆筆享 10% 即時回饋"
+      "quote": "享全通路筆筆 10% 街口幣回饋"
      },
      {
       "kind": "points",
@@ -465,40 +437,25 @@
       "amount": 100,
       "unit": "元",
       "per": "week",
-      "quote": "活動回饋每人每週上限 $100 街口幣"
+      "quote": "每人每週回饋上限 $100 。"
      }
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "指定百貨日合作店家",
-    "how": "使用街口支付綁定「陽信銀行存款帳戶」付款",
+    "where": "「週六百貨主題日」指定店家",
+    "how": "使用街口支付連結「陽信存款帳戶」",
     "limited": "yes",
-    "limited_quote": "設有總預算上限，若預算使用完畢則將提早結束",
+    "limited_quote": "設有總預算上限，若預算使用完畢則將提早結束。",
     "sold_out": []
    },
    {
     "name": "5 號會員日 登記搶 $50 街口幣",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomall2026"
-      }
-     }
-    ],
+    "slots": [],
     "rules": [
-     "登記時間:2026/8/1 - 12/5",
-     "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+     "登記時間:2026/8/1 - 12/5"
     ],
-    "reregister": "each_period",
-    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "reregister": "unknown",
+    "reregister_quote": "",
     "order": "register_before_spend",
     "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
     "quota": null,
@@ -526,7 +483,7 @@
      {
       "amount": 50,
       "unit": "元",
-      "per": "unknown",
+      "per": "campaign",
       "quote": "每人最高拿 $50 街口幣"
      }
     ],
@@ -542,8 +499,8 @@
     "name": "新戶限定｜送$50街口券",
     "slots": [],
     "rules": [],
-    "reregister": "once",
-    "reregister_quote": "「首次註冊」街口支付",
+    "reregister": "unknown",
+    "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
     "quota": null,
@@ -562,7 +519,7 @@
     "new_users_only": "yes",
     "new_users_quote": "「首次註冊」街口支付",
     "where": "指定通路",
-    "how": "",
+    "how": "綁定支付工具",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -571,8 +528,8 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "41e5c39f162c7b56",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "9bb786fb49918f3e",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -594,19 +551,6 @@
    {
     "name": "領8折午餐券",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/1 - 12/31 每月 1 號開放領取當月券",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkolunch"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -664,7 +608,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "指定午餐店家",
-    "how": "於街口支付 App 活動頁領取「週三午餐日 8 折券」",
+    "how": "使用街口支付付款",
     "limited": "yes",
     "limited_quote": "每週限量 700 名，每人每券限使用一次，先折先贏",
     "sold_out": []
@@ -672,19 +616,6 @@
    {
     "name": "尊爵會員限定30%回饋",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/1 - 12/31 每月 1 號開放登記當月回饋",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkolunch"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -714,7 +645,7 @@
       "kind": "points",
       "value": 30.0,
       "unit": "%",
-      "quote": "享 30% 即時回饋，最高可回饋 $50 街口幣"
+      "quote": "單筆實際支付金額滿 $100 享 30% 即時回饋，最高可回饋 $50 街口幣。"
      }
     ],
     "min_spends": [
@@ -742,9 +673,9 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "指定午餐店家",
-    "how": "於街口支付 App 活動頁登記「尊爵會員午餐 30% 回饋」",
+    "how": "使用街口支付付款",
     "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告。",
+    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
     "sold_out": []
    },
    {
@@ -763,13 +694,13 @@
       "kind": "points",
       "value": 10.0,
       "unit": "%",
-      "quote": "享全通路筆筆 10% 街口幣回饋"
+      "quote": "享全通路筆筆 10% 街口幣回饋！"
      },
      {
       "kind": "points",
       "value": 3.5,
       "unit": "%",
-      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋！"
      },
      {
       "kind": "points",
@@ -781,7 +712,7 @@
       "kind": "points",
       "value": 1.0,
       "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
+      "quote": "筆筆享 1% 街口幣回饋無上限！"
      }
     ],
     "min_spends": [],
@@ -789,32 +720,47 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
    },
    {
     "name": "5 號會員日 登記搶 $50 街口幣",
-    "slots": [],
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkolunch"
+      }
+     }
+    ],
     "rules": [
+     "登記時間:2026/8/1 - 12/5",
      "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
     ],
     "reregister": "each_period",
     "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
     "order": "register_before_spend",
-    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
+    "order_quote": "登記搶 $50 街口幣",
     "quota": null,
-    "quota_quote": "",
+    "quota_quote": "回饋金額有限，先拿先贏",
     "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+     "登錄時點 2026/08/01 遠早於活動開始日"
     ],
     "rewards": [
      {
       "kind": "points",
       "value": 30.0,
       "unit": "%",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋！"
      }
     ],
     "min_spends": [
@@ -863,9 +809,9 @@
     "min_spends": [],
     "caps": [],
     "new_users_only": "yes",
-    "new_users_quote": "「首次註冊」街口支付",
+    "new_users_quote": "「首次註冊」街口支付，完成「實名認證或身份認證」",
     "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "how": "綁定支付工具",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -874,8 +820,8 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "6eb209356ab33cc4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "5f1222f43c921791",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -897,19 +843,6 @@
    {
     "name": "週週買酷澎享8%",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/1 - 12/31 每月 1 號開放登記當月回饋",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/coupang"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -966,8 +899,8 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "於「酷澎 APP」使用街口支付付款",
-    "how": "於街口支付 App 活動頁登記「週四酷澎日 8%」",
+    "where": "「酷澎 APP」",
+    "how": "使用街口支付付款",
     "limited": "yes",
     "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
     "sold_out": []
@@ -976,26 +909,26 @@
     "name": "週四限定！滿額就送街口幣",
     "slots": [],
     "rules": [
-     "當週四 00:00 至下週三 23:59"
+     "領取獎勵時間:\n當週四 00:00 至下週三 23:59"
     ],
     "reregister": "each_period",
-    "reregister_quote": "領幣時間:\n當週四 00:00 至下週三 23:59",
+    "reregister_quote": "每門檻限領取一次獎勵",
     "order": "retroactive_ok",
-    "order_quote": "領取時間為 11/5 (四) 累積消費滿額當下至 11/11 (三) 23:59 皆可領取",
-    "quota": 205,
+    "order_quote": "累積消費滿額當下至 11/18 (三) 23:59 皆可領取",
+    "quota": null,
     "quota_quote": "每週 205 名",
     "review": [
      "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
     ],
     "rewards": [
      {
-      "kind": "points",
+      "kind": "cash",
       "value": 100.0,
       "unit": "元",
       "quote": "$100 街口幣"
      },
      {
-      "kind": "points",
+      "kind": "cash",
       "value": 150.0,
       "unit": "元",
       "quote": "$150 街口幣"
@@ -1005,13 +938,13 @@
      {
       "amount": 1500,
       "unit": "元",
-      "per": "day",
+      "per": "week",
       "quote": "$1,500"
      },
      {
       "amount": 3000,
       "unit": "元",
-      "per": "day",
+      "per": "week",
       "quote": "$3,000"
      }
     ],
@@ -1019,44 +952,54 @@
      {
       "amount": 250,
       "unit": "元",
-      "per": "day",
-      "quote": "單日最高累積共可領取 $250 街口幣"
+      "per": "week",
+      "quote": "每週最高累積共可領取 $250 街口幣"
+     },
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "week",
+      "quote": "每門檻限領取一次獎勵"
      }
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "於「酷澎 APP」使用街口付款",
-    "how": "於「酷澎 APP」使用街口付款",
+    "where": "「酷澎 APP」",
+    "how": "使用街口付款",
     "limited": "yes",
-    "limited_quote": "數量有限，先領先贏，領完為止",
+    "limited_quote": "先領先贏，領完為止",
     "sold_out": []
    },
    {
     "name": "指定付款｜最高享10%回饋",
     "slots": [],
-    "rules": [],
+    "rules": [
+     "於活動頁面進行登記"
+    ],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
     "quota": null,
     "quota_quote": "",
-    "review": [],
+    "review": [
+     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
+    ],
     "rewards": [
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 10.0,
       "unit": "%",
       "quote": "享全通路筆筆 10% 街口幣回饋"
      },
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 2.5,
       "unit": "%",
       "quote": "享最高 2.5% 街口幣回饋"
      },
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 1.0,
       "unit": "%",
       "quote": "筆筆享 1% 街口幣回饋無上限"
@@ -1067,7 +1010,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "how": "若選擇使用「華南銀行帳戶」 付款",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -1075,19 +1018,6 @@
    {
     "name": "5 號會員日 登記搶 $50 街口幣",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/coupang"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -1117,10 +1047,10 @@
     ],
     "rewards": [
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 30.0,
       "unit": "%",
-      "quote": "享 30% 街口幣回饋"
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
      }
     ],
     "min_spends": [
@@ -1142,7 +1072,7 @@
     "new_users_only": "no",
     "new_users_quote": "不分會員等級可登記會員日街口幣回饋活動",
     "where": "指定通路",
-    "how": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "how": "",
     "limited": "yes",
     "limited_quote": "回饋金額有限，先拿先贏",
     "sold_out": []
@@ -1180,434 +1110,145 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "57cc105a39f9796d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "17d89ce098829274",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
-  "id": "jkopay-2c20240df2",
+  "id": "jkopay-20730a16a7",
   "provider_id": "jkopay",
   "provider_name": "街口支付",
-  "title": "地價稅開徵囉！",
+  "title": "淘寶 12.12",
   "aliases": [],
-  "url": "https://mkt.jkopay.com/zh-TW/campaign/jkopayebill",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/taobao",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-12",
   "category": "",
   "terms_source": "official",
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "當月消費達檻，即可至街口 APP「首頁」>「繳費」內，點選專區上方圖示進入本活動網頁手動領取街口券。",
+  "registration_quote": "登記時間內於本頁面完成登記，並於每週四 00:00 起至「淘寶」使用「街口帳戶」消費付款",
   "offers": [
    {
-    "name": "立即領 2% 繳費加碼回饋",
+    "name": "每週四至六｜加碼1.5%",
     "slots": [],
     "rules": [
-     "已達成領取資格者，未於活動時間結束前領取街口券，則自動視為放棄活動資格，無法回溯領取。"
+     "登記時間:2026/12/1 00:00 - 1/2 23:59"
     ],
-    "reregister": "each_period",
-    "reregister_quote": "當月消費達檻，即可至街口 APP「首頁」>「繳費」內，點選專區上方圖示進入本活動網頁手動領取街口券。",
-    "order": "retroactive_ok",
-    "order_quote": "當月消費達檻，即可至街口 APP「首頁」>「繳費」內，點選專區上方圖示進入本活動網頁手動領取街口券。",
-    "quota": 55000,
-    "quota_quote": "每月限量 55,000 名",
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "需指定「登記時間」內，先至「街口支付」活動頁進行付款加碼回饋登記；登記確認成功後，於指定「回饋時間」內方可獲得加碼回饋",
+    "quota": null,
+    "quota_quote": "",
     "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：已達成領取資格者，未於活動時間結束前領取街口券，則自動視為放棄活動資格，無法回溯"
+     "規則無法驗證（截止早於開始）：登記時間:2026/12/1 00:00 - 1/2 23:59"
     ],
     "rewards": [
      {
-      "kind": "coupon",
-      "value": 2.0,
+      "kind": "points",
+      "value": 1.5,
       "unit": "%",
-      "quote": "繳費滿 $1,000，享 2% 回饋（每月每人上限一張 $20 街口券）"
+      "quote": "享 1.5% 加碼街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "至「淘寶」使用「街口帳戶」消費付款",
+    "how": "使用「街口帳戶」消費付款",
+    "limited": "yes",
+    "limited_quote": "（數量有限，先享先贏）",
+    "sold_out": []
+   },
+   {
+    "name": "週週限量免手續費",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "other",
+      "value": null,
+      "unit": "other",
+      "quote": "享限量免手續費優惠"
      }
     ],
     "min_spends": [
      {
-      "amount": 1000,
-      "unit": "元",
-      "per": "month",
-      "quote": "當月於街口 APP「繳費專區」，繳費滿 $1,000"
+      "amount": 99,
+      "unit": "other",
+      "per": "txn",
+      "quote": "活動期間結帳滿 ¥99 享限量免手續費優惠"
      }
     ],
     "caps": [
      {
-      "amount": 20,
-      "unit": "元",
-      "per": "month",
-      "quote": "每月每人上限一張 $20 街口券"
-     },
-     {
       "amount": 1,
       "unit": "次",
-      "per": "campaign",
-      "quote": "每人限領一次"
+      "per": "day",
+      "quote": "每人每日限使用一次"
      }
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "街口 APP「繳費專區」",
-    "how": "所有付款工具合併計算",
+    "where": "限「淘寶 App」結帳",
+    "how": "使用街口支付帳戶付款，包含街口帳戶、街利存帳戶、銀行帳戶",
     "limited": "yes",
-    "limited_quote": "每月限量 55,000 名，名額判別依系統「領取」時間為準",
+    "limited_quote": "(名額有限，先用先贏)",
     "sold_out": []
    },
    {
-    "name": "華南銀行回饋",
+    "name": "眾多付款優惠",
     "slots": [],
-    "rules": [
-     "當月於活動頁面登記後，於街口支付 App 繳費專區，使用華南銀行帳戶繳費付款"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "當月於活動頁面登記後，於街口支付 App 繳費專區，使用華南銀行帳戶繳費付款",
-    "order": "register_before_spend",
-    "order_quote": "當月於活動頁面登記後，於街口支付 App 繳費專區，使用華南銀行帳戶繳費付款",
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
     "quota": null,
     "quota_quote": "",
-    "review": [
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
-    ],
+    "review": [],
     "rewards": [
      {
       "kind": "points",
       "value": 10.0,
       "unit": "%",
-      "quote": "享 10% 街口幣回饋，單筆最高上限$30，每人每月上限$200"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 30,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆最高上限$30"
+      "quote": "享全通路筆筆 10% 街口幣回饋"
      },
-     {
-      "amount": 200,
-      "unit": "元",
-      "per": "month",
-      "quote": "每人每月上限$200"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "於街口支付 App 繳費專區",
-    "how": "使用華南銀行帳戶繳費付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "豬富卡街口幣回饋適用項目",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 0.15,
-      "unit": "%",
-      "quote": "享 0.15% 街口幣回饋無上限"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "指定繳費項目",
-    "how": "若綁定台新街口豬富卡，於指定繳費項目付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "街利存新戶繳費加碼3%",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
      {
       "kind": "points",
       "value": 3.0,
       "unit": "%",
-      "quote": "享繳費通路筆筆 3% 回饋，每人回饋上限 $200 街口幣回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
+      "quote": "筆筆消費享最高 3% 街口幣回饋無上限"
+     },
      {
-      "amount": 200,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "每人活動期間上限 $200 街口幣回饋"
-     }
-    ],
-    "new_users_only": "yes",
-    "new_users_quote": "成功新開立Richart帳戶及街利存帳戶者",
-    "where": "繳費通路",
-    "how": "透過街口支付APP指定連結成功新開立Richart帳戶及街利存帳戶者，並首次登入Richart APP",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "街口新戶註冊再送$50券",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
      {
-      "kind": "coupon",
-      "value": 50.0,
-      "unit": "元",
-      "quote": "即可領取並使用專屬 $50 街口券"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "yes",
-    "new_users_quote": "「首次註冊」街口支付",
-    "where": "指定繳費通路（含水費、電費、瓦斯費、電信費等）",
-    "how": "完成「實名認證或身份認證」後",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "台中市路邊智慧停車無紙化",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "discount",
-      "value": 6.0,
-      "unit": "折",
-      "quote": "可享最高 6 折優惠"
+      "kind": "points",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "享最高 1% 街口幣回饋無上限"
      }
     ],
     "min_spends": [],
     "caps": [],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "台中市路邊智慧停車",
-    "how": "綁定街口支付 APP，並設定自動代扣款成功",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
-  "review": [],
-  "content_hash": "8548c13e814b8509",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "jkopay-2d367bbae4",
-  "provider_id": "jkopay",
-  "provider_name": "街口支付",
-  "title": "Trip.com 週二品牌日",
-  "aliases": [],
-  "url": "https://mkt.jkopay.com/zh-TW/campaign/tripcom",
-  "period_start": "2026-10-13",
-  "period_end": "2026-11-30",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "required",
-  "registration_quote": "2026/11/11 - 11/14 於「街口支付 x Trip.com 專屬活動頁」領取當日優惠代碼",
-  "offers": [
-   {
-    "name": "機票一口價 $999",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 55,
-    "quota_quote": "總計 55 組",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "discount",
-      "value": 999.0,
-      "unit": "元",
-      "quote": "機票一口價 $999"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 2,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每人限使用 2 次"
-     }
-    ],
-    "new_users_only": "no",
-    "new_users_quote": "適用對象:Trip.com 會員。",
-    "where": "Trip.com 繁體中文台灣站或 Trip.com App",
-    "how": "限定使用街口支付完成付款並以新台幣結帳",
-    "limited": "yes",
-    "limited_quote": "數量有限，先折先贏",
-    "sold_out": []
-   },
-   {
-    "name": "預訂飯店最高享 21%",
-    "slots": [],
-    "rules": [
-     "2026/11/11 - 11/14 於「街口支付 x Trip.com 專屬活動頁」領取當日優惠代碼"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "領取當日優惠代碼",
-    "order": "register_before_spend",
-    "order_quote": "領取當日優惠代碼，並至「Trip.com 繁體中文台灣站或 Trip.com App」使用「街口支付」付款時輸入指定優惠代碼",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "規則無法驗證（時刻 0 點在引句中找不到）：2026/11/11 - 11/14 於「街口支付 x Trip.com 專屬活"
-    ],
-    "rewards": [
-     {
-      "kind": "percent",
-      "value": 21.0,
-      "unit": "%",
-      "quote": "單筆不限消費金額享 21%，最高可折 $1,600"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 1600,
-      "unit": "元",
-      "per": "txn",
-      "quote": "最高可折 $1,600"
-     },
-     {
-      "amount": 2,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每人限使用 2 次"
-     }
-    ],
-    "new_users_only": "no",
-    "new_users_quote": "用戶須於活動期間透過活動平台登入為會員",
-    "where": "Trip.com 繁體中文台灣站或 Trip.com App",
-    "how": "使用「街口支付」付款時輸入指定優惠代碼",
-    "limited": "yes",
-    "limited_quote": "限量優惠，先結帳先贏",
-    "sold_out": []
-   },
-   {
-    "name": "機票/飯店最高現折 $1,000",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 40,
-    "quota_quote": "每週各 40 名",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "discount",
-      "value": 1000.0,
-      "unit": "元",
-      "quote": "現折 $1,000"
-     },
-     {
-      "kind": "discount",
-      "value": 400.0,
-      "unit": "元",
-      "quote": "現折 $400"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 8000,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿 $8,000"
-     },
-     {
-      "amount": 4000,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿 $4,000"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 3,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每組優惠代碼每人限使用 3 次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "Trip.com 繁體中文台灣站或 Trip.com App",
-    "how": "使用街口支付結帳輸入指定優惠代碼",
-    "limited": "yes",
-    "limited_quote": "每週各 40 名",
-    "sold_out": []
-   },
-   {
-    "name": "Trip.com新戶獨家最高 15%",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 15.0,
-      "unit": "%",
-      "quote": "Trip.com新戶獨家最高 15%"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "yes",
-    "new_users_quote": "Trip.com新戶獨家最高 15%",
     "where": "",
-    "how": "登入 Trip.com App，點選畫面右下角「帳號」，再選擇「歡迎禮包」",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -1620,19 +1261,19 @@
     ],
     "reregister": "unknown",
     "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
+    "order": "unknown",
+    "order_quote": "",
     "quota": null,
-    "quota_quote": "",
+    "quota_quote": "回饋金額有限，先拿先贏",
     "review": [
      "登錄時點 2026/08/01 遠早於活動開始日"
     ],
     "rewards": [
      {
-      "kind": "percent",
+      "kind": "points",
       "value": 30.0,
       "unit": "%",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+      "quote": "享 30% 街口幣回饋"
      }
     ],
     "min_spends": [
@@ -1640,14 +1281,14 @@
       "amount": 100,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿 $100"
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
      }
     ],
     "caps": [
      {
       "amount": 50,
       "unit": "元",
-      "per": "campaign",
+      "per": "unknown",
       "quote": "每人最高拿 $50 街口幣"
      }
     ],
@@ -1660,7 +1301,67 @@
     "sold_out": []
    },
    {
-    "name": "街口新戶註冊 再送$50券",
+    "name": "街口新戶加碼｜最高送 $100 街口券",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "需先領券，消費結帳跳轉至「街口支付」付款頁面時",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50.0,
+      "unit": "元",
+      "quote": "1 張淘寶專屬 $50 街口券"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unknown",
+      "quote": "每人每券限折一次"
+     }
+    ],
+    "new_users_only": "yes",
+    "new_users_quote": "於活動期間內「首次註冊」街口支付",
+    "where": "限「淘寶App」結帳",
+    "how": "輸入推薦碼「JKOTAOBAO」，完成實名認證或身份認證，並綁定支付工具",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [],
+  "content_hash": "a4a941a7c621aef3",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "jkopay-2d367bbae4",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "預訂 Trip.com 用街口",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/tripcom",
+  "period_start": "2026-07-01",
+  "period_end": "2026-12-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
+  "offers": [
+   {
+    "name": "眾多付款優惠｜最高 10%回饋",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -1670,6 +1371,51 @@
     "quota": null,
     "quota_quote": "",
     "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "街口新戶註冊 再送$50券",
+    "slots": [],
+    "rules": [
+     "活動期間內，「首次註冊」街口支付"
+    ],
+    "reregister": "once",
+    "reregister_quote": "「首次註冊」街口支付",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "規則無法驗證（year=2026 在引句中找不到）：活動期間內，「首次註冊」街口支付"
+    ],
     "rewards": [
      {
       "kind": "coupon",
@@ -1682,7 +1428,7 @@
     "caps": [],
     "new_users_only": "yes",
     "new_users_quote": "「首次註冊」街口支付",
-    "where": "指定通路",
+    "where": "於指定通路憑券消費不限金額皆可折抵",
     "how": "完成「實名認證或身份認證」，並綁定支付工具後",
     "limited": "unknown",
     "limited_quote": "",
@@ -1692,15 +1438,15 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "727c0d5969474bc4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "e878d2921b5eef37",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
   "id": "jkopay-2e7b4415b7",
   "provider_id": "jkopay",
   "provider_name": "街口支付",
-  "title": "2026/9/1 - 12/30 週日採買日，最高享 30% 優惠",
+  "title": "2026/9/1 - 12/30 週日採買日，最高享 20% 優惠",
   "aliases": [],
   "url": "https://mkt.jkopay.com/zh-TW/campaign/jkoshopping2026",
   "period_start": "2026-09-01",
@@ -1710,24 +1456,11 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "需先領券，付款時才得以折券。",
+  "registration_quote": "每月初先至街口支付 App 活動頁領券，並於各券折抵期間至「指定通路」使用街口支付消費付款",
   "offers": [
    {
     "name": "領9折採買券",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026 年 10 - 12 月，每月 1 號開放領取當月券",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkoshopping2026"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -1750,14 +1483,14 @@
     "order": "register_before_spend",
     "order_quote": "需先領券，付款時才得以折券。",
     "quota": null,
-    "quota_quote": "數量有限，先折先贏。",
+    "quota_quote": "",
     "review": [],
     "rewards": [
      {
       "kind": "discount",
       "value": 9.0,
       "unit": "折",
-      "quote": "單筆消費滿 $250 享 9 折，最高可折 $25。"
+      "quote": "單筆消費滿 $250 享 9 折"
      }
     ],
     "min_spends": [
@@ -1787,110 +1520,47 @@
     "where": "指定通路",
     "how": "使用街口支付消費付款",
     "limited": "yes",
-    "limited_quote": "數量有限，先折先贏。",
-    "sold_out": []
-   },
-   {
-    "name": "採買登記享10%",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登記時間:2026/11/1 - 11/30",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkoshopping2026"
-      }
-     }
-    ],
-    "rules": [
-     "登記時間:2026/11/1 - 11/30"
-    ],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
-    "quota": null,
-    "quota_quote": "活動採限量名額，額滿將於本活動頁公告。",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "享 10% 街口幣即時回饋"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 600,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆實際支付金額滿 $600"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 60,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "每人回饋上限 $60 街口幣"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "指定採買通路",
-    "how": "於街口支付 App 活動頁登記「秋日加碼10%回饋」",
-    "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告。",
+    "limited_quote": "數量有限，先折先贏",
     "sold_out": []
    },
    {
     "name": "指定付款最高10%回饋",
     "slots": [],
-    "rules": [
-     "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記"
-    ],
+    "rules": [],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "設有總預算上限，若預算使用完畢則活動將提早結束。",
-    "review": [
-     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
-    ],
+    "quota_quote": "設有總預算上限，若預算使用完畢則活動將提早結束",
+    "review": [],
     "rewards": [
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 5.0,
       "unit": "%",
       "quote": "筆筆享 5% 即時回饋"
      },
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 10.0,
       "unit": "%",
       "quote": "享全通路筆筆 10% 街口幣回饋"
      },
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 3.5,
       "unit": "%",
-      "quote": "最高享 3.5% 街口幣回饋"
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
      },
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 2.5,
       "unit": "%",
       "quote": "享最高 2.5% 街口幣回饋"
      },
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 1.0,
       "unit": "%",
       "quote": "筆筆享 1% 街口幣回饋無上限"
@@ -1910,7 +1580,7 @@
     "where": "指定採買日合作店家",
     "how": "使用街口支付綁定「王道銀行簽帳金融卡」付款",
     "limited": "yes",
-    "limited_quote": "設有總預算上限，若預算使用完畢則活動將提早結束。",
+    "limited_quote": "設有總預算上限，若預算使用完畢則活動將提早結束",
     "sold_out": []
    },
    {
@@ -1928,51 +1598,24 @@
        "quote": "登記時間:2026/8/1 - 12/5",
        "url": "https://mkt.jkopay.com/zh-TW/campaign/jkoshopping2026"
       }
-     },
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkoshopping2026"
-      }
-     },
-     {
-      "start": "2026-12-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkoshopping2026"
-      }
      }
     ],
     "rules": [
-     "登記時間:2026/8/1 - 12/5",
-     "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+     "登記時間:2026/8/1 - 12/5"
     ],
     "reregister": "each_period",
     "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
     "order": "register_before_spend",
     "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
     "quota": null,
-    "quota_quote": "回饋金額有限，先拿先贏",
+    "quota_quote": "",
     "review": [],
     "rewards": [
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 30.0,
       "unit": "%",
-      "quote": "享 30% 街口幣回饋"
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
      }
     ],
     "min_spends": [
@@ -2022,8 +1665,8 @@
     "caps": [],
     "new_users_only": "yes",
     "new_users_quote": "「首次註冊」街口支付",
-    "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具",
+    "where": "",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -2032,8 +1675,386 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "1c5f9e75887f14cb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "b2d0e6cbd16b3d0e",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "jkopay-3a9b94abb2",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "街口年末狂歡祭",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/2026endfestival",
+  "period_start": "2026-12-14",
+  "period_end": "2027-01-03",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "登記時間內於街口支付 App 活動頁「完成登記」，並於回饋時間內至「指定合作通路」使用街口支付 APP 消費付款",
+  "offers": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "活動採限量名額，額滿將於本活動頁公告",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": null,
+      "unit": "other",
+      "quote": "即可於活動頁上領取對應街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每人每回饋限領一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定合作店家",
+    "how": "使用街口支付 APP 付款",
+    "limited": "yes",
+    "limited_quote": "街口幣回饋名額有限，且每人每回饋限領一次，先領先贏",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": "2027-01-03T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登記時間:2026/12/1（二）- 2027/1/3（日）",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/2026endfestival"
+      }
+     }
+    ],
+    "rules": [
+     "登記時間:2026/12/1（二）- 2027/1/3（日）"
+    ],
+    "reregister": "once",
+    "reregister_quote": "每人限領一次",
+    "order": "register_before_spend",
+    "order_quote": "登記時間內於街口支付 App 活動頁「完成登記」，並於回饋時間內至「指定合作通路」使用街口支付 APP 消費付款",
+    "quota": null,
+    "quota_quote": "回饋名額有限，每人限領一次，先領先贏",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "即可享 10% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每人限領一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定合作通路",
+    "how": "使用街口支付 APP 消費付款",
+    "limited": "yes",
+    "limited_quote": "回饋名額有限，每人限領一次，先領先贏",
+    "sold_out": []
+   },
+   {
+    "name": "聖誕 8 折券",
+    "slots": [
+     {
+      "start": "2026-12-21T00:00:00+08:00",
+      "end": "2026-12-25T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/21 00:00 - 12/25 23:59",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/2026endfestival"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/21 00:00 - 12/25 23:59"
+    ],
+    "reregister": "once",
+    "reregister_quote": "每人每券限使用一次",
+    "order": "register_before_spend",
+    "order_quote": "於街口支付 App 活動頁領取「年末狂歡聖誕 8 折街口券」，並於指定時間內至「線下通路」使用街口支付付款",
+    "quota": 100,
+    "quota_quote": "限量 100 名",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 225.0,
+      "unit": "元",
+      "quote": "單筆消費滿 $1,225 現折 $225"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1225,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $1,225 現折 $225"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unknown",
+      "quote": "每人每券限使用一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "「線下通路」",
+    "how": "使用街口支付付款",
+    "limited": "yes",
+    "limited_quote": "限量 100 名",
+    "sold_out": []
+   },
+   {
+    "name": "跨年 8 折券",
+    "slots": [
+     {
+      "start": "2026-12-21T00:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/12/21 00:00 - 12/31 23:59",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/2026endfestival"
+      }
+     }
+    ],
+    "rules": [
+     "2026/12/21 00:00 - 12/31 23:59"
+    ],
+    "reregister": "once",
+    "reregister_quote": "每人每券限使用一次",
+    "order": "register_before_spend",
+    "order_quote": "於街口支付 App 活動頁領取「年末狂歡跨年 8 折街口券」，並於指定時間內至「線下通路」使用街口支付付款",
+    "quota": 100,
+    "quota_quote": "限量 100 名",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 225.0,
+      "unit": "元",
+      "quote": "單筆消費滿 $1,225 現折 $225"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1225,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $1,225 現折 $225"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unknown",
+      "quote": "每人每券限使用一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "「線下通路」",
+    "how": "使用街口支付付款",
+    "limited": "yes",
+    "limited_quote": "限量 100 名",
+    "sold_out": []
+   },
+   {
+    "name": "5 號會員日 最高拿 $50 街口幣",
+    "slots": [],
+    "rules": [
+     "登記時間:2026/8/1 - 12/5"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "quota": null,
+    "quota_quote": "回饋金額有限，先拿先贏",
+    "review": [
+     "登錄時點 2026/08/01 遠早於活動開始日"
+    ],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 30.0,
+      "unit": "%",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "unknown",
+      "quote": "每人最高拿 $50 街口幣"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定通路",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "回饋金額有限，先拿先贏",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50.0,
+      "unit": "元",
+      "quote": "即可領取專屬$50街口券"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "yes",
+    "new_users_quote": "「首次註冊」街口支付",
+    "where": "",
+    "how": "並綁定支付工具後",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」 付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [],
+  "content_hash": "64bb04b02df52c18",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "jkopay-3ca2cdc49f",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "7-ELEVEN 用街口",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-06",
+  "category": "",
+  "terms_source": "external",
+  "external_url": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E046",
+  "is_offer": "unknown",
+  "registration": "unknown",
+  "registration_quote": "",
+  "offers": [],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [
+   "條款在合作方網站，未抽取，請點官方頁確認"
+  ],
+  "content_hash": "a0e5ac58cd36b0c1",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2056,19 +2077,6 @@
     "name": "電商精選活動 最高8%",
     "slots": [
      {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/11/1 - 12/31 每月 1 號開放登記當月活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkoecommerce"
-      }
-     },
-     {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
       "kind": "opens_at",
@@ -2090,7 +2098,7 @@
     "order": "register_before_spend",
     "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
     "quota": null,
-    "quota_quote": "活動採限量名額，額滿將於本活動頁公告。",
+    "quota_quote": "活動採限量名額，額滿將於本活動頁公告",
     "review": [],
     "rewards": [
      {
@@ -2110,23 +2118,27 @@
     "caps": [],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "每週四 momo 登記享 8% 回饋",
-    "how": "先登記上方活動，並於「回饋時間」至該登記活動「指定電商平台」使用街口支付單筆消費達指定門檻即享街口幣回饋",
+    "where": "指定電商平台",
+    "how": "街口支付",
     "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告。",
+    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
     "sold_out": []
    },
    {
     "name": "指定付款最高10%回饋",
     "slots": [],
-    "rules": [],
+    "rules": [
+     "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記"
+    ],
     "reregister": "unknown",
     "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
     "quota": null,
-    "quota_quote": "設有總預算上限，若預算使用完畢則活動將提早結束。",
-    "review": [],
+    "quota_quote": "設有總預算上限，若預算使用完畢則活動將提早結束",
+    "review": [
+     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
+    ],
     "rewards": [
      {
       "kind": "percent",
@@ -2150,7 +2162,7 @@
       "kind": "percent",
       "value": 1.0,
       "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
+      "quote": "筆筆享 1% 街口幣回饋無上限！（查看說明）"
      }
     ],
     "min_spends": [],
@@ -2164,26 +2176,41 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "每週四至「momo、PChome、蝦皮購物指定店家、91APP 合作品牌」",
+    "where": "momo、PChome、蝦皮購物指定店家、91APP 合作品牌",
     "how": "使用街口支付綁定「將來銀行簽帳金融卡」付款",
     "limited": "yes",
-    "limited_quote": "設有總預算上限，若預算使用完畢則活動將提早結束。",
+    "limited_quote": "設有總預算上限，若預算使用完畢則活動將提早結束",
     "sold_out": []
    },
    {
     "name": "5 號會員日 登記搶 $50 街口幣",
-    "slots": [],
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkoecommerce"
+      }
+     }
+    ],
     "rules": [
+     "登記時間:2026/8/1 - 12/5",
      "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
     ],
     "reregister": "each_period",
     "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
     "order": "register_before_spend",
-    "order_quote": "登記時間:2026/8/1 - 12/5",
+    "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
     "quota": null,
     "quota_quote": "回饋金額有限，先拿先贏",
     "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+     "登錄時點 2026/08/01 遠早於活動開始日"
     ],
     "rewards": [
      {
@@ -2198,7 +2225,7 @@
       "amount": 100,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+      "quote": "單筆消費滿 $100"
      }
     ],
     "caps": [
@@ -2241,7 +2268,7 @@
     "new_users_only": "yes",
     "new_users_quote": "「首次註冊」街口支付",
     "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "how": "綁定支付工具",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -2250,28 +2277,184 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "013442e12bc4d9c9",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "61bbffbea23ef4e4",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
-  "id": "jkopay-4c3c25756c",
+  "id": "jkopay-4aecad6878",
   "provider_id": "jkopay",
   "provider_name": "街口支付",
-  "title": "蝦皮年末 Fashion 慶典",
+  "title": "嘉年華送 1 萬鑽券",
   "aliases": [],
-  "url": "https://mkt.jkopay.com/zh-TW/event/shopee202611",
-  "period_start": "2026-11-13",
-  "period_end": "2026-11-30",
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-20",
+  "category": "",
+  "terms_source": "external",
+  "external_url": "https://v2mg.cn/aDTzG5-7-kQ/",
+  "is_offer": "unknown",
+  "registration": "unknown",
+  "registration_quote": "",
+  "offers": [],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [
+   "條款在合作方網站，未抽取，請點官方頁確認"
+  ],
+  "content_hash": "7517d33edb20d6c9",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "jkopay-55daa30303",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "康是美領券滿 $666 現折 $66",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/event/cosmed202612",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-13",
   "category": "",
   "terms_source": "official",
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
+  "registration_quote": "先領取上方街口券，並於活動時間至「康是美適用實體門市」使用「街口支付」單筆消費滿 $666 即可折抵 $66！",
   "offers": [
    {
-    "name": "滿$499立即回饋 10%",
+    "name": "領$66街口券",
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": "2026-12-13T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "領券時間:2026/12/1（二）- 12/13（日）",
+       "url": "https://mkt.jkopay.com/zh-TW/event/cosmed202612"
+      }
+     }
+    ],
+    "rules": [
+     "領券時間:2026/12/1（二）- 12/13（日）"
+    ],
+    "reregister": "once",
+    "reregister_quote": "每人限折抵1次",
+    "order": "register_before_spend",
+    "order_quote": "先領取上方街口券，並於活動時間至「康是美適用實體門市」使用「街口支付」",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 66.0,
+      "unit": "元",
+      "quote": "單筆消費滿 $666 即可折抵 $66！"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 666,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $666 即可折抵 $66！"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每人限折抵1次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "康是美適用實體門市",
+    "how": "使用「街口支付」",
+    "limited": "yes",
+    "limited_quote": "先折先贏！",
+    "sold_out": []
+   },
+   {
+    "name": "最高7%街口幣再加碼",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "於街口支付 App 活動頁登記「康是美加碼7%回饋」，並於「康是美適用實體門市」使用街口支付付款",
+    "quota": null,
+    "quota_quote": "每日預算用完為止",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 7.0,
+      "unit": "%",
+      "quote": "消費不限金額可享加碼 7% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 70,
+      "unit": "元",
+      "per": "day",
+      "quote": "每人每日上限 $70"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "康是美適用實體門市",
+    "how": "使用街口支付付款",
+    "limited": "yes",
+    "limited_quote": "每日預算用完為止",
+    "sold_out": []
+   },
+   {
+    "name": "抽 $66 OPENPOINT 5,000點",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 10,
+    "quota_quote": "共抽10名",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5000.0,
+      "unit": "點",
+      "quote": "即可享「OPENPOINT點數5,000點」抽獎資格，共抽10名"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1,
+      "unit": "筆",
+      "per": "campaign",
+      "quote": "使用街口支付完成任一筆消費"
+     }
+    ],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "康是美適用實體門市",
+    "how": "使用街口支付完成任一筆消費",
+    "limited": "yes",
+    "limited_quote": "共抽10名，合計共5萬點",
+    "sold_out": []
+   },
+   {
+    "name": "華南銀行",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -2279,128 +2462,119 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "＊總回饋金額為$100,000",
+    "quota_quote": "",
     "review": [],
     "rewards": [
      {
-      "kind": "percent",
+      "kind": "points",
       "value": 10.0,
       "unit": "%",
-      "quote": "單筆實際支付金額滿 $499 享 10% 街口幣即時回饋"
-     },
-     {
-      "kind": "percent",
-      "value": 2.5,
-      "unit": "%",
-      "quote": "享最高 2.5% 街口幣回饋 (次月即時回饋)"
-     },
-     {
-      "kind": "percent",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
+      "quote": "享全通路筆筆 10% 街口幣回饋"
      }
     ],
-    "min_spends": [
-     {
-      "amount": 499,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆實際支付金額滿 $499 享 10% 街口幣即時回饋"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 100,
-      "unit": "元",
-      "per": "txn",
-      "quote": "每人單筆回饋上限 $100 街口幣"
-     },
-     {
-      "amount": 3,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每人最多回饋3次"
-     },
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "week",
-      "quote": "每人每週限回饋一次"
-     }
-    ],
+    "min_spends": [],
+    "caps": [],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "指定蝦皮店家",
-    "how": "使用街口支付付款",
-    "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": "unknown",
+    "limited_quote": "",
     "sold_out": []
    },
    {
-    "name": "5 號會員日 登記搶 $50 街口幣",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/event/shopee202611"
-      }
-     }
-    ],
-    "rules": [
-     "登記時間:2026/8/1 - 12/5",
-     "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59",
-    "order": "register_before_spend",
-    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
     "quota": null,
     "quota_quote": "",
     "review": [
-     "登錄時點 2026/08/01 遠早於活動開始日"
+     "子活動名稱不在原文中：豬富卡"
     ],
     "rewards": [
      {
-      "kind": "percent",
-      "value": 30.0,
+      "kind": "points",
+      "value": 3.5,
       "unit": "%",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
      }
     ],
-    "min_spends": [
-     {
-      "amount": 100,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 50,
-      "unit": "元",
-      "per": "month",
-      "quote": "每人最高拿 $50 街口幣"
-     }
-    ],
-    "new_users_only": "no",
-    "new_users_quote": "不分會員等級可登記會員日街口幣回饋活動",
-    "where": "指定通路",
-    "how": "",
-    "limited": "yes",
-    "limited_quote": "回饋金額有限，先拿先贏",
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "精選通路",
+    "how": "若選擇使用「台新街口豬富卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
     "sold_out": []
    },
    {
-    "name": "新戶限定｜送$50街口券",
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "子活動名稱不在原文中：街利存"
+    ],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「街利存帳戶」 付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "街口帳戶",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「街口帳戶」 付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "新戶限定｜送 $50 街口券",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -2421,9 +2595,9 @@
     "min_spends": [],
     "caps": [],
     "new_users_only": "yes",
-    "new_users_quote": "「首次註冊」街口支付",
+    "new_users_quote": "「首次註冊」街口支付，完成「實名認證或身份認證」",
     "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "how": "「首次註冊」街口支付，完成「實名認證或身份認證」，並綁定支付工具後",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -2432,8 +2606,8 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "0a8024d73c854144",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "655f17cf0b9cc3c2",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2478,8 +2652,8 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "22710f53f37ee5f1",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "04be02aa2fcef93b",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2504,68 +2678,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "d23577bf0c00fcbf",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "jkopay-7a94b46037",
-  "provider_id": "jkopay",
-  "provider_name": "街口支付",
-  "title": "身心障礙公益企劃",
-  "aliases": [],
-  "url": "https://mkt.jkopay.com/zh-TW/event/charity202611",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "required",
-  "registration_quote": "於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "享全通路筆筆 10% 街口幣回饋！"
-     },
-     {
-      "kind": "points",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限！"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
-  "review": [
-   "需登錄或領券，但官方未寫時點"
-  ],
-  "content_hash": "3cc9facdc9710699",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2590,7 +2703,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "518e2774536b335b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2612,19 +2725,6 @@
    {
     "name": "每週二最高享20%",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/1 - 12/31 每月 1 號開放登記當月回饋",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkotravel"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -2776,19 +2876,6 @@
     "name": "5 號會員日 登記搶 $50 街口幣",
     "slots": [
      {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkotravel"
-      }
-     },
-     {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
       "kind": "opens_at",
@@ -2878,7 +2965,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "5a17039793ef642f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2900,19 +2987,6 @@
    {
     "name": "指定線下門市｜領 88折 街口券",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/1 - 12/31 每月 1 號開放領取當月券",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkobeauty2026"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -2972,25 +3046,12 @@
     "where": "指定美妝/藥妝線下門市",
     "how": "使用街口支付付款",
     "limited": "yes",
-    "limited_quote": "每週名額有限，每人每券限使用一次，先折先贏",
+    "limited_quote": "每週名額有限",
     "sold_out": []
    },
    {
     "name": "91APP精選品牌｜登記享 10%",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/1 - 12/31 每月 1 號開放登記當月回饋",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkobeauty2026"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -3020,7 +3081,7 @@
       "kind": "points",
       "value": 10.0,
       "unit": "%",
-      "quote": "單筆實際支付金額滿 $1,500 享 10% 街口幣即時回饋"
+      "quote": "享 10% 街口幣即時回饋"
      }
     ],
     "min_spends": [
@@ -3037,6 +3098,12 @@
       "unit": "元",
       "per": "unknown",
       "quote": "每人回饋上限 $150 街口幣"
+     },
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "day",
+      "quote": "每人限當日回饋一次"
      }
     ],
     "new_users_only": "unknown",
@@ -3089,7 +3156,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -3163,9 +3230,9 @@
     "min_spends": [],
     "caps": [],
     "new_users_only": "yes",
-    "new_users_quote": "「首次註冊」街口支付",
+    "new_users_quote": "「首次註冊」街口支付，完成「實名認證或身份認證」",
     "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具",
+    "how": "綁定支付工具後，即可領取專屬$50街口券",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -3174,8 +3241,8 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "5628c1e6394d3805",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "1d24228bce1d7cbe",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -3185,8 +3252,8 @@
   "title": "街口會員精選任務，月月送好禮！",
   "aliases": [],
   "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomembertask",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "category": "",
   "terms_source": "official",
   "external_url": "",
@@ -3195,11 +3262,11 @@
   "registration_quote": "「獎勵」需開啟街口支付 App 活動頁「手動領取」",
   "offers": [
    {
-    "name": "集點卡回饋內容",
+    "name": "會員等級獎勵",
     "slots": [
      {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
       "kind": "range",
       "origin": "rule",
       "precision": "minute",
@@ -3215,9 +3282,9 @@
      "當月 1 號 00:00 ~ 當月月底 23:59（當月完成、當月領）"
     ],
     "reregister": "each_period",
-    "reregister_quote": "當月完成、當月領",
+    "reregister_quote": "當月 1 號 00:00 ~ 當月月底 23:59（當月完成、當月領）",
     "order": "retroactive_ok",
-    "order_quote": "活動期間內不限消費日期，於指定通路完成符合條件的消費，即可累積點數。",
+    "order_quote": "當月集滿指定點數，即可至集點卡專屬頁面領取對應獎勵。",
     "quota": 4000,
     "quota_quote": "限量 4,000 名",
     "review": [],
@@ -3275,9 +3342,9 @@
       "quote": "每位會員每月最高可累積領取 60 元街口幣"
      }
     ],
-    "new_users_only": "no",
-    "new_users_quote": "每月共有 12 項會員精選任務。",
-    "where": "於指定通路",
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於指定通路完成",
     "how": "使用街口支付 APP",
     "limited": "yes",
     "limited_quote": "集滿 3 點，可領取 10 元街口幣，限量 4,000 名。",
@@ -3299,13 +3366,13 @@
       "kind": "percent",
       "value": 10.0,
       "unit": "%",
-      "quote": "筆筆 10% 街口幣回饋"
+      "quote": "享全通路筆筆 10% 街口幣回饋"
      },
      {
       "kind": "percent",
       "value": 3.5,
       "unit": "%",
-      "quote": "最高享 3.5% 街口幣回饋"
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
      },
      {
       "kind": "percent",
@@ -3317,13 +3384,13 @@
       "kind": "percent",
       "value": 1.0,
       "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
+      "quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限"
      }
     ],
     "min_spends": [],
     "caps": [],
-    "new_users_only": "no",
-    "new_users_quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限",
+    "new_users_only": "unknown",
+    "new_users_quote": "",
     "where": "",
     "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
     "limited": "unknown",
@@ -3332,12 +3399,27 @@
    },
    {
     "name": "5 號會員日 登記搶 $50 街口幣",
-    "slots": [],
-    "rules": [
-     "登記時間:2026/8/1 - 12/5"
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomembertask"
+      }
+     }
     ],
-    "reregister": "unknown",
-    "reregister_quote": "",
+    "rules": [
+     "登記時間:2026/8/1 - 12/5",
+     "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
     "order": "register_before_spend",
     "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋",
     "quota": null,
@@ -3350,7 +3432,7 @@
       "kind": "percent",
       "value": 30.0,
       "unit": "%",
-      "quote": "享 30% 街口幣回饋"
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
      }
     ],
     "min_spends": [
@@ -3358,14 +3440,14 @@
       "amount": 100,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿 $100"
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
      }
     ],
     "caps": [
      {
       "amount": 50,
       "unit": "元",
-      "per": "campaign",
+      "per": "unknown",
       "quote": "每人最高拿 $50 街口幣"
      }
     ],
@@ -3401,7 +3483,7 @@
     "new_users_only": "yes",
     "new_users_quote": "「首次註冊」街口支付",
     "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -3410,8 +3492,94 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "859708239b4698cd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "7368e686746f071a",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "jkopay-946b02d7f6",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "歲末送暖公益企劃",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/event/charity202612",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
+  "offers": [
+   {
+    "name": "華南銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "子活動名稱不在原文中：豬富卡"
+    ],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限！"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「台新街口豬富卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [
+   "需登錄或領券，但官方未寫時點"
+  ],
+  "content_hash": "a93380776cb8d4aa",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -3421,14 +3589,14 @@
   "title": "用街口支付，Apple 服務輕鬆付！",
   "aliases": [],
   "url": "https://mkt.jkopay.com/zh-TW/campaign/appleservice",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "category": "",
   "terms_source": "official",
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "獎勵需「手動領取」，每門檻均須領取 1 次，每人每獎勵限領 1 次。",
+  "registration_quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
   "offers": [
    {
     "name": "領券專區｜最高現折 $150",
@@ -3439,7 +3607,7 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "",
+    "quota_quote": "如街口券名額尚未額滿，系統將自動套用街口券折抵。",
     "review": [],
     "rewards": [
      {
@@ -3460,65 +3628,46 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "於「Apple 服務」付款（含 App Store 購買、iCloud、Apple Music 等服務）",
+    "where": "「Apple 服務」付款（含 App Store 購買、iCloud、Apple Music 等服務）",
     "how": "需綁定街口支付至 Apple 帳戶成為預設付款方式",
     "limited": "yes",
     "limited_quote": "如街口券名額尚未額滿，系統將自動套用街口券折抵。",
     "sold_out": []
    },
    {
-    "name": "滿額最高領 $100",
+    "name": "年末抽抽樂｜單筆滿$300抽 $300",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "unknown",
     "order_quote": "",
-    "quota": 2500,
-    "quota_quote": "限量 2,500 名",
+    "quota": 100,
+    "quota_quote": "活動次月將抽出 100 名中獎者",
     "review": [],
     "rewards": [
      {
       "kind": "cash",
-      "value": 30.0,
+      "value": 300.0,
       "unit": "元",
-      "quote": "$30 街口幣"
-     },
-     {
-      "kind": "cash",
-      "value": 70.0,
-      "unit": "元",
-      "quote": "$70 街口幣"
+      "quote": "每名可獲得 $300 街口幣"
      }
     ],
     "min_spends": [
      {
-      "amount": 1000,
+      "amount": 300,
       "unit": "元",
-      "per": "campaign",
-      "quote": "滿 $1,000"
-     },
-     {
-      "amount": 2000,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "滿 $2,000"
+      "per": "txn",
+      "quote": "單筆消費滿 $300，即可獲得 1 次抽獎機會"
      }
     ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "unknown",
-      "quote": "每人每獎勵限領 1 次"
-     }
-    ],
+    "caps": [],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "於「Apple 服務」付款（含 App Store 遊戲儲值）",
-    "how": "",
+    "where": "Apple 服務付款（含 App Store 遊戲儲值）",
+    "how": "須將街口支付綁定為 Apple 帳號的付款方式",
     "limited": "yes",
-    "limited_quote": "（名額有限，先領先贏）",
+    "limited_quote": "活動次月將抽出 100 名中獎者",
     "sold_out": []
    },
    {
@@ -3544,7 +3693,7 @@
     "caps": [],
     "new_users_only": "yes",
     "new_users_quote": "首次於 Apple 帳號綁定街口支付 App，即可獲得當月抽獎資格",
-    "where": "",
+    "where": "Apple 帳號",
     "how": "首次於 Apple 帳號綁定街口支付 App",
     "limited": "yes",
     "limited_quote": "次月將抽出 10 名中獎者",
@@ -3560,22 +3709,24 @@
     "order_quote": "",
     "quota": null,
     "quota_quote": "",
-    "review": [],
+    "review": [
+     "回饋 100% 不合理，多半是比例規則而非回饋：筆筆享街口幣 100% 全額折抵"
+    ],
     "rewards": [
      {
-      "kind": "percent",
+      "kind": "points",
       "value": 10.0,
       "unit": "%",
       "quote": "享全通路筆筆 10% 街口幣回饋"
      },
      {
-      "kind": "percent",
+      "kind": "points",
       "value": 2.5,
       "unit": "%",
       "quote": "享最高 2.5% 街口幣回饋"
      },
      {
-      "kind": "percent",
+      "kind": "points",
       "value": 1.0,
       "unit": "%",
       "quote": "筆筆享 1% 街口幣回饋無上限"
@@ -3586,7 +3737,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款",
+    "how": "選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -3597,8 +3748,8 @@
   "review": [
    "需登錄或領券，但官方未寫時點"
   ],
-  "content_hash": "75d5c2662ac692bb",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "42d4e85a415b455d",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -3615,7 +3766,7 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
+  "registration_quote": "請於登記時間內至本頁面完成登記，並於回饋時間至指定通路、商家或平台使用街口支付單筆實際支付滿 $100 可獲得 30% 街口幣回饋",
   "offers": [
    {
     "name": "5 號會員日 登記搶 $50 街口幣",
@@ -3637,7 +3788,7 @@
       "kind": "percent",
       "value": 30.0,
       "unit": "%",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+      "quote": "單筆實際支付滿 $100 可獲得 30% 街口幣回饋"
      }
     ],
     "min_spends": [
@@ -3645,7 +3796,7 @@
       "amount": 100,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+      "quote": "單筆實際支付滿 $100 可獲得 30% 街口幣回饋"
      }
     ],
     "caps": [
@@ -3653,25 +3804,19 @@
       "amount": 50,
       "unit": "元",
       "per": "month",
-      "quote": "每人每月最高回饋 $50 街口幣"
-     },
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "week",
-      "quote": "每人每週限回饋一次"
+      "quote": "每人每月最高回饋 $50 街口幣，先拿先贏"
      }
     ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "指定通路、商家或平台",
-    "how": "使用街口支付",
+    "new_users_only": "no",
+    "new_users_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "where": "至指定通路、商家或平台使用街口支付",
+    "how": "使用街口支付單筆實際支付滿 $100",
     "limited": "yes",
     "limited_quote": "回饋金額有限，先拿先贏",
     "sold_out": []
    },
    {
-    "name": "眾多付款優惠｜最高 10%回饋",
+    "name": "華南銀行",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -3687,24 +3832,68 @@
       "value": 10.0,
       "unit": "%",
       "quote": "享全通路筆筆 10% 街口幣回饋"
-     },
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "享全通路筆筆 10% 街口幣回饋",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "子活動名稱不在原文中：豬富卡"
+    ],
+    "rewards": [
      {
       "kind": "percent",
       "value": 3.5,
       "unit": "%",
       "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
-     },
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於精選通路消費",
+    "how": "若選擇使用「台新街口豬富卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "子活動名稱不在原文中：街利存"
+    ],
+    "rewards": [
      {
       "kind": "percent",
       "value": 2.5,
       "unit": "%",
-      "quote": "享最高 2.5% 街口幣回饋"
-     },
-     {
-      "kind": "percent",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
+      "quote": "享最高 2.5% 街口幣回饋 (次月即時回饋)"
      }
     ],
     "min_spends": [],
@@ -3712,17 +3901,75 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "how": "若選擇使用「街利存帳戶」 付款",
     "limited": "unknown",
     "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "街口帳戶",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "no",
+    "new_users_quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限",
+    "where": "",
+    "how": "若選擇使用「街口帳戶」 付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "隱藏電商折扣碼",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 800,
+    "quota_quote": "折扣碼限量800組",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": null,
+      "unit": "other",
+      "quote": "折扣碼限量800組。"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "折扣碼限量800組。",
     "sold_out": []
    }
   ],
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "a40be072017fb81f",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "47f53ad931d2411c",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -3732,8 +3979,8 @@
   "title": "大國藥妝折 ¥1,200",
   "aliases": [],
   "url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "category": "",
   "terms_source": "external",
   "external_url": "https://dkglobal-daikokudrug.com/?promo=KUARvWtcdUNHVqJd",
@@ -3747,7 +3994,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "caa64783e39dc5ed",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -3764,7 +4011,7 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+  "registration_quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
   "offers": [
    {
     "name": "月月滿額抽$100",
@@ -3808,14 +4055,14 @@
     "rules": [],
     "reregister": "unknown",
     "reregister_quote": "",
-    "order": "register_before_spend",
-    "order_quote": "點擊領取店家優惠券，結帳時出示優惠條碼",
+    "order": "unknown",
+    "order_quote": "",
     "quota": null,
     "quota_quote": "",
     "review": [],
     "rewards": [
      {
-      "kind": "coupon",
+      "kind": "percent",
       "value": 8.0,
       "unit": "%",
       "quote": "即可享免海外手續費 1.5% + 最高 8% 優惠"
@@ -3826,49 +4073,21 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "日本精選店家加碼",
-    "how": "點擊領取店家優惠券，結帳時出示優惠條碼，依指示使用街口支付 APP 並「出示 PayPay 付款碼」結帳",
+    "how": "依指示使用街口支付 APP 並「出示 PayPay 付款碼」結帳",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
    },
    {
     "name": "5 號會員日 登記搶 $50 街口幣",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/japan"
-      }
-     },
-     {
-      "start": "2026-12-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/japan"
-      }
-     }
-    ],
+    "slots": [],
     "rules": [
-     "登記時間:2026/8/1 - 12/5",
-     "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+     "登記時間:2026/8/1 - 12/5"
     ],
     "reregister": "each_period",
-    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號",
     "order": "register_before_spend",
-    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋",
+    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
     "quota": null,
     "quota_quote": "回饋金額有限，先拿先贏",
     "review": [
@@ -3899,15 +4118,15 @@
      }
     ],
     "new_users_only": "no",
-    "new_users_quote": "不分會員等級可登記會員日街口幣回饋活動",
-    "where": "至指定通路單筆消費滿 $100 享 30% 街口幣回饋",
+    "new_users_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "where": "至指定通路單筆消費滿 $100",
     "how": "",
     "limited": "yes",
     "limited_quote": "回饋金額有限，先拿先贏",
     "sold_out": []
    },
    {
-    "name": "眾多付款優惠最高10%回饋",
+    "name": "華南銀行",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -3922,25 +4141,7 @@
       "kind": "points",
       "value": 10.0,
       "unit": "%",
-      "quote": "享全通路筆筆 10% 街口幣回饋"
-     },
-     {
-      "kind": "points",
-      "value": 3.5,
-      "unit": "%",
-      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
-     },
-     {
-      "kind": "points",
-      "value": 2.5,
-      "unit": "%",
-      "quote": "享最高 2.5% 街口幣回饋"
-     },
-     {
-      "kind": "points",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
+      "quote": "享全通路筆筆 10% 街口幣回饋！"
      }
     ],
     "min_spends": [],
@@ -3952,13 +4153,104 @@
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "子活動名稱不在原文中：豬富卡"
+    ],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋！"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於精選通路消費",
+    "how": "若選擇使用「台新街口豬富卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "子活動名稱不在原文中：街利存"
+    ],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋 (次月即時回饋)！"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「街利存帳戶」 付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "街口帳戶",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限！"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「街口帳戶」 付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
    }
   ],
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "edd5b2c07fba74f4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "f92e8678abbe64fb",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -3968,14 +4260,14 @@
   "title": "尊爵會員專屬禮遇",
   "aliases": [],
   "url": "https://mkt.jkopay.com/zh-TW/campaign/lordspecialout",
-  "period_start": "2026-11-01",
-  "period_end": "2026-11-30",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
   "category": "",
   "terms_source": "official",
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
+  "registration_quote": "於週三午餐主題日活動頁登記「尊爵會員午餐加碼 30% 回饋」",
   "offers": [
    {
     "name": "月月解任務，月月領街口幣",
@@ -3990,7 +4282,7 @@
     "review": [],
     "rewards": [
      {
-      "kind": "other",
+      "kind": "cash",
       "value": 60.0,
       "unit": "元",
       "quote": "每人集滿 8 點最高可以領 $60 街口幣。"
@@ -4005,7 +4297,7 @@
      },
      {
       "amount": 8,
-      "unit": "點",
+      "unit": "other",
       "per": "month",
       "quote": "每人集滿 8 點最高可以領 $60 街口幣。"
      }
@@ -4023,10 +4315,10 @@
     "name": "尊爵會員午餐加碼 30% 回饋",
     "slots": [
      {
-      "start": "2026-10-01T00:00:00+08:00",
-      "end": "2026-12-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
       "precision": "day",
       "holiday_shifted": false,
       "note": "",
@@ -4048,7 +4340,7 @@
     "review": [],
     "rewards": [
      {
-      "kind": "other",
+      "kind": "percent",
       "value": 30.0,
       "unit": "%",
       "quote": "單筆實際支付金額滿 $100 享 30% 街口幣即時回饋"
@@ -4076,8 +4368,8 @@
       "quote": "每人每週限回饋 1 次"
      }
     ],
-    "new_users_only": "no",
-    "new_users_quote": "尊爵會員午餐加碼 30% 回饋",
+    "new_users_only": "unknown",
+    "new_users_quote": "",
     "where": "指定品牌/通路",
     "how": "使用街口支付付款",
     "limited": "yes",
@@ -4093,7 +4385,7 @@
     "order": "register_before_spend",
     "order_quote": "用戶於本活動頁完成領券後，至「特定繳費項目」繳費，將自動折抵手續費金額。",
     "quota": null,
-    "quota_quote": "總折抵名額不限量，用戶於本活動頁完成領券後",
+    "quota_quote": "",
     "review": [],
     "rewards": [
      {
@@ -4105,8 +4397,8 @@
     ],
     "min_spends": [],
     "caps": [],
-    "new_users_only": "no",
-    "new_users_quote": "尊爵會員可領取「專屬抵用券」",
+    "new_users_only": "unknown",
+    "new_users_quote": "",
     "where": "特定繳費項目",
     "how": "使用街口 APP 繳納「特定繳費項目」",
     "limited": "no",
@@ -4114,30 +4406,291 @@
     "sold_out": []
    },
    {
-    "name": "5 號會員日 登記搶 $50 街口幣",
+    "name": "2小時免費借電券*3",
     "slots": [
      {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
       "precision": "day",
       "holiday_shifted": false,
       "note": "",
       "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+       "quote": "序號使用時間:2026/12/1 - 12/31",
        "url": "https://mkt.jkopay.com/zh-TW/campaign/lordspecialout"
       }
      }
     ],
     "rules": [
-     "登記時間:2026/8/1 - 12/5",
-     "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+     "序號使用時間:2026/12/1 - 12/31"
+    ],
+    "reregister": "once",
+    "reregister_quote": "每位會員限兌換乙次",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 50000,
+    "quota_quote": "限量 50,000組",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 3.0,
+      "unit": "other",
+      "quote": "2小時免費借電券*3"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每位會員限兌換乙次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "旅電所有合作通路機台",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "限量 50,000組",
+    "sold_out": []
+   },
+   {
+    "name": "Autopass One 3 個月免費體驗",
+    "slots": [
+     {
+      "start": null,
+      "end": "2026-12-31T23:59:00+08:00",
+      "kind": "deadline",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "序號兌換&使用時間:即日起 - 12/31",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/lordspecialout"
+      }
+     }
+    ],
+    "rules": [
+     "序號兌換&使用時間:即日起 - 12/31"
+    ],
+    "reregister": "once",
+    "reregister_quote": "每位會員限兌換乙次",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 500,
+    "quota_quote": "限量 500組，先換先贏",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "gift",
+      "value": 3.0,
+      "unit": "other",
+      "quote": "Autopass One 3 個月免費體驗"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每位會員限兌換乙次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "輸入兌換序號以及信用卡資訊完成會籍兌換",
+    "limited": "yes",
+    "limited_quote": "限量 500組，先換先贏",
+    "sold_out": []
+   },
+   {
+    "name": "禮遇說明",
+    "slots": [
+     {
+      "start": "2026-12-05T11:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "每月 5 號早上 11 點開放申請",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/lordspecialout"
+      }
+     }
+    ],
+    "rules": [
+     "每月 5 號早上 11 點開放申請"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "每月 5 號早上 11 點開放申請",
+    "order": "register_before_spend",
+    "order_quote": "申請結果將於申請該月 15 號前，以推播通知。",
+    "quota": null,
+    "quota_quote": "每月數量有限，先申請先贏。",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "gift",
+      "value": 1.0,
+      "unit": "次",
+      "quote": "享台灣桃園國際機場第一航廈環亞機場貴賓室或台灣桃園機場第二航廈環亞機場貴賓室之免費使用資格 1 次"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "免費使用資格 1 次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "台灣桃園國際機場第一航廈環亞機場貴賓室或台灣桃園機場第二航廈環亞機場貴賓室",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "每月數量有限，先申請先贏。",
+    "sold_out": []
+   },
+   {
+    "name": "華南銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」付款，於活動頁面進行登記",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "子活動名稱不在原文中：豬富卡"
+    ],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "精選通路",
+    "how": "若選擇使用「台新街口豬富卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [
+     "子活動名稱不在原文中：街利存"
+    ],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「街利存帳戶」 付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "街口帳戶",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "筆筆享 1% 無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「街口帳戶」 付款，銀牌會員以上",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "5 號會員日 登記搶 $50 街口幣",
+    "slots": [],
+    "rules": [
+     "登記時間:2026/8/1 - 12/5"
     ],
     "reregister": "each_period",
     "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
     "order": "register_before_spend",
-    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
+    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋",
     "quota": null,
     "quota_quote": "回饋金額有限，先拿先贏",
     "review": [
@@ -4145,7 +4698,7 @@
     ],
     "rewards": [
      {
-      "kind": "other",
+      "kind": "percent",
       "value": 30.0,
       "unit": "%",
       "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
@@ -4176,7 +4729,7 @@
     "sold_out": []
    },
    {
-    "name": "華南銀行",
+    "name": "",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -4188,109 +4741,18 @@
     "review": [],
     "rewards": [
      {
-      "kind": "other",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "享全通路筆筆 10% 街口幣回饋"
+      "kind": "coupon",
+      "value": 50.0,
+      "unit": "元",
+      "quote": "即可領取專屬$50街口券"
      }
     ],
     "min_spends": [],
     "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "使用「華南銀行帳戶」付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "子活動名稱不在原文中：豬富卡"
-    ],
-    "rewards": [
-     {
-      "kind": "other",
-      "value": 3.5,
-      "unit": "%",
-      "quote": "最高享 3.5% 街口幣回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "精選通路",
-    "how": "使用「台新街口豬富卡」付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "子活動名稱不在原文中：街利存"
-    ],
-    "rewards": [
-     {
-      "kind": "other",
-      "value": 2.5,
-      "unit": "%",
-      "quote": "最高 2.5% 街口幣回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "使用「街利存帳戶」 付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "街口帳戶",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "other",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 無上限"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "使用「街口帳戶」 付款",
+    "new_users_only": "yes",
+    "new_users_quote": "「首次註冊」街口支付",
+    "where": "指定通路",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -4299,8 +4761,8 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "7af3c02ba5cc3827",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "506994e50bf5bc72",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -4498,41 +4960,28 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "f2b7319e36555e81",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
   "id": "jkopay-def5273da0",
   "provider_id": "jkopay",
   "provider_name": "街口支付",
-  "title": "2026/10/1 - 12/31 週六肯德基.必勝客品牌日，領券享九折優惠! -10月",
+  "title": "2026/12/1 - 12/31 週六肯德基.必勝客品牌日，領券享九折優惠! -10月",
   "aliases": [],
   "url": "https://mkt.jkopay.com/zh-TW/campaign/kfcpizzahot",
-  "period_start": "2026-10-01",
+  "period_start": "2026-12-01",
   "period_end": "2026-12-31",
   "category": "",
   "terms_source": "official",
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "需先領券，消費結帳跳轉至「街口支付」付款頁面時，系統將自動預設帶入最優惠(可折抵金額最高)的街口券",
+  "registration_quote": "先領取當月「肯德基品牌券」及「必勝客品牌券」並於每週六至「線上訂購 或 全臺適用店家」消費使用街口支付",
   "offers": [
    {
     "name": "每週六限定｜領9折券",
     "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "領券時間:2026/10/1 - 12/31 每月 1 號開放領取當月券",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/kfcpizzahot"
-      }
-     },
      {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
@@ -4557,8 +5006,8 @@
     "quota": null,
     "quota_quote": "",
     "review": [
-     "回饋數值 90 在引句中找不到：肯德基專屬街口券 消費享九折，單筆最高折抵$50",
-     "回饋數值 90 在引句中找不到：必勝客專屬街口券 消費享九折，單筆最高折抵$80"
+     "回饋數值 9 在引句中找不到：肯德基專屬街口券 消費享九折，單筆最高折抵$50",
+     "回饋數值 9 在引句中找不到：必勝客專屬街口券 消費享九折，單筆最高折抵$80"
     ],
     "rewards": [],
     "min_spends": [],
@@ -4585,7 +5034,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "線上訂購 或 全臺適用店家",
-    "how": "使用街口支付",
+    "how": "消費使用街口支付",
     "limited": "yes",
     "limited_quote": "限量 每人每週限抵 1 次，先折先贏",
     "sold_out": []
@@ -4638,7 +5087,7 @@
      "登記時間:2026/8/1 - 12/5"
     ],
     "reregister": "each_period",
-    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號",
     "order": "register_before_spend",
     "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
     "quota": null,
@@ -4666,7 +5115,7 @@
      {
       "amount": 50,
       "unit": "元",
-      "per": "month",
+      "per": "campaign",
       "quote": "每人最高拿 $50 街口幣"
      }
     ],
@@ -4682,8 +5131,8 @@
     "name": "街口新戶註冊再送$50券",
     "slots": [],
     "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
+    "reregister": "once",
+    "reregister_quote": "「首次註冊」街口支付",
     "order": "unknown",
     "order_quote": "",
     "quota": null,
@@ -4702,7 +5151,7 @@
     "new_users_only": "yes",
     "new_users_quote": "「首次註冊」街口支付",
     "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具",
+    "how": "綁定支付工具",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -4712,7 +5161,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "de8504db4f835ac4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -4729,7 +5178,7 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
+  "registration_quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
   "offers": [
    {
     "name": "App點餐、歡樂送｜最高拿8%",
@@ -4740,7 +5189,7 @@
     "order": "unknown",
     "order_quote": "",
     "quota": 555,
-    "quota_quote": "每日限量555名",
+    "quota_quote": "每日限量555名，先用先贏",
     "review": [],
     "rewards": [
      {
@@ -4755,7 +5204,7 @@
       "amount": 200,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿 $200"
+      "quote": "單筆消費滿 $200 享 8% 街口幣回饋"
      }
     ],
     "caps": [
@@ -4770,20 +5219,14 @@
       "unit": "次",
       "per": "day",
       "quote": "每人每天限回饋一次"
-     },
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "week",
-      "quote": "每人每週限回饋一次"
      }
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "麥當勞 App 點餐、歡樂送",
+    "where": "「麥當勞 App 點餐、歡樂送」",
     "how": "使用「街口支付」付款",
     "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
+    "limited_quote": "每日限量555名，先用先贏",
     "sold_out": []
    },
    {
@@ -4795,7 +5238,7 @@
     "order": "unknown",
     "order_quote": "",
     "quota": 1111,
-    "quota_quote": "每日限量 1,111名",
+    "quota_quote": "每日限量 1,111名，先用先贏",
     "review": [],
     "rewards": [
      {
@@ -4810,7 +5253,7 @@
       "amount": 200,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿 $200"
+      "quote": "單筆消費滿 $200 享 5% 街口幣回饋"
      }
     ],
     "caps": [
@@ -4825,20 +5268,14 @@
       "unit": "次",
       "per": "day",
       "quote": "每人每天限回饋一次"
-     },
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "week",
-      "quote": "每人每週限回饋一次"
      }
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "指定麥當勞門市、自助點餐機",
+    "where": "「指定麥當勞門市、自助點餐機」",
     "how": "使用「街口支付」付款",
     "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
+    "limited_quote": "每日限量 1,111名，先用先贏",
     "sold_out": []
    },
    {
@@ -4877,7 +5314,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "how": "若選擇使用「華南銀行帳戶」 付款",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -4890,8 +5327,8 @@
     ],
     "reregister": "unknown",
     "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
     "quota": null,
     "quota_quote": "回饋金額有限，先拿先贏",
     "review": [
@@ -4910,21 +5347,21 @@
       "amount": 100,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿 $100"
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
      }
     ],
     "caps": [
      {
       "amount": 50,
       "unit": "元",
-      "per": "unknown",
+      "per": "campaign",
       "quote": "每人最高拿 $50 街口幣"
      }
     ],
     "new_users_only": "no",
     "new_users_quote": "不分會員等級可登記會員日街口幣回饋活動",
     "where": "指定通路",
-    "how": "當月 5 號 10:00 - 23:59 至指定通路單筆消費",
+    "how": "",
     "limited": "yes",
     "limited_quote": "回饋金額有限，先拿先贏",
     "sold_out": []
@@ -4962,650 +5399,93 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "c35a6058f0e7d9bd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "b30078590029d0ce",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
-  "id": "jkopay-ec66964cac",
+  "id": "jkopay-e96aa7dac2",
   "provider_id": "jkopay",
   "provider_name": "街口支付",
-  "title": "Klook 週日品牌日",
+  "title": "Shopline 電商年末加碼",
   "aliases": [],
-  "url": "https://mkt.jkopay.com/zh-TW/campaign/klook",
-  "period_start": "2026-10-01",
-  "period_end": "2026-12-31",
+  "url": "https://mkt.jkopay.com/zh-TW/event/shopline202612",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-25",
   "category": "",
   "terms_source": "official",
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+  "registration_quote": "需先至「街口支付」活動頁領取街口券，付款時才得獲得折扣。",
   "offers": [
    {
-    "name": "週日最高享7%回饋",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
+    "name": "加碼街口券",
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": "2026-12-25T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "領券時間:\n2026/12/1 - 12/25 00:00 - 23:59",
+       "url": "https://mkt.jkopay.com/zh-TW/event/shopline202612"
+      }
+     }
+    ],
+    "rules": [
+     "領券時間:\n2026/12/1 - 12/25 00:00 - 23:59"
+    ],
+    "reregister": "once",
+    "reregister_quote": "於街口支付 App 活動頁領取「Shopline 年末專屬街口券」",
+    "order": "register_before_spend",
+    "order_quote": "需先至「街口支付」活動頁領取街口券，付款時才得獲得折扣。",
     "quota": null,
-    "quota_quote": "每週回饋上限 $7,000",
+    "quota_quote": "限量 600 張",
     "review": [],
     "rewards": [
      {
-      "kind": "points",
-      "value": 7.0,
-      "unit": "%",
-      "quote": "單筆消費滿 $2,500 享 7% 即時回饋"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 2500,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿 $2,500"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 175,
-      "unit": "元",
-      "per": "txn",
-      "quote": "最高回饋 $175 街口幣"
+      "kind": "discount",
+      "value": 93.0,
+      "unit": "折",
+      "quote": "單筆滿 $1,500 享 93折，最高可折抵 $100"
      },
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "week",
-      "quote": "每人每週限回饋一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "Klook 官網及 APP、Klook 街口專區、Klook 街口客運、Klook 街口高鐵客運",
-    "how": "使用街口支付付款",
-    "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
-    "sold_out": []
-   },
-   {
-    "name": "期間限定加碼最高7.5%",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "各活動回饋金額有限、先回饋先贏",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 7.5,
-      "unit": "%",
-      "quote": "單筆消費滿額享最高 7.5% 回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 750,
-      "unit": "元",
-      "per": "txn",
-      "quote": "最高回饋 $750 街口幣"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "Klook 街口專區",
-    "how": "使用街口支付付款",
-    "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
-    "sold_out": []
-   },
-   {
-    "name": "週日全球一日遊92折",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 100,
-    "quota_quote": "每週限量 100 組",
-    "review": [],
-    "rewards": [
      {
       "kind": "discount",
       "value": 92.0,
       "unit": "折",
-      "quote": "即享 92 折"
+      "quote": "單筆滿 $2,500 享 92折，最高可折抵 $200"
      }
     ],
-    "min_spends": [],
-    "caps": [
+    "min_spends": [
      {
-      "amount": 200,
+      "amount": 1500,
       "unit": "元",
       "per": "txn",
-      "quote": "最高可折 $200"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "Klook 官網及 APP",
-    "how": "使用「每週日街口專屬優惠碼序號」",
-    "limited": "yes",
-    "limited_quote": "每週限量 100 組",
-    "sold_out": []
-   },
-   {
-    "name": "Klook 優惠再加碼",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 500,
-    "quota_quote": "總共 500 組",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "discount",
-      "value": 95.0,
-      "unit": "折",
-      "quote": "即享 95 折"
+      "quote": "單筆滿 $1,500 享 93折"
      },
      {
-      "kind": "discount",
-      "value": 96.0,
-      "unit": "折",
-      "quote": "即享 96 折"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 1000,
+      "amount": 2500,
       "unit": "元",
       "per": "txn",
-      "quote": "最高可折 $1,000"
-     },
+      "quote": "單筆滿 $2,500 享 92折"
+     }
+    ],
+    "caps": [
      {
       "amount": 100,
       "unit": "元",
       "per": "txn",
       "quote": "最高可折抵 $100"
-     }
-    ],
-    "new_users_only": "no",
-    "new_users_quote": "不限 Klook 新舊客",
-    "where": "Klook 官網及 APP",
-    "how": "使用街口支付並全額付款，結帳輸入優惠碼",
-    "limited": "yes",
-    "limited_quote": "總共 500 組",
-    "sold_out": []
-   },
-   {
-    "name": "指定付款｜最高10%回饋",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "享全通路筆筆 10% 街口幣回饋"
      },
      {
-      "kind": "points",
-      "value": 3.5,
-      "unit": "%",
-      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
-     },
-     {
-      "kind": "points",
-      "value": 2.5,
-      "unit": "%",
-      "quote": "享最高 2.5% 街口幣回饋"
-     },
-     {
-      "kind": "points",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "5 號會員日 登記搶 $50 街口幣",
-    "slots": [],
-    "rules": [
-     "登記時間:2026/8/1 - 12/5"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-    "order": "register_before_spend",
-    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100",
-    "quota": null,
-    "quota_quote": "回饋金額有限，先拿先贏",
-    "review": [
-     "登錄時點 2026/08/01 遠早於活動開始日"
-    ],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 30.0,
-      "unit": "%",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 100,
+      "amount": 200,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿 $100"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 50,
-      "unit": "元",
-      "per": "unknown",
-      "quote": "每人最高拿 $50 街口幣"
-     }
-    ],
-    "new_users_only": "no",
-    "new_users_quote": "不分會員等級可登記",
-    "where": "指定通路",
-    "how": "",
-    "limited": "yes",
-    "limited_quote": "回饋金額有限，先拿先贏",
-    "sold_out": []
-   },
-   {
-    "name": "新戶限定｜送$50街口券",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 50.0,
-      "unit": "元",
-      "quote": "即可領取專屬$50街口券"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "yes",
-    "new_users_quote": "活動期間內「首次註冊」街口支付",
-    "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
-  "review": [],
-  "content_hash": "a047e1d35490a176",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "jkopay-ed83bd1f86",
-  "provider_id": "jkopay",
-  "provider_name": "街口支付",
-  "title": "2026/10/6-12/31 週一飲料主題日，最高享 40%",
-  "aliases": [],
-  "url": "https://mkt.jkopay.com/zh-TW/campaign/jkodrink",
-  "period_start": "2026-10-06",
-  "period_end": "2026-12-31",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "required",
-  "registration_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
-  "offers": [
-   {
-    "name": "週週喝飲料享30%",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/1 - 12/31 每月 1 號開放登記當月回饋",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkodrink"
-      }
-     },
-     {
-      "start": "2026-12-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "2026/10/1 - 12/31 每月 1 號開放登記當月回饋",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkodrink"
-      }
-     }
-    ],
-    "rules": [
-     "2026/10/1 - 12/31 每月 1 號開放登記當月回饋"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "每月 1 號開放登記當月回饋",
-    "order": "register_before_spend",
-    "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
-    "quota": null,
-    "quota_quote": "每週回饋金額 $6,900",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "percent",
-      "value": 30.0,
-      "unit": "%",
-      "quote": "單筆實際支付金額滿 $50 享 30% 即時回饋"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 50,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆實際支付金額滿 $50 享 30% 即時回饋"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 15,
-      "unit": "元",
-      "per": "txn",
-      "quote": "最高可回饋 $15 街口幣"
-     },
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "week",
-      "quote": "每人每週限回饋一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "指定飲料/咖啡店家",
-    "how": "使用街口支付付款",
-    "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
-    "sold_out": []
-   },
-   {
-    "name": "指定付款最高10%回饋",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "回饋引句不在原文中：最高享 2.5% 街口幣回饋"
-    ],
-    "rewards": [
-     {
-      "kind": "percent",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "享全通路筆筆 10% 街口幣回饋"
-     },
-     {
-      "kind": "percent",
-      "value": 3.5,
-      "unit": "%",
-      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
-     },
-     {
-      "kind": "percent",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "5 號會員日 登記搶 $50 街口幣",
-    "slots": [],
-    "rules": [
-     "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-    "order": "register_before_spend",
-    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
-    "quota": null,
-    "quota_quote": "回饋金額有限，先拿先贏",
-    "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
-    ],
-    "rewards": [
-     {
-      "kind": "percent",
-      "value": 30.0,
-      "unit": "%",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 100,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 50,
-      "unit": "元",
-      "per": "unknown",
-      "quote": "每人最高拿 $50 街口幣"
-     }
-    ],
-    "new_users_only": "no",
-    "new_users_quote": "不分會員等級可登記會員日街口幣回饋活動",
-    "where": "指定通路",
-    "how": "",
-    "limited": "yes",
-    "limited_quote": "回饋金額有限，先拿先贏",
-    "sold_out": []
-   },
-   {
-    "name": "新戶限定｜送$50街口券",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 50.0,
-      "unit": "元",
-      "quote": "即可領取專屬$50街口券"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "yes",
-    "new_users_quote": "活動期間內「首次註冊」街口支付",
-    "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
-  "review": [],
-  "content_hash": "d6517dead6690b29",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "jkopay-fcba35d483",
-  "provider_id": "jkopay",
-  "provider_name": "街口支付",
-  "title": "感恩節最高送 1 萬鑽券",
-  "aliases": [],
-  "url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
-  "period_start": "2026-11-15",
-  "period_end": "2026-11-30",
-  "category": "",
-  "terms_source": "external",
-  "external_url": "https://v2ig.cn/qn8qOEB7pUU/",
-  "is_offer": "unknown",
-  "registration": "unknown",
-  "registration_quote": "",
-  "offers": [],
-  "title_sold_out": [],
-  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
-  "review": [
-   "條款在合作方網站，未抽取，請點官方頁確認"
-  ],
-  "content_hash": "8adc2ad9565193a8",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "jkopay-ffb5885c66",
-  "provider_id": "jkopay",
-  "provider_name": "街口支付",
-  "title": "週日去萬家福、樂家康最划算！",
-  "aliases": [],
-  "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-27",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "required",
-  "registration_quote": "需先至「街口支付」活動頁領券，付款時才得以折券。",
-  "offers": [
-   {
-    "name": "每週日限定｜領券享8%",
-    "slots": [
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "領券時間:2026/7/1(三) - 12/27(日) 每月 1 號開放領取當月券",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza"
-      }
-     },
-     {
-      "start": "2026-12-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "領券時間:2026/7/1(三) - 12/27(日) 每月 1 號開放領取當月券",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza"
-      }
-     }
-    ],
-    "rules": [
-     "領券時間:2026/7/1(三) - 12/27(日) 每月 1 號開放領取當月券"
-    ],
-    "reregister": "each_period",
-    "reregister_quote": "每月 1 號開放領取當月券",
-    "order": "register_before_spend",
-    "order_quote": "需先至「街口支付」活動頁領券，付款時才得以折券。",
-    "quota": 860,
-    "quota_quote": "每週限量折抵 860名",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "discount",
-      "value": 8.0,
-      "unit": "%",
-      "quote": "單筆消費滿 $600 享 8% 優惠，最高可折抵 $50"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 600,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿 $600 享 8% 優惠"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 50,
-      "unit": "元",
-      "per": "txn",
-      "quote": "最高可折抵 $50"
+      "quote": "最高可折抵 $200"
      },
      {
       "amount": 1,
@@ -5616,57 +5496,14 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "指定萬家福（量販）、樂家康（超市）門市及部分 Mia C’bon 門市",
+    "where": "指定電商品牌",
     "how": "使用街口支付",
     "limited": "yes",
-    "limited_quote": "每週限量折抵 860名",
+    "limited_quote": "限量 600 張",
     "sold_out": []
    },
    {
-    "name": "電商、旅遊消費滿額，送$20街口券",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 4500,
-    "quota_quote": "每券限量 4500 名",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 20.0,
-      "unit": "元",
-      "quote": "即可獲得 「萬家福、樂家康 $20 折抵券」 一張"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1000,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿$1,000之消費門檻"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "unknown",
-      "quote": "每券限使用一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "指定電商與旅遊通路",
-    "how": "使用街口支付付款",
-    "limited": "yes",
-    "limited_quote": "每券限量 4500 名",
-    "sold_out": []
-   },
-   {
-    "name": "指定付款最高10%回饋",
+    "name": "指定付款｜最高 10% 回饋",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -5682,6 +5519,12 @@
       "value": 10.0,
       "unit": "%",
       "quote": "享全通路筆筆 10% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "最高享 3.5% 街口幣回饋"
      },
      {
       "kind": "points",
@@ -5710,32 +5553,6 @@
     "name": "5 號會員日 登記搶 $50 街口幣",
     "slots": [
      {
-      "start": "2026-08-01T00:00:00+08:00",
-      "end": "2026-12-05T23:59:00+08:00",
-      "kind": "range",
-      "origin": "explicit",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "登記時間:2026/8/1 - 12/5",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza"
-      }
-     },
-     {
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza"
-      }
-     },
-     {
       "start": "2026-12-01T00:00:00+08:00",
       "end": null,
       "kind": "opens_at",
@@ -5745,7 +5562,7 @@
       "note": "",
       "evidence": {
        "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza"
+       "url": "https://mkt.jkopay.com/zh-TW/event/shopline202612"
       }
      }
     ],
@@ -5759,7 +5576,9 @@
     "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
     "quota": null,
     "quota_quote": "回饋金額有限，先拿先贏",
-    "review": [],
+    "review": [
+     "登錄時點 2026/08/01 遠早於活動開始日"
+    ],
     "rewards": [
      {
       "kind": "points",
@@ -5825,8 +5644,812 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "d73c467575edfe64",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "content_hash": "8bd2c3f080082b71",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "jkopay-ec66964cac",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "Klook 年終慶",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/klook",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！",
+  "offers": [
+   {
+    "name": "週日最高享7%回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "每週回饋上限 $7,000",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 7.0,
+      "unit": "%",
+      "quote": "單筆消費滿 $2,500 享 7% 即時回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 2500,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $2,500 享 7% 即時回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 175,
+      "unit": "元",
+      "per": "txn",
+      "quote": "最高回饋 $175 街口幣"
+     },
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "week",
+      "quote": "每人每週限回饋一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "Klook 官網及 APP、Klook 街口專區、Klook 街口客運、Klook 街口高鐵客運",
+    "how": "使用街口支付付款",
+    "limited": "yes",
+    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
+    "sold_out": []
+   },
+   {
+    "name": "期間限定加碼最高7.5%",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "各活動回饋金額有限、先回饋先贏",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 7.5,
+      "unit": "%",
+      "quote": "單筆消費滿額享最高 7.5% 回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 750,
+      "unit": "元",
+      "per": "unknown",
+      "quote": "最高回饋 $750 街口幣"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "Klook 街口專區",
+    "how": "使用街口支付付款",
+    "limited": "yes",
+    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
+    "sold_out": []
+   },
+   {
+    "name": "週日全球一日遊92折",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 100,
+    "quota_quote": "(每週限量 100 組)",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 92.0,
+      "unit": "折",
+      "quote": "即享 92 折 ，最高可折 $200"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "最高可折 $200"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "Klook 官網及 APP",
+    "how": "使用「每週日街口專屬優惠碼序號」",
+    "limited": "yes",
+    "limited_quote": "(每週限量 100 組)",
+    "sold_out": []
+   },
+   {
+    "name": "Klook 優惠再加碼",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 500,
+    "quota_quote": "(總共 500 組)",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 95.0,
+      "unit": "折",
+      "quote": "即享 95 折，最高可折 $1,000"
+     },
+     {
+      "kind": "discount",
+      "value": 96.0,
+      "unit": "折",
+      "quote": "即享 96 折，最高可折抵 $100"
+     },
+     {
+      "kind": "discount",
+      "value": 5.0,
+      "unit": "折",
+      "quote": "即享 5 折，最高可折 $100"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unknown",
+      "quote": "優惠碼每個帳號限使用 1 次"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "不限 Klook 新舊客",
+    "where": "Klook 官網及 APP",
+    "how": "使用「街口專屬優惠碼序號」",
+    "limited": "yes",
+    "limited_quote": "(限量 300 組、優惠碼每個帳號限使用 1 次))",
+    "sold_out": []
+   },
+   {
+    "name": "指定付款｜最高10%回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "筆筆 10% 街口幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "最高享 3.5% 街口幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」 付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "5 號會員日 登記搶 $50 街口幣",
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/klook"
+      }
+     }
+    ],
+    "rules": [
+     "登記時間:2026/8/1 - 12/5",
+     "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "order": "register_before_spend",
+    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
+    "quota": null,
+    "quota_quote": "回饋金額有限，先拿先贏",
+    "review": [
+     "登錄時點 2026/08/01 遠早於活動開始日"
+    ],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 30.0,
+      "unit": "%",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "unknown",
+      "quote": "每人最高拿 $50 街口幣"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "不分會員等級可登記會員日街口幣回饋活動",
+    "where": "指定通路",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "回饋金額有限，先拿先贏",
+    "sold_out": []
+   },
+   {
+    "name": "新戶限定｜送$50街口券",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50.0,
+      "unit": "元",
+      "quote": "即可領取專屬$50街口券"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "yes",
+    "new_users_quote": "活動期間內「首次註冊」街口支付",
+    "where": "指定通路",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [],
+  "content_hash": "b9c45e53db7975c1",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "jkopay-ed83bd1f86",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "2026/10/6-12/31 週一飲料主題日，最高享 40%",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/jkodrink",
+  "period_start": "2026-10-06",
+  "period_end": "2026-12-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
+  "offers": [
+   {
+    "name": "週週喝飲料享30%",
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "2026/10/1 - 12/31 每月 1 號開放登記當月回饋",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkodrink"
+      }
+     }
+    ],
+    "rules": [
+     "2026/10/1 - 12/31 每月 1 號開放登記當月回饋"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "每月 1 號開放登記當月回饋",
+    "order": "register_before_spend",
+    "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
+    "quota": null,
+    "quota_quote": "每週回饋金額 $6,900，每人每週限回饋一次，先回饋先贏",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 30.0,
+      "unit": "%",
+      "quote": "單筆實際支付金額滿 $50 享 30% 即時回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆實際支付金額滿 $50 享 30% 即時回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 15,
+      "unit": "元",
+      "per": "txn",
+      "quote": "最高可回饋 $15 街口幣"
+     },
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "week",
+      "quote": "每人每週限回饋一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定飲料/咖啡店家",
+    "how": "使用街口支付付款",
+    "limited": "yes",
+    "limited_quote": "活動採限量名額，額滿將於本活動頁公告。",
+    "sold_out": []
+   },
+   {
+    "name": "指定付款最高10%回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "5 號會員日 登記搶 $50 街口幣",
+    "slots": [],
+    "rules": [
+     "登記時間:2026/8/1 - 12/5"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "order": "register_before_spend",
+    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
+    "quota": null,
+    "quota_quote": "回饋金額有限，先拿先贏",
+    "review": [
+     "登錄時點 2026/08/01 遠早於活動開始日"
+    ],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 30.0,
+      "unit": "%",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "unknown",
+      "quote": "每人最高拿 $50 街口幣"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "不分會員等級可登記會員日街口幣回饋活動",
+    "where": "指定通路",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "回饋金額有限，先拿先贏",
+    "sold_out": []
+   },
+   {
+    "name": "新戶限定｜送$50街口券",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50.0,
+      "unit": "元",
+      "quote": "即可領取專屬$50街口券"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "yes",
+    "new_users_quote": "活動期間內「首次註冊」街口支付",
+    "where": "指定通路",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [],
+  "content_hash": "d272070f655a3fff",
+  "observed_at": "2026-12-02T12:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "jkopay-ffb5885c66",
+  "provider_id": "jkopay",
+  "provider_name": "街口支付",
+  "title": "週日去萬家福、樂家康最划算！",
+  "aliases": [],
+  "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza",
+  "period_start": "2026-07-01",
+  "period_end": "2026-12-27",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "需先至「街口支付」活動頁領券，付款時才得以折券。",
+  "offers": [
+   {
+    "name": "每週日限定｜領券享8%",
+    "slots": [
+     {
+      "start": "2026-12-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "領券時間:2026/7/1(三) - 12/27(日) 每月 1 號開放領取當月券",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza"
+      }
+     }
+    ],
+    "rules": [
+     "領券時間:2026/7/1(三) - 12/27(日) 每月 1 號開放領取當月券"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "每月 1 號開放領取當月券",
+    "order": "register_before_spend",
+    "order_quote": "需先至「街口支付」活動頁領券，付款時才得以折券。",
+    "quota": 860,
+    "quota_quote": "每週限量折抵 860名",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 8.0,
+      "unit": "%",
+      "quote": "單筆消費滿 $600 享 8% 優惠，最高可折抵 $50"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 600,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $600 享 8% 優惠"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "txn",
+      "quote": "最高可折抵 $50"
+     },
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unknown",
+      "quote": "每人每券限使用一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定萬家福（量販）、樂家康（超市）門市及部分 Mia C’bon 門市",
+    "how": "使用街口支付",
+    "limited": "yes",
+    "limited_quote": "每週限量折抵 860名，每人每券限使用一次，先折先贏",
+    "sold_out": []
+   },
+   {
+    "name": "藥妝、藥局、百貨消費滿額",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 2500,
+    "quota_quote": "每券限量 2500 名",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 20.0,
+      "unit": "元",
+      "quote": "即可獲得「萬家福、樂家康 $20 折抵券」 一張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 800,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿$800之消費門檻"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unknown",
+      "quote": "每券限使用一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定藥妝、藥局、百貨通路",
+    "how": "使用街口支付付款",
+    "limited": "yes",
+    "limited_quote": "每券限量 2500 名，每券限使用一次，名額有限，先折先贏",
+    "sold_out": []
+   },
+   {
+    "name": "指定付款最高10%回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "5 號會員日 登記搶 $50 街口幣",
+    "slots": [
+     {
+      "start": "2026-08-01T00:00:00+08:00",
+      "end": "2026-12-05T23:59:00+08:00",
+      "kind": "range",
+      "origin": "explicit",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "登記時間:2026/8/1 - 12/5",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza"
+      }
+     }
+    ],
+    "rules": [
+     "登記時間:2026/8/1 - 12/5"
+    ],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "register_before_spend",
+    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 30.0,
+      "unit": "%",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "unknown",
+      "quote": "每人最高拿 $50 街口幣"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "不分會員等級可登記會員日街口幣回饋活動",
+    "where": "指定通路",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "回饋金額有限，先拿先贏",
+    "sold_out": []
+   },
+   {
+    "name": "新戶限定｜送$50街口券",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50.0,
+      "unit": "元",
+      "quote": "即可領取專屬$50街口券"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "yes",
+    "new_users_quote": "「首次註冊」街口支付",
+    "where": "指定通路",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
+  "review": [],
+  "content_hash": "fe904dc41596a5be",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  }
 ]

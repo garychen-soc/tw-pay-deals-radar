@@ -1,0 +1,71 @@
+{
+ "key": "0f9bbf7f223f9c07e45e9d1b",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-02T04:53:41+00:00",
+ "title": "【7-ELEVEN】聖誕購物節用 iPASS MONEY APP 付款，每滿 999 元現折 100 元！",
+ "duration_ms": 5940,
+ "cost_usd": 0.0349516,
+ "usage": {
+  "input": 2,
+  "output": 538,
+  "cache_creation": 7218,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "折扣後實際結帳金額每滿 999 元現折 100 元。"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "結帳時開啟 iPASS MONEY APP「付款碼」完成付款，折扣後實際結帳金額每滿 999 元現折 100 元。"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 100,
+      "unit": "元",
+      "quote": "折扣後實際結帳金額每滿 999 元現折 100 元。"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 999,
+      "unit": "元",
+      "per": "txn",
+      "quote": "折扣後實際結帳金額每滿 999 元現折 100 元。"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "全台 7-ELEVEN 便利商店實體通路",
+    "how": "結帳時開啟 iPASS MONEY APP「付款碼」完成付款",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動總折抵上限 3 萬份，用完即止"
+    },
+    "quota": {
+     "seats": 30000,
+     "quote": "本活動總折抵上限 3 萬份，用完即止"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

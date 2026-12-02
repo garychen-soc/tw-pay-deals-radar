@@ -56,7 +56,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "ef006cc70962829b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -116,7 +116,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "f4a9d9f82701fb5b",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -189,7 +189,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "83443555826b2a80",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -255,7 +255,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "e2030cfa09a0a3fe",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -315,7 +315,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "c33e766a4febefe7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -382,7 +382,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "10935f6ba5ac976d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -435,7 +435,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "05337b1e841022b7",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -497,7 +497,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "1332d946bc39651d",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -557,7 +557,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "ab3a01d70a6ecabc",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -624,7 +624,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "fd636067da4cfe5a",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -684,7 +684,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "d1bf2f416455d103",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -803,7 +803,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "ba6f1bca72477ce0",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -881,7 +881,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "071cc563ea9bce57",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -980,7 +980,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "aaed9e309d5bd733",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1002,19 +1002,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-15T00:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "須於刷卡次月15 日起至月底前於「遠銀官網首頁 → 信用卡 → 信用卡優惠 → 信用卡活動登錄專區」登錄",
-       "url": "https://www.pluspay.com.tw/Campaign/Promotion/202607Events"
-      }
-     },
      {
       "start": "2026-11-15T00:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -1082,19 +1069,6 @@
    {
     "name": "",
     "slots": [
-     {
-      "start": "2026-10-15T00:00:00+08:00",
-      "end": "2026-10-31T23:59:00+08:00",
-      "kind": "range",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "須於刷卡次月15 日起至月底前於「遠銀官網首頁 → 信用卡 → 信用卡優惠 → 信用卡活動登錄專區」登錄",
-       "url": "https://www.pluspay.com.tw/Campaign/Promotion/202607Events"
-      }
-     },
      {
       "start": "2026-11-15T00:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
@@ -1164,7 +1138,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "f47832eff1d13770",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1231,7 +1205,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "038f02c04efd90dd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1428,7 +1402,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "0b291ce74c2bba0c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1495,7 +1469,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "9e3dc40cb0d14dcd",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1558,7 +1532,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "146b71328d8ad3ca",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1625,67 +1599,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "78c1f2669b3d0aca",
-  "observed_at": "2026-11-30T08:52:56+08:00",
-  "stale": false
- },
- {
-  "id": "pluspay-acab935c08",
-  "provider_id": "pluspay",
-  "provider_name": "全盈+PAY",
-  "title": "TWQR金門風華Pay享10%回饋。",
-  "aliases": [],
-  "url": "https://www.pluspay.com.tw/Campaign/Promotion/202608Events",
-  "period_start": null,
-  "period_end": "2026-11-30",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "筆消費不限金額享10%之現金回饋或點數回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限60萬元",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "percent",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "筆消費不限金額享10%之現金回饋或點數回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 200,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "活動期間每帳戶合計最高回饋新臺幣(以下同)200元現金或等值點數"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限60萬元，如達本活動回饋總金額上限，本活動即終止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
-  "review": [],
-  "content_hash": "7812921f712b3741",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1752,7 +1666,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "445bcacbd9811833",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1850,7 +1764,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "4d0e0ef660b0a5d4",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1923,7 +1837,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "914eeecac44c9d75",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -1996,7 +1910,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "8db5c21d1f85f546",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2110,7 +2024,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "7feca6b8ae165010",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2269,7 +2183,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "08cf0b0cad20f444",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2383,7 +2297,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "bbb35c993131663c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2499,7 +2413,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "7a90030f23db631c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2613,7 +2527,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "014a8e9dc85b2444",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2673,7 +2587,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "18ef932f1050da47",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2756,7 +2670,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "119175e0a154deed",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2825,7 +2739,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "a0366126dfcd701c",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  },
  {
@@ -2896,7 +2810,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "beb52ab2e092f163",
-  "observed_at": "2026-11-30T08:52:56+08:00",
+  "observed_at": "2026-12-02T12:50:10+08:00",
   "stale": false
  }
 ]

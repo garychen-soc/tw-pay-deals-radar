@@ -1,0 +1,71 @@
+{
+ "key": "cf2caea1b94084e2444d13fe",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-02T04:53:44+00:00",
+ "title": "嗶Xiaomi Watch S5 41mm完成任務送500元加值金",
+ "duration_ms": 4507,
+ "cost_usd": 0.0291616,
+ "usage": {
+  "input": 2,
+  "output": 507,
+  "cache_creation": 5848,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "完成「新增悠遊卡」任務，可獲500元加值金，本活動總限量500名"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "於活動期間內，購買台灣小米販售之Xiaomi Watch S5 41mm，完成「新增悠遊卡」任務，可獲500元加值金"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 500,
+      "unit": "元",
+      "quote": "可獲500元加值金"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每一手錶裝置限領一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "購買台灣小米販售之Xiaomi Watch S5 41mm",
+    "how": "完成「新增悠遊卡」任務",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動總限量500名，每一手錶裝置限領一次，先領先得，送完為止"
+    },
+    "quota": {
+     "seats": 500,
+     "quote": "本活動總限量500名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

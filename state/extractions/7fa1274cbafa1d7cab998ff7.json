@@ -1,0 +1,379 @@
+{
+ "key": "7fa1274cbafa1d7cab998ff7",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-02T04:55:02+00:00",
+ "title": "康是美領券滿 $666 現折 $66",
+ "duration_ms": 13338,
+ "cost_usd": 0.0583896,
+ "usage": {
+  "input": 2,
+  "output": 2467,
+  "cache_creation": 8255,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆消費滿 $666 即可折抵 $66！（每人限折抵1次，先折先贏！）"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "先領取上方街口券，並於活動時間至「康是美適用實體門市」使用「街口支付」單筆消費滿 $666 即可折抵 $66！"
+  },
+  "subs": [
+   {
+    "name": "領$66街口券",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 66,
+      "unit": "元",
+      "quote": "單筆消費滿 $666 即可折抵 $66！"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 666,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $666 即可折抵 $66！"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每人限折抵1次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "康是美適用實體門市",
+    "how": "使用「街口支付」",
+    "limited": {
+     "value": "yes",
+     "quote": "先折先贏！"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "領券時間:2026/12/1（二）- 12/13（日）",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 13,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "once",
+     "quote": "每人限折抵1次"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "先領取上方街口券，並於活動時間至「康是美適用實體門市」使用「街口支付」"
+    }
+   },
+   {
+    "name": "最高7%街口幣再加碼",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 7,
+      "unit": "%",
+      "quote": "消費不限金額可享加碼 7% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 70,
+      "unit": "元",
+      "per": "day",
+      "quote": "每人每日上限 $70"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "康是美適用實體門市",
+    "how": "使用街口支付付款",
+    "limited": {
+     "value": "yes",
+     "quote": "每日預算用完為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "每日預算用完為止"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "於街口支付 App 活動頁登記「康是美加碼7%回饋」，並於「康是美適用實體門市」使用街口支付付款"
+    }
+   },
+   {
+    "name": "抽 $66 OPENPOINT 5,000點",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5000,
+      "unit": "點",
+      "quote": "即可享「OPENPOINT點數5,000點」抽獎資格，共抽10名"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1,
+      "unit": "筆",
+      "per": "campaign",
+      "quote": "使用街口支付完成任一筆消費"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "康是美適用實體門市",
+    "how": "使用街口支付完成任一筆消費",
+    "limited": {
+     "value": "yes",
+     "quote": "共抽10名，合計共5萬點"
+    },
+    "quota": {
+     "seats": 10,
+     "quote": "共抽10名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "華南銀行",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "全通路",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "豬富卡",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "精選通路",
+    "how": "若選擇使用「台新街口豬富卡」付款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "街利存",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "若選擇使用「街利存帳戶」 付款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "街口帳戶",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1,
+      "unit": "%",
+      "quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "若選擇使用「街口帳戶」 付款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "新戶限定｜送 $50 街口券",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "即可領取專屬$50街口券"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "「首次註冊」街口支付，完成「實名認證或身份認證」"
+    },
+    "where": "指定通路",
+    "how": "「首次註冊」街口支付，完成「實名認證或身份認證」，並綁定支付工具後",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
