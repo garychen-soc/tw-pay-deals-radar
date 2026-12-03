@@ -1,0 +1,78 @@
+{
+ "key": "807727503aeb2830c3ca6bb9",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-03T01:07:03+00:00",
+ "title": "【義享時尚廣場】用 iPASS MONEY 當日累積消費滿 888 贈造型一卡通！",
+ "duration_ms": 7822,
+ "cost_usd": 0.047346,
+ "usage": {
+  "input": 2,
+  "output": 565,
+  "cache_creation": 10423,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "當日累積消費滿 888 元，可獲得「造型一卡通」乙份(市值 390 元)。"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "義享卡會員於義享時尚廣場館內指定櫃位使用一卡通 iPASS MONEY APP 開啟「付款碼」付款，當日累積消費滿 888 元"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "gift",
+      "value": 1,
+      "unit": "other",
+      "quote": "可獲得「造型一卡通」乙份(市值 390 元)"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 888,
+      "unit": "元",
+      "per": "day",
+      "quote": "當日累積消費滿 888 元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間每會員限領乙次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "義享時尚廣場館內指定櫃位",
+    "how": "使用一卡通 iPASS MONEY APP 開啟「付款碼」付款",
+    "limited": {
+     "value": "yes",
+     "quote": "總限量 200 份，數量有限，兌完為止"
+    },
+    "quota": {
+     "seats": 200,
+     "quote": "總限量 200 份"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
