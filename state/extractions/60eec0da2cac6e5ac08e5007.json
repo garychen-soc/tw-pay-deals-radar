@@ -1,0 +1,71 @@
+{
+ "key": "60eec0da2cac6e5ac08e5007",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-04T00:52:14+00:00",
+ "title": "減塑Easy Life｜妖山祭減塑行動挑戰",
+ "duration_ms": 5017,
+ "cost_usd": 0.0327056,
+ "usage": {
+  "input": 2,
+  "output": 613,
+  "cache_creation": 6469,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "即可獲得悠遊付「10元現金回饋券」1張"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "出示悠遊付「減塑 Easy Life」活動參加畫面，並攜帶本人記名悠遊卡（該悠遊卡須已綁定於本人悠遊付帳戶中）至現場攤位完成嗶卡，即可獲得悠遊付「10元現金回饋券」1張"
+  },
+  "subs": [
+   {
+    "name": "減塑行動感應｜領$10現金券",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 10,
+      "unit": "元",
+      "quote": "即可獲得悠遊付「10元現金回饋券」1張"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "每會員回饋上限1張"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "於2026年妖山祭活動現場",
+    "how": "攜帶本人記名悠遊卡（該悠遊卡須已綁定於本人悠遊付帳戶中）至現場攤位完成嗶卡",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動限量1,500張，每會員回饋上限1張，依嗶卡時間順序限量回饋，送完為止"
+    },
+    "quota": {
+     "seats": 1500,
+     "quote": "本活動限量1,500張"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

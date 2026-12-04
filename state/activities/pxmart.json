@@ -1,5 +1,796 @@
 [
  {
+  "id": "pxmart-0a33b2efe8",
+  "provider_id": "pxmart",
+  "provider_name": "全聯 PX Pay",
+  "title": "2026Q4全聯卡友日 PX Pay.全支付 週六日消費最高3%活動",
+  "aliases": [],
+  "url": "https://www.pxmart.com.tw/campaign/pxpay-card/2026Q4%E5%85%A8%E8%81%AF%E5%8D%A1%E5%8F%8B%E6%97%A5%20PX%20Pay.%E5%85%A8%E6%94%AF%E4%BB%98%20%E9%80%B1%E5%85%AD%E6%97%A5%E6%B6%88%E8%B2%BB%E6%9C%80%E9%AB%983%25%E6%B4%BB%E5%8B%95",
+  "period_start": "2026-12-04",
+  "period_end": "2026-12-31",
+  "category": "PX Pay",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "指定日單筆全額使用PX Pay/全支付綁定指定銀行信用卡消費滿額贈點",
+  "offers": [
+   {
+    "name": "國泰世華",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 4800,
+    "quota_quote": "限量4,800份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1,200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "玉山銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 12000,
+    "quota_quote": "限量12,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "中國信託",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1500,
+    "quota_quote": "限量1,500份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "台新銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 2000,
+    "quota_quote": "限2,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     },
+     {
+      "kind": "points",
+      "value": 36.0,
+      "unit": "點",
+      "quote": "贈全點36點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "永豐銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 10000,
+    "quota_quote": "活動期間限量10,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "聯邦銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 8000,
+    "quota_quote": "活動期間限量8,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "台北富邦",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 5000,
+    "quota_quote": "活動期間限量5,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "第一銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1500,
+    "quota_quote": "限量1,500份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "彰化銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 4000,
+    "quota_quote": "限量4,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "凱基銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 700,
+    "quota_quote": "活動限量700份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   },
+   {
+    "name": "星展銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1500,
+    "quota_quote": "限量1,500份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間全聯APP會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
+    "limited": "yes",
+    "limited_quote": "活動份數皆為限量，送完即止",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxmart.com.tw/campaign/pxpay-card",
+  "review": [],
+  "content_hash": "1c725f88b81128bb",
+  "observed_at": "2026-12-04T08:50:10+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxmart-1f332b5190",
+  "provider_id": "pxmart",
+  "provider_name": "全聯 PX Pay",
+  "title": "2026Q4全聯卡友日加碼實體信用卡 週六日消費最高3%活動",
+  "aliases": [],
+  "url": "https://www.pxmart.com.tw/campaign/pxpay-card/2026Q4%E5%85%A8%E8%81%AF%E5%8D%A1%E5%8F%8B%E6%97%A5%E5%8A%A0%E7%A2%BC%E5%AF%A6%E9%AB%94%E4%BF%A1%E7%94%A8%E5%8D%A1%20%E9%80%B1%E5%85%AD%E6%97%A5%E6%B6%88%E8%B2%BB%E6%9C%80%E9%AB%983%25%E6%B4%BB%E5%8B%95",
+  "period_start": "2026-12-04",
+  "period_end": "2026-12-31",
+  "category": "信用卡",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "於全聯店內信用卡支付，活動期間單筆消費滿額贈點",
+  "offers": [
+   {
+    "name": "國泰世華",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 2400,
+    "quota_quote": "活動期間限量2,400份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "週六日單筆消費滿1200元贈360福利點"
+     },
+     {
+      "kind": "percent",
+      "value": 2.0,
+      "unit": "%",
+      "quote": "享2%小樹點回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "週六日單筆消費滿1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間每福利卡會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於全聯店內信用卡支付",
+    "how": "信用卡支付",
+    "limited": "yes",
+    "limited_quote": "活動期間限量2,400份",
+    "sold_out": []
+   },
+   {
+    "name": "玉山銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 3000,
+    "quota_quote": "活動期間限量3,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "週六日單筆消費滿1200元贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "週六日單筆消費滿1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每福利卡會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於全聯店內信用卡支付",
+    "how": "信用卡支付",
+    "limited": "yes",
+    "limited_quote": "活動期間限量3,000份",
+    "sold_out": []
+   },
+   {
+    "name": "中國信託",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 7500,
+    "quota_quote": "活動限量7,500份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "週六日單筆消費滿1200元贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "週六日單筆消費滿1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "活動期間每福利卡會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於全聯店內信用卡支付",
+    "how": "信用卡支付",
+    "limited": "yes",
+    "limited_quote": "活動限量7,500份",
+    "sold_out": []
+   },
+   {
+    "name": "台北富邦",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 5000,
+    "quota_quote": "活動期間限量5,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "週六日單筆消費滿1200元贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "週六日單筆消費滿1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每福利卡會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於全聯店內信用卡支付",
+    "how": "信用卡支付",
+    "limited": "yes",
+    "limited_quote": "活動期間限量5,000份",
+    "sold_out": []
+   },
+   {
+    "name": "聯邦銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 3500,
+    "quota_quote": "活動期間限量3,500份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "週六日單筆消費達1200元贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "週六日單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每福利卡會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於全聯店內信用卡支付",
+    "how": "信用卡支付",
+    "limited": "yes",
+    "limited_quote": "活動期間限量3,500份",
+    "sold_out": []
+   },
+   {
+    "name": "第一銀行",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 500,
+    "quota_quote": "活動期間限量500份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 360.0,
+      "unit": "點",
+      "quote": "週六日單筆消費達1200元贈360福利點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "週六日單筆消費達1200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每福利卡會員限贈一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於全聯店內信用卡支付",
+    "how": "信用卡支付",
+    "limited": "yes",
+    "limited_quote": "活動期間限量500份",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxmart.com.tw/campaign/pxpay-card",
+  "review": [],
+  "content_hash": "7d7767a7fd5bab88",
+  "observed_at": "2026-12-04T08:50:10+08:00",
+  "stale": false
+ },
+ {
   "id": "pxmart-2625c34715",
   "provider_id": "pxmart",
   "provider_name": "全聯 PX Pay",
@@ -67,7 +858,7 @@
   "portal_url": "https://www.pxmart.com.tw/campaign/pxpay-card",
   "review": [],
   "content_hash": "75f153a39b5abd88",
-  "observed_at": "2026-12-03T09:04:22+08:00",
+  "observed_at": "2026-12-04T08:50:10+08:00",
   "stale": false
  },
  {
@@ -140,295 +931,7 @@
   "portal_url": "https://www.pxmart.com.tw/campaign/pxpay-card",
   "review": [],
   "content_hash": "de2e759f3c2823de",
-  "observed_at": "2026-12-03T09:04:22+08:00",
-  "stale": false
- },
- {
-  "id": "pxmart-85559d5d79",
-  "provider_id": "pxmart",
-  "provider_name": "全聯 PX Pay",
-  "title": "2026Q4週年慶加碼實體信用卡 週六日消費最高6%活動",
-  "aliases": [],
-  "url": "https://www.pxmart.com.tw/campaign/pxpay-card/2026Q4%E9%80%B1%E5%B9%B4%E6%85%B6%E5%8A%A0%E7%A2%BC%E5%AF%A6%E9%AB%94%E4%BF%A1%E7%94%A8%E5%8D%A1%20%E9%80%B1%E5%85%AD%E6%97%A5%E6%B6%88%E8%B2%BB%E6%9C%80%E9%AB%986%25%E6%B4%BB%E5%8B%95",
-  "period_start": "2026-10-30",
-  "period_end": "2026-12-03",
-  "category": "信用卡",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "於全聯店內信用卡支付，活動期間單筆消費滿額贈點",
-  "offers": [
-   {
-    "name": "國泰世華",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 3000,
-    "quota_quote": "活動期間限量3,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     },
-     {
-      "kind": "percent",
-      "value": 2.0,
-      "unit": "%",
-      "quote": "享2%小樹點回饋"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每福利卡會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "於全聯店內信用卡支付",
-    "how": "信用卡支付",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "玉山銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 5000,
-    "quota_quote": "活動期間限量5,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每福利卡會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "於全聯店內信用卡支付",
-    "how": "信用卡支付",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "中國信託",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 6000,
-    "quota_quote": "活動限量6,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每福利卡會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "於全聯店內信用卡支付",
-    "how": "信用卡支付",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "台北富邦",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 3000,
-    "quota_quote": "活動期間限量3,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每福利卡會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "於全聯店內信用卡支付",
-    "how": "信用卡支付",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "聯邦銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 4500,
-    "quota_quote": "活動期間限量4,500份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每福利卡會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "於全聯店內信用卡支付",
-    "how": "信用卡支付",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "第一銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 500,
-    "quota_quote": "活動期間限量500份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每福利卡會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "於全聯店內信用卡支付",
-    "how": "信用卡支付",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.pxmart.com.tw/campaign/pxpay-card",
-  "review": [],
-  "content_hash": "f13a53baae477381",
-  "observed_at": "2026-12-03T09:04:22+08:00",
+  "observed_at": "2026-12-04T08:50:10+08:00",
   "stale": false
  },
  {
@@ -495,510 +998,7 @@
   "portal_url": "https://www.pxmart.com.tw/campaign/pxpay-card",
   "review": [],
   "content_hash": "cd91f016d56cbf75",
-  "observed_at": "2026-12-03T09:04:22+08:00",
-  "stale": false
- },
- {
-  "id": "pxmart-97300f5f71",
-  "provider_id": "pxmart",
-  "provider_name": "全聯 PX Pay",
-  "title": "2026Q4週年慶加碼 PX Pay.全支付 週六日消費最高6%活動",
-  "aliases": [],
-  "url": "https://www.pxmart.com.tw/campaign/pxpay-card/2026Q4%E9%80%B1%E5%B9%B4%E6%85%B6%E5%8A%A0%E7%A2%BC%20PX%20Pay.%E5%85%A8%E6%94%AF%E4%BB%98%20%E9%80%B1%E5%85%AD%E6%97%A5%E6%B6%88%E8%B2%BB%E6%9C%80%E9%AB%986%25%E6%B4%BB%E5%8B%95",
-  "period_start": "2026-10-30",
-  "period_end": "2026-12-03",
-  "category": "PX Pay",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "指定日單筆全額使用PX Pay/全支付綁定指定銀行信用卡消費滿額贈點",
-  "offers": [
-   {
-    "name": "國泰世華",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 6000,
-    "quota_quote": "限量6,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1,300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "玉山銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 15000,
-    "quota_quote": "限量15,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "中國信託",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1000,
-    "quota_quote": "限量1,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "台新銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 2500,
-    "quota_quote": "台新Pay共享活動份數，限2,500份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     },
-     {
-      "kind": "points",
-      "value": 78.0,
-      "unit": "點",
-      "quote": "贈全點78點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "永豐銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 6000,
-    "quota_quote": "活動期間限量6,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "聯邦銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 11000,
-    "quota_quote": "活動期間限量11,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "台北富邦",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 3000,
-    "quota_quote": "活動期間限量3,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "第一銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 3000,
-    "quota_quote": "限量3,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "彰化銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 3000,
-    "quota_quote": "限量3,000份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "凱基銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 900,
-    "quota_quote": "活動限量900份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   },
-   {
-    "name": "星展銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 1200,
-    "quota_quote": "限量1,200份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 780.0,
-      "unit": "點",
-      "quote": "贈780福利點"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費達1300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "活動期間全聯APP會員限贈一次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "於全聯行動APP_PX Pay/全支付綁定指定銀行信用卡",
-    "limited": "yes",
-    "limited_quote": "活動份數皆為限量，送完即止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.pxmart.com.tw/campaign/pxpay-card",
-  "review": [],
-  "content_hash": "39cec3f5773b1ea9",
-  "observed_at": "2026-12-03T09:04:22+08:00",
+  "observed_at": "2026-12-04T08:50:10+08:00",
   "stale": false
  }
 ]

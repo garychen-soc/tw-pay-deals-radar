@@ -1,0 +1,78 @@
+{
+ "key": "a607f5d60246f987b04ffcd3",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-04T00:52:00+00:00",
+ "title": "【限定】首次綁定國泰世華信用卡，最高50全點限量回饋！",
+ "duration_ms": 6537,
+ "cost_usd": 0.04886,
+ "usage": {
+  "input": 2,
+  "output": 592,
+  "cache_creation": 10734,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "首次綁定國泰世華銀行信用卡，單筆消費滿200元，享50全點回饋"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "使用全支付首次綁定之國泰世華銀行信用卡付款，單筆消費滿200元，享50全點回饋"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 50,
+      "unit": "點",
+      "quote": "單筆消費滿200元，享50全點回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿200元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "點",
+      "per": "campaign",
+      "quote": "每一全支付帳號最高享50全點回饋"
+     }
+    ],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "凡於活動期間內首次完成綁定國泰世華銀行信用卡之用戶，皆符合本活動參與資格"
+    },
+    "where": "",
+    "how": "使用全支付首次綁定之國泰世華銀行信用卡付款",
+    "limited": {
+     "value": "yes",
+     "quote": "回饋限量1,000,000全點，按首次成功綁定後並於活動期間內之消費優先順序計算，贈完為止。"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "回饋限量1,000,000全點"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
