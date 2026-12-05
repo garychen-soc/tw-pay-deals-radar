@@ -1,0 +1,90 @@
+{
+ "key": "7f6b5cb4868a189d0d6399e8",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-05T00:52:21+00:00",
+ "title": "【微風聖誕慶】 悠遊付滿額最高回饋15%",
+ "duration_ms": 4719,
+ "cost_usd": 0.0335196,
+ "usage": {
+  "input": 2,
+  "output": 606,
+  "cache_creation": 6690,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "當日單筆消費達以下門檻，即贈對應金額之微風紙本酬賓券1份"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間於微風廣場、微風南京、微風信義、微風南山、微風松高使用悠遊付消費滿額之人，視同參加本活動，為活動參加人。"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 100,
+      "unit": "元",
+      "quote": "100元微風酬賓券"
+     },
+     {
+      "kind": "coupon",
+      "value": 600,
+      "unit": "元",
+      "quote": "600元微風酬賓券"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 2500,
+      "unit": "元",
+      "per": "day",
+      "quote": "當日單筆消費達以下門檻"
+     },
+     {
+      "amount": 12000,
+      "unit": "元",
+      "per": "day",
+      "quote": "12,000元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "活動期間每戶最高兌換3份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "微風廣場、微風南京、微風信義、微風南山、微風松高",
+    "how": "使用悠遊付",
+    "limited": {
+     "value": "yes",
+     "quote": "總回饋上限800份，總額8萬元"
+    },
+    "quota": {
+     "seats": 800,
+     "quote": "總回饋上限800份，總額8萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
