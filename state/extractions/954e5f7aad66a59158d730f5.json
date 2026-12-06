@@ -1,0 +1,71 @@
+{
+ "key": "954e5f7aad66a59158d730f5",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-06T11:02:42+00:00",
+ "title": "(活動額滿)東森購物刷台灣Pay回饋加倍享20%",
+ "duration_ms": 7316,
+ "cost_usd": 0.04376,
+ "usage": {
+  "input": 2,
+  "output": 538,
+  "cache_creation": 9594,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆消費不限金額享20%現金回饋"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間至活動地點使用「台灣Pay」(限金融卡/帳戶/信用卡)進行消費，單筆消費不限金額享20%現金回饋"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 20,
+      "unit": "%",
+      "quote": "單筆消費不限金額享20%現金回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆交易最高回饋新臺幣(以下同)1,000元"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "東森購物網(https://www.etmall.com.tw)及東森購物APP",
+    "how": "使用「台灣Pay」(限金融卡/帳戶/信用卡)進行消費",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動回饋總金額55萬元為上限，額滿為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "本活動回饋總金額55萬元為上限，額滿為止"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
