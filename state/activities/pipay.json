@@ -56,74 +56,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "a30dd3b348ab14cd",
-  "observed_at": "2026-12-06T08:55:14+08:00",
-  "stale": false
- },
- {
-  "id": "pipay-130b58676f",
-  "provider_id": "pipay",
-  "provider_name": "Pi 拍錢包",
-  "title": "⏰限量搶！買Uber/Uber Eats抵用券滿$200 贈Uber One免費會籍兩個月💎",
-  "aliases": [],
-  "url": "https://web.piapp.com.tw/events-pi-tickets-ubereats-202611/",
-  "period_start": "2026-11-23",
-  "period_end": "2026-12-06",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "活動期間內於拍享券購買 (兌換) 本活動頁面的 Uber/Uber Eats $200 (含) 以上餘額型抵用券並於 2026/12/6 前使用 (於 Uber/Uber Eats 歸戶) 完畢，即可獲得一組「Uber One 免費會籍兩個月」連結。",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 500,
-    "quota_quote": "限量前 500 組",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "gift",
-      "value": 2.0,
-      "unit": "other",
-      "quote": "即可獲得一組「Uber One 免費會籍兩個月」連結。"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 200,
-      "unit": "元",
-      "per": "txn",
-      "quote": "本活動限單筆購買面額 200 元 (含) 以上抵用券並歸戶使用"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "份",
-      "per": "campaign",
-      "quote": "每個 Uber / Uber Eats 帳號僅能獲取一份「Uber One 免費會籍兩個月」"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "拍享券購買 (兌換) 本活動頁面的 Uber/Uber Eats $200 (含) 以上餘額型抵用券",
-    "how": "使用 (於 Uber/Uber Eats 歸戶) 完畢",
-    "limited": "yes",
-    "limited_quote": "單一會員僅有一次獲獎機會，限量前 500 組，贈完為止。",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://web.piapp.com.tw/events/",
-  "review": [],
-  "content_hash": "23b8f9a460719df7",
-  "observed_at": "2026-12-06T08:55:14+08:00",
+  "observed_at": "2026-12-07T09:14:24+08:00",
   "stale": false
  },
  {
@@ -255,7 +188,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "d3f1ceea4db5f3d0",
-  "observed_at": "2026-12-06T08:55:14+08:00",
+  "observed_at": "2026-12-07T09:14:24+08:00",
   "stale": false
  },
  {
@@ -343,7 +276,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "edf697a8eeff516e",
-  "observed_at": "2026-12-06T08:55:14+08:00",
+  "observed_at": "2026-12-07T09:14:24+08:00",
   "stale": false
  },
  {
@@ -439,7 +372,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "e952ad44fc957b37",
-  "observed_at": "2026-12-06T08:55:14+08:00",
+  "observed_at": "2026-12-07T09:14:24+08:00",
   "stale": false
  },
  {
@@ -634,7 +567,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "794b4386793f932d",
-  "observed_at": "2026-12-06T08:55:14+08:00",
+  "observed_at": "2026-12-07T09:14:24+08:00",
   "stale": false
  },
  {
@@ -855,7 +788,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "fb495abec57f465e",
-  "observed_at": "2026-12-06T08:55:14+08:00",
+  "observed_at": "2026-12-07T09:14:24+08:00",
   "stale": false
  },
  {
@@ -1093,7 +1026,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "273427f726b97e37",
-  "observed_at": "2026-12-06T08:55:14+08:00",
+  "observed_at": "2026-12-07T09:14:24+08:00",
   "stale": false
  }
 ]
