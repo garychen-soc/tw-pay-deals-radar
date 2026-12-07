@@ -4,46 +4,6 @@
 # 本批原文抓取日 2026-11-06（台北）；四大宗 36 筆＋長尾 7 家 21 筆。content_hash 不同（官方頁改版）的筆數評分時列為 stale、不計分。
 # 由兩個獨立標註者依原文建立，評分 diff 一律回原文仲裁後才改 golden 或改程式。
 
-- id: easywallet-01
-  provider: easywallet
-  url: https://easywallet.easycard.com.tw/benefit/content?id=1764668818
-  title: 【誠品生活5號會員日】悠遊付滿額最高享8%
-  content_hash: 45cd3b2fff5b15f9
-  is_offer: 'yes'
-  registration: not_required
-  rewards:
-  - unit: 元
-    value: 50
-  - unit: 元
-    value: 100
-  - unit: '%'
-    value: 8
-  min_spend:
-  - amount: 888
-    unit: 元
-  - amount: 3000
-    unit: 元
-  caps:
-  - amount: 3
-    unit: 份
-  sold_out:
-  - scope_start: '2026-04-05'
-    scope_end: '2026-04-05'
-    quote: 4月5號會員日滿888元贈50元券活動，限量500份於4/5(日)19:47已額滿
-  - scope_start: '2026-06-05'
-    scope_end: '2026-06-05'
-    quote: 6月5號會員日滿888元贈50元券活動，限量500份於6/5(五)21:10已額滿
-  - scope_start: '2026-07-05'
-    scope_end: '2026-07-05'
-    quote: 7月5號會員日滿888元贈50元券活動，限量500份於7/5(日)21:39已額滿
-  - scope_start: '2026-09-05'
-    scope_end: '2026-09-05'
-    quote: 9月5號會員日滿888元贈50元券活動，限量500份於9/5(六)19:37已額滿
-  quotes:
-  - 單筆滿888元贈50元悠遊付現金回饋券1份，單筆可累贈，每戶每月回饋上限3份，每月回饋上限500份
-  - 單筆滿3,000元加贈100元悠遊付現金回饋券1份
-  - 享最高8%回饋
-  note: 活動僅每月5號，額滿各限當月5號(單日)，故 scope 取該日。8% 為標題宣稱最高回饋率。每月500/100份為總量不入caps。
 - id: easywallet-02
   is_offer: true
   registration: required
@@ -187,21 +147,11 @@
   title: 7-ELEVEN 嗶悠遊卡結帳滿$500現折$50
   content_hash: 4b7454ed10311622
 - id: easywallet-07
-  provider: easywallet
-  url: https://easywallet.easycard.com.tw/benefit/content?id=1789526598
-  title: 【指定餐廳】 悠遊付週週領券最高回饋13%
-  content_hash: 06e1a0647f218e87
   is_offer: 'yes'
   registration: required
   rewards:
   - unit: '%'
     value: 8
-  - unit: '%'
-    value: 3
-  - unit: '%'
-    value: 2
-  - unit: '%'
-    value: 13
   min_spend:
   - amount: 100
     unit: 元
@@ -216,12 +166,15 @@
     unit: 份
   sold_out: []
   quotes:
-  - 悠遊付會員於指定領券頁面可領取下列主題之現金回饋券
   - 至指定日常餐飲品牌單筆滿百元可抵用1張主題券，每券回饋上限15元
   - 至指定聚餐品牌單筆滿千元可抵用1張主題券，每券回饋上限150元
-  - 疊加優惠最高享13%回饋
   - 活動期間每主題券每會員每週限領取1張
-  note: 需領券→required。3%/2%/13% 為疊加他活動與標題宣稱；15/150元為每券上限(每週每人限領1張)，歸為 caps 略不確定。每週用券上限3,500/200張為總量。；11-06 仲裁補記：活動期間每主題券每會員每週限領取1張
+  - 悠遊付會員於指定領券頁面可領取下列主題之現金回饋券(下稱主題券)，至指定餐廳品牌以悠遊付消費達門檻享8%回饋
+  note: 2026-12-07 換新。每週四領券=required。3%（月級挑戰）、2%（週五會員日）為另外兩個活動的同享回饋，13% 為三者疊加後的最高值，皆非本活動回饋，不記（評分後更正）。每週用券上限3,500/3,900/200/300張為總量不入caps；「額滿於領券頁面公告」為條件句不算已額滿。每會員每週限領1張記為 1 份。
+  provider: easywallet
+  url: https://easywallet.easycard.com.tw/benefit/content?id=1789526598
+  title: 【指定餐廳】 悠遊付週週領券最高回饋13%
+  content_hash: 2aada8139ed72be3
 - id: easywallet-08
   provider: easywallet
   url: https://easywallet.easycard.com.tw/benefit/content?id=1789555490
@@ -279,20 +232,28 @@
   - 活動期間新會員完成註冊悠遊付立即獲得50元禮包乙份，禮包含10元全通路券、20元飲料券、20元超商券各1張，每月回饋上限計54,000份，活動全期回饋共計162,000份。
   - 活動期間註冊悠遊付視同參加活動，為活動參加人
   note: 新會員註冊即得，註冊本身視同參加，判 not_required(略不確定)。禮包整體記 50 元。每月54,000份為總量。額滿為條件句。；11-06 仲裁：50元禮包內含 10元全通路券、20元飲料券、20元超商券，逐項也算回饋
-- id: gamapay-01
-  provider: gamapay
-  url: https://www.gamapay.com.tw/news.html?id=4909
-  title: 【TWQR x 橘子支付】 逛越多，即可享不同回饋！
-  content_hash: c5e0562a087a92f6
+- id: easywallet-10
   is_offer: 'yes'
-  registration: unknown
-  rewards: []
-  min_spend: []
-  caps: []
+  registration: required
+  rewards:
+  - unit: 元
+    value: 200
+  min_spend:
+  - amount: 1500
+    unit: 元
+  caps:
+  - amount: 1
+    unit: 次
   sold_out: []
   quotes:
-  - '各活動詳情，請見TWQR官方活動網頁:'
-  note: 原文僅標題『逛越多，即可享不同回饋』與外部連結，無任何數值/條件，故僅記is_offer=yes，其餘留空。
+  - 輕鬆領新臺幣(下同)200元現金回饋券1張，每會員限領1次，活動總限量500張
+  - 於試乘完成後，由門市人員協助即可掃描QR Code領券
+  - 單筆實際以悠遊付消費滿1,500元(含)以上即可使用
+  note: 2026-12-07 換新。需試乘後掃QR領券=required；總限量500張為總量不入caps；「額滿將於指定領券頁面公告」為條件句不算已額滿。
+  provider: easywallet
+  url: https://easywallet.easycard.com.tw/benefit/content?id=1795415019
+  title: 捷安特新上線 試乘體驗悠遊付掃碼領200元現金回饋券
+  content_hash: 3012ceb2cba1496e
 - id: gamapay-02
   provider: gamapay
   url: https://www.gamapay.com.tw/news.html?id=4977
@@ -309,6 +270,22 @@
   quotes:
   - 綁定橘子支付並設定自動代扣款，每筆享6折優惠！
   note: 綁定+設定自動代扣款視為付款工具設定，不算登錄；原文極短，registration 有些不確定。
+- id: gamapay-03
+  is_offer: 'yes'
+  registration: not_required
+  rewards:
+  - unit: 折
+    value: 6
+  min_spend: []
+  caps: []
+  sold_out: []
+  quotes:
+  - 提前綁定「電子支付自動代扣繳」，還可享最高6折停車優惠喔
+  note: 2026-12-07 換新。優惠為台中智慧停車無紙化綁定自動代扣繳享最高6折；綁定付款工具不算登錄=not_required。原文未寫門檻與上限。
+  provider: gamapay
+  url: https://www.gamapay.com.tw/news.html?id=4936
+  title: 台中「AVI無紙化綁定自動扣繳」活動
+  content_hash: 0fdebca88b57d3f8
 - id: icashpay-01
   provider: icashpay
   url: https://www.icashpay.com.tw/event/memberbenefits/
@@ -363,7 +340,7 @@
   - 以icash Pay結帳方可享有優惠，不得與其他優惠合併使用。
   note: 買4送1為贈品記other；「買4」不是金額/筆數門檻，不記min_spend。
 - id: ipassmoney-01
-  is_offer: true
+  is_offer: 'yes'
   registration: required
   rewards:
   - unit: '%'
@@ -372,14 +349,10 @@
     value: 150
   - unit: 元
     value: 250
-  - unit: 點
-    value: 800
   - unit: '%'
     value: 5
   - unit: 元
     value: 600
-  - unit: 點
-    value: 500
   - unit: '%'
     value: 4.5
   - unit: 元
@@ -389,36 +362,22 @@
   min_spend:
   - amount: 200
     unit: 元
-  - amount: 3
-    unit: 筆
-  - amount: 1
-    unit: 筆
   caps: []
   sold_out:
-  - scope_label: 聯邦信用卡11月份
-    scope_start: '2026-11-01'
-    scope_end: '2026-11-30'
-    quote: '[11月份回饋上限已於 2026/11/3 17:00 額滿 ]綁定聯邦信用卡單筆消費滿 200 元，最高享 10% 回饋！'
-  - scope_label: 王道Debit卡11月份
-    scope_start: '2026-11-01'
-    scope_end: '2026-11-30'
-    quote: '[11月份回饋上限已於 2026/11/9 額滿 ]綁定王道Debit卡消費最高享 5% 回饋！'
+  - scope_label: 12 月份
+    scope_start: '2026-12-01'
+    scope_end: '2026-12-31'
+    quote: 12 月份回饋上限已於 2026/12/2 21:00 額滿
   quotes:
-  - '[11月份回饋上限已於 2026/11/3 17:00 額滿 ]綁定聯邦信用卡單筆消費滿 200 元，最高享 10% 回饋！'
-  - 指定連結開立 New New Bank 數位存款帳戶，完成指定任務最高享 150 元
+  - 綁定聯邦信用卡單筆消費滿 200 元，最高享 10% 回饋！
   - 指定連結開立 Richart 數位存款帳戶，完成指定任務享 250 元回饋
-  - 樂天網銀新戶，用 iPASS MONEY 付款任 3 筆享 800 點回饋！
-  - '[11月份回饋上限已於 2026/11/9 額滿 ]綁定王道Debit卡消費最高享 5% 回饋！'
-  - 指定連結開立王道帳戶，並符合條件享 600 元回饋
-  - 指定連結申辦玉山Unicard，並消費任 1 筆享 500 點回饋
-  - 綁定玉山 Unicard 消費，最高享 4.5% 回饋
   - 輸入指定代碼領元大信用卡專屬優惠券 50 元
-  - 綁定 LINE Bank 快點卡消費，符合條件最高享 4% 回饋
-  note: 2026-11-16 換新。整頁彙整多個子活動；輸入指定代碼領券、指定連結開戶/申辦屬登錄動作→任一需要即 required。50元（元大券、土銀）與150/250/600元依同值同單位只記一次。額滿僅取兩則已發生的『11月份回饋上限已於…額滿』，範圍＝該月。
+  - 綁定王道Debit卡消費最高享 5% 回饋！
+  note: 2026-12-07 換新。聚合頁列多個子優惠，全記；輸入指定代碼領券、開戶任務=required。額滿聲明在頁首、緊接聯邦信用卡項（12月份回饋上限），月份範圍取12/1~12/31。
   provider: ipassmoney
   url: https://www.i-pass.com.tw/Preferential/Detail/GI2TSNQHW7ZKA64RZbVj
   title: 【iPASS MONEY】連結銀行帳戶/信用卡享優惠！
-  content_hash: 91a01dbcc267c71a
+  content_hash: 4f51e62037873eaf
 - id: ipassmoney-02
   provider: ipassmoney
   url: https://www.i-pass.com.tw/Preferential/Detail/GM2DAMADJE3436443FDm
@@ -553,30 +512,6 @@
   - 每位微風會員每日限獲得乙份【100 元微風電子酬賓券】
   - 每筆交易回饋上限5份
   note: 100元電子酬賓券記 100 元。caps=每日每會員1份(單筆5份為每筆上限未記)。需微風會員/APP但非登錄，not_required。；11-06 仲裁補記：每筆交易回饋上限5份
-- id: ipassmoney-10
-  is_offer: true
-  registration: required
-  rewards:
-  - unit: 元
-    value: 50
-  min_spend: []
-  caps:
-  - amount: 1
-    unit: 份
-  sold_out:
-  - scope_start: null
-    scope_end: null
-    quote: '[活動回饋人數上限已於 2026/11/18 08:30 額滿 ]'
-  quotes:
-  - '[活動回饋人數上限已於 2026/11/18 08:30 額滿 ]'
-  - 並在活動期間於 iPASS MONEY APP 透過本活動指定路徑，繳納任一筆地價稅，送「數位券」50 元 1張
-  - 每人限贈一張
-  - 本活動為回饋「數位券」，欲參加活動請先於 iPASS MONEY APP「開通」數位券錢包，若未開通數位券錢包將不符合活動資格。
-  note: 2026-11-23 換新。須先開通數位券錢包→required。額滿為官方已發生聲明（2026/11/18 08:30，整檔活動 scope 全空）。限前25,000名／總限量25,000張為總預算不入caps；每人限贈一張記 1 份（check 不接受『張』，依SPEC次數類單位同類）。繳任一筆地價稅無金額門檻，min_spend 不記。
-  provider: ipassmoney
-  url: https://www.i-pass.com.tw/Preferential/Detail/GM2DGNQMTS7KZ64g6ApJ
-  title: '[活動回饋人數上限已於 2026/11/18 08:30 額滿 ]【 TWQR 掃碼繳稅】用 iPASS MONEY APP 繳地價稅即贈 50 元數位券'
-  content_hash: 71c64b97a7ad0345
 - id: ipassmoney-11
   is_offer: true
   registration: unknown
@@ -627,11 +562,27 @@
   url: https://www.i-pass.com.tw/Preferential/Detail/GM2DIOIJDCCU464arnIM
   title: 【資安大升級】綁定 email 多一道防護，再抽 iPhone 18 Pro 及一卡通綠點 8888 點！
   content_hash: 9fb55abe62ecc16d
+- id: ipassmoney-13
+  is_offer: 'yes'
+  registration: required
+  rewards:
+  - unit: 元
+    value: 50
+  min_spend: []
+  caps:
+  - amount: 1
+    unit: 次
+  sold_out: []
+  quotes:
+  - 加碼抽「數位券」50 元 1 張
+  - 本活動共抽出 1,000 名，每人限中獎一次。
+  - 收到客委會發放之領取 QR code 後，使用一卡通 iPASS MONEY APP 成功掃碼領取客家幣
+  note: 2026-12-07 換新。需掃碼領取客家幣並全額使用完畢才有抽獎資格=required；共抽1,000名為總名額、抽獎機會不是每人上限；「每人限中獎一次」＝每人最多得1張50元數位券，記為每人上限 1 次（評分後由未記更正為記）；抽獎機會次數不計。「全額使用完畢」非金額門檻，不記min_spend。
+  provider: ipassmoney
+  url: https://www.i-pass.com.tw/Preferential/Detail/GM2DGMYS6NVSG649WV7Z
+  title: 【客家幣再加碼】用 iPASS MONEY APP 領取客家幣，符合條件抽 50 元數位券
+  content_hash: 4f16702cb43fdb38
 - id: jkopay-02
-  provider: jkopay
-  url: https://mkt.jkopay.com/zh-TW/campaign/jkodrink
-  title: 2026/10/6-12/31 週一飲料主題日，最高享 40%
-  content_hash: d6517dead6690b29
   is_offer: 'yes'
   registration: required
   rewards:
@@ -661,16 +612,17 @@
     unit: 次
   sold_out: []
   quotes:
-  - 於街口支付 App 活動頁登記「週一飲料日 30% 回饋」，並於「指定飲料/咖啡店家」使用街口支付付款，單筆實際支付金額滿 $50 享 30% 即時回饋，最高可回饋 $15 街口幣。
+  - 單筆實際支付金額滿 $50 享 30% 即時回饋，最高可回饋 $15 街口幣。
   - (每週回饋金額 $6,900，每人每週限回饋一次，先回饋先贏)
   - （每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
+  - 若選擇使用「台新街口豬富卡」付款，於精選通路消費最高享 3.5% 街口幣回饋！
   - 活動期間內「首次註冊」街口支付，完成「實名認證或身份認證」，並綁定支付工具後，即可領取專屬$50街口券。
-  note: 標題稱最高40%但內文無40%，不記；週回饋金額$6,900為總預算非caps；額滿皆條件句。1次 caps 為「每人每週限回饋一次」。
-- id: jkopay-04
+  note: 2026-12-07 換新。需先登錄活動頁=required。標題稱最高40%但內文無40%，不記；每週回饋金額$6,900為總預算非caps；額滿皆條件句或查詢說明，無已額滿聲明。1次 caps 為「每人每週限回饋一次」。
   provider: jkopay
-  url: https://mkt.jkopay.com/zh-TW/campaign/mcdonalds
-  title: 週四、五吃麥當勞賺回饋
-  content_hash: c35a6058f0e7d9bd
+  url: https://mkt.jkopay.com/zh-TW/campaign/jkodrink
+  title: 2026/10/6-12/31 週一飲料主題日，最高享 40%
+  content_hash: d272070f655a3fff
+- id: jkopay-04
   is_offer: 'yes'
   registration: required
   rewards:
@@ -679,13 +631,13 @@
   - unit: '%'
     value: 5
   - unit: '%'
-    value: 30
-  - unit: '%'
     value: 10
   - unit: '%'
     value: 2.5
   - unit: '%'
     value: 1
+  - unit: '%'
+    value: 30
   - unit: 元
     value: 50
   min_spend:
@@ -704,13 +656,17 @@
     unit: 次
   sold_out: []
   quotes:
-  - 單筆消費滿 $200 享 8% 街口幣回饋，最高回饋$20。(每人每天限回饋一次，每日限量555名，先用先贏)
-  - 單筆消費滿 $200 享 5% 街口幣回饋，最高回饋$10。(每人每天限回饋一次，每日限量 1,111名，先用先贏)
-  - 當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋！（每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
-  - 活動期間內，「首次註冊」街口支付，完成「實名認證或身份認證」，並綁定支付工具後，即可領取專屬$50街口券。
-  note: 會員日子活動需登記→required。每日限量為總名額非caps；條款另有「每人每週限回饋一次」與每天一次並存，caps 的 1 次為每天一次；額滿皆條件句。
+  - 使用「街口支付」付款，單筆消費滿 $200 享 8% 街口幣回饋，最高回饋$20。(每人每天限回饋一次，每日限量555名，先用先贏)
+  - 單筆消費滿 $200 享 5% 街口幣回饋，最高回饋$10。
+  - 於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！
+  - （每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
+  note: 2026-12-07 換新。麥當勞本身未寫登記，但華南10%「於活動頁面進行登記」與5號會員日「登記搶」需登記，任一子活動需要即 required。每日限量555/1,111名為總量不入caps；額滿皆條件句或查詢說明。次數類 caps 以「每人每天/每週限回饋一次」記 1 次。
+  provider: jkopay
+  url: https://mkt.jkopay.com/zh-TW/campaign/mcdonalds
+  title: 週四、五吃麥當勞賺回饋
+  content_hash: b30078590029d0ce
 - id: jkopay-05
-  is_offer: true
+  is_offer: 'yes'
   registration: required
   rewards:
   - unit: '%'
@@ -741,26 +697,25 @@
   caps:
   - amount: 200
     unit: 元
-  - amount: 1
-    unit: 次
   - amount: 250
     unit: 元
   - amount: 50
     unit: 元
+  - amount: 1
+    unit: 次
   sold_out: []
   quotes:
-  - 單筆實際支付金額滿 $1,000 享 8% 即時回饋，最高可回饋 $200 街口幣
-  - 每人每週限回饋一次
-  - 需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋
-  - 單日最高累積共可領取 $250 街口幣
-  - 每人最高拿 $50 街口幣
-  note: 2026-12-01 換新（整筆重標）。8%須先登記、滿額獎勵須手動領取→required。rewards：酷澎8%、滿$1,500送$100／滿$3,000送$150街口幣、華南10%、街利存2.5%、豬富卡／街口帳戶1%（只記一次）、會員日30%、新戶$50券。caps：單筆最高$200、每人每週1次、單日最高累積$250、會員日每人最高$50。每週回饋金額$80,000／每週205名／145名為總量不記。『額滿將於活動頁公告』『若無法領獎則表示已額滿』是條件句，無已額滿聲明。
+  - 單筆實際支付金額滿 $1,000 享 8% 即時回饋，最高可回饋 $200 街口幣。(每週回饋金額 $80,000、每人每週限回饋一次，先回饋先贏)
+  - 不限消費筆數當週累積付款金額達指定門檻，即可領取對應街口幣獎勵，每週最高累積共可領取 $250 街口幣。
+  - 於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！
+  - （每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
+  note: 2026-12-07 換新。需先登記活動頁=required。累積門檻 $1,500→$100、$3,000→$150（表格，名額每週205/145為總量不入caps）；每週最高 $250 記為 caps。額滿皆條件句，無已額滿聲明。
   provider: jkopay
   url: https://mkt.jkopay.com/zh-TW/campaign/coupang
   title: 酷澎週四品牌日
-  content_hash: 57cc105a39f9796d
+  content_hash: 17d89ce098829274
 - id: jkopay-06
-  is_offer: true
+  is_offer: 'yes'
   registration: required
   rewards:
   - unit: '%'
@@ -780,27 +735,24 @@
   min_spend:
   - amount: 600
     unit: 元
-  - amount: 1000
+  - amount: 800
     unit: 元
   - amount: 100
     unit: 元
   caps:
   - amount: 50
     unit: 元
-  - amount: 1
-    unit: 次
   sold_out: []
   quotes:
-  - 單筆消費滿 $600 享 8% 優惠，最高可折抵 $50
-  - 每人每券限使用一次
-  - 需先至「街口支付」活動頁領券，付款時才得以折券
-  - 單筆消費滿$1,000之消費門檻 即可獲得 「萬家福、樂家康 $20 折抵券」 一張
-  - 每人最高拿 $50 街口幣
-  note: 2026-12-01 換新（整筆重標）。8%券須先領券→required。rewards：8%券、$20折抵券、華南10%、街利存2.5%、豬富卡／街口帳戶1%（只記一次）、會員日30%、新戶$50券。caps：最高折抵$50（會員日每人最高$50同值只記一次）、每人每券限使用一次=1次。每週860名、每券4500名為總量不記。『如街口券名額尚未額滿』為條件句，無已額滿聲明。
+  - 單筆消費滿 $600 享 8% 優惠，最高可折抵 $50。
+  - 單筆消費滿$800之消費門檻 即可獲得「萬家福、樂家康 $20 折抵券」 一張。
+  - 需先至「街口支付」活動頁領券，付款時才得以折券。
+  - （每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
+  note: 2026-12-07 換新。需先領券=required。每週限量折抵860名、每券限量2,500名為總量不入caps；「每人每券限使用一次」是券的使用次數，拿不準不記caps。最高可折抵$50與5號會員日最高$50同值只記一次。額滿皆條件句，無已額滿聲明。
   provider: jkopay
   url: https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza
   title: 週日去萬家福、樂家康最划算！
-  content_hash: d73c467575edfe64
+  content_hash: fe904dc41596a5be
 - id: opay-01
   provider: opay
   url: https://www.opay.tw/Announcement/DetailAnnouncement?nID=2334
@@ -853,7 +805,7 @@
   - ※ 活動期間每一帳戶最高回饋新台幣500元。本活動回饋總金額上限5萬元，額滿為止，並公告於兆豐銀行官網，恕不另行通知。
   note: 總上限5萬元為總預算非caps；額滿為止為條件句。
 - id: pipay-02
-  is_offer: true
+  is_offer: 'yes'
   registration: required
   rewards:
   - unit: 點
@@ -866,14 +818,6 @@
     value: 0.8
   - unit: '%'
     value: 2
-  - unit: '%'
-    value: 10
-  - unit: '%'
-    value: 1
-  - unit: '%'
-    value: 4
-  - unit: other
-    value: null
   min_spend:
   - amount: 6000
     unit: 元
@@ -885,11 +829,7 @@
     unit: 元
   - amount: 30000
     unit: 元
-  - amount: 100000
-    unit: 元
   caps:
-  - amount: 1
-    unit: 次
   - amount: 311
     unit: 點
   - amount: 611
@@ -898,32 +838,23 @@
     unit: 點
   - amount: 3000
     unit: 點
-  - amount: 150
-    unit: 點
   sold_out:
   - scope_label: 11月活動二
     scope_start: '2026-11-01'
     scope_end: '2026-11-30'
-    quote: (11月活動二已於11/23 下午15:50額滿)
+    quote: 11月活動二已於11/23 下午15:50額滿
   quotes:
-  - 活動一每人每月僅給點一次，上限 311 P幣。
-  - 活動二每人每月僅給點一次，上限 611 P幣。
-  - 登錄享最高 5% P幣回饋 (每月每歸戶上限 300 P幣)
-  - 每月每歸戶最高回饋 3,000 P幣
   - 單筆實付滿 6,000 元 (含) 以上贈 311 P幣
   - 單筆實付滿 12,000 元 (含) 以上贈 611 P幣
-  - 單筆滿 499 元，登錄享最高 5% P幣回饋
-  - 累積滿 10,000 元，享加碼 0.8% P幣回饋
-  - 累積滿 30,000 元，享加碼 2% P幣回饋
-  - 一般消費累積 100,000 元 (含) 以上
-  - 新戶首三月加碼 5% (每歸戶每月上限 150 P幣)
-  - (11月活動二已於11/23 下午15:50額滿)
-  note: 2026-11-30 換新（整筆重標）。登錄享5%、滿額加碼均『需登錄』→required。P幣記『點』(1 P幣=1元)。活動一/二311/611點為單筆給點亦為每人每月上限，caps 記每月1次、311點、611點、300點、3,000點、新戶加碼150點；活動總預算(124,400/366,600元)不記。評分後更正(同日)：原漏記 caps 311/611 點（原文『上限 311
-    P幣』『上限 611 P幣』）與原文逐字的 1%（基本權益 1% 無上限）、4%（加碼 4%）回饋，已補；新戶加碼5%不記；AirPods禮券記other。額滿僅活動二11月份一則。
+  - 登錄享最高 5% P幣回饋 (每月每歸戶上限 300 P幣)
+  - 門檻 1:累積滿 10,000 元，享加碼 0.8% P幣回饋
+  - 門檻 2:累積滿 30,000 元，享加碼 2% P幣回饋
+  - 每月每歸戶最高回饋 3,000 P幣
+  note: 2026-12-07 換新。5%與加碼回饋方案「需登錄」=required。活動一/二每人每月僅給點一次，上限311/611 P幣；總預算124,400/366,600元為總量不入caps。僅「11月活動二」有已額滿聲明（月份→11/1~11/30），12月與活動一無已額滿聲明。最高5%＝基本權益1%＋加碼4%，1%與4%是5%的拆解，同一事實只記5%（評分後更正）。
   provider: pipay
   url: https://web.piapp.com.tw/261112bonus/
   title: Pi 拍錢包🎉11-12月指定通路🛒單筆滿額最高贈611 P幣
-  content_hash: b6a5ffbd376e407b
+  content_hash: fb495abec57f465e
 - id: pipay-03
   provider: pipay
   url: https://web.piapp.com.tw/allme-202605/
@@ -1077,62 +1008,49 @@
   quotes:
   - 活動辦法:天天使用星展銀行一卡通聯名卡，平日(每週一~五)以一卡通功能扣款單筆消費滿300元贈100福利點，假日(每週六、日)以一卡通功能扣款單筆消費滿300元贈300福利點(每福利卡會員每銀行方案每日限贈一次，平日限量14,000份，假日限量8,500份)。
   note: 注意事項5範例『加贈150點』與100/300不一致，不記；限量份數為總名額非caps；每日限贈一次記1次。
-- id: pxmart-03
-  provider: pxmart
-  url: https://www.pxmart.com.tw/campaign/pxpay-card/2026Q4%E9%80%B1%E5%B9%B4%E6%85%B6%E5%8A%A0%E7%A2%BC%20PX%20Pay.%E5%85%A8%E6%94%AF%E4%BB%98%20%E9%80%B1%E5%85%AD%E6%97%A5%E6%B6%88%E8%B2%BB%E6%9C%80%E9%AB%986%25%E6%B4%BB%E5%8B%95
-  title: 2026Q4週年慶加碼 PX Pay.全支付 週六日消費最高6%活動
-  content_hash: 39cec3f5773b1ea9
+- id: pxmart-05
   is_offer: 'yes'
   registration: not_required
   rewards:
   - unit: 點
-    value: 780
+    value: 360
   - unit: 點
-    value: 78
-  - unit: '%'
-    value: 2
-  - unit: '%'
-    value: 5
+    value: 36
   min_spend:
-  - amount: 1300
+  - amount: 1200
     unit: 元
   caps:
   - amount: 1
     unit: 次
   sold_out: []
   quotes:
-  - ◎國泰世華-週六日單筆消費達1,300元贈780福利點(活動期間全聯APP會員限贈一次，限量6,000份)。立即辦卡
-  - 週六日全支付單筆消費滿1,300元贈全點78點(活動期間每全支付會員限贈一次，限量份數詳見全支付官網)。
-  - '*即日起-2026/12/31全聯實體門市刷國泰世華CUBE卡(含PX Pay交易)，享2%小樹點回饋立即辦卡 合併優惠最高享5%回饋'
-  note: 標題『最高6%』為換算，不記；多家銀行回饋同額(780點)；各行限量為總名額非caps；額滿情形指向即時網頁，無已額滿聲明。
-- id: pxmart-04
-  is_offer: true
+  - 國泰世華-週六日單筆消費達1,200元贈360福利點(活動期間全聯APP會員限贈一次，限量4,800份)
+  - 週六日全支付單筆消費滿1,200元贈全點36點(活動期間每全支付會員限贈一次，限量份數詳見全支付官網)
+  note: 2026-12-07 換新。綁定指定銀行信用卡屬綁定付款工具，不算登錄=not_required；各行限量份數為總量不入caps；每會員限贈一次記 1 次。「享2%小樹點回饋」「合併優惠最高享5%回饋」是國泰CUBE卡自身的卡片回饋與合併後最高值，非本贈點活動回饋，不記（評分後更正）。「額滿情形請詳見即時贈點網頁」為指引，非已額滿聲明。
+  provider: pxmart
+  url: https://www.pxmart.com.tw/campaign/pxpay-card/2026Q4%E5%85%A8%E8%81%AF%E5%8D%A1%E5%8F%8B%E6%97%A5%20PX%20Pay.%E5%85%A8%E6%94%AF%E4%BB%98%20%E9%80%B1%E5%85%AD%E6%97%A5%E6%B6%88%E8%B2%BB%E6%9C%80%E9%AB%983%25%E6%B4%BB%E5%8B%95
+  title: 2026Q4全聯卡友日 PX Pay.全支付 週六日消費最高3%活動
+  content_hash: ef2b601349eb2c67
+- id: pxmart-06
+  is_offer: 'yes'
   registration: not_required
   rewards:
   - unit: 點
-    value: 780
-  - unit: '%'
-    value: 6
-  - unit: '%'
-    value: 2
-  - unit: '%'
-    value: 8
+    value: 360
   min_spend:
-  - amount: 1300
+  - amount: 1200
     unit: 元
   caps:
   - amount: 1
     unit: 次
   sold_out: []
   quotes:
-  - 週六日單筆消費滿1300元贈780福利點(活動期間每福利卡會員限贈一次，活動期間限量3,000份)
-  - 福利點將於全聯系統確認符合活動條件後即贈點 ，點數將直接補入卡片，恕不另行通知
-  - 上述活動每筆交易限贈一次，每福利卡限贈一次，且皆不累贈
-  note: 2026-11-30 換新。以福利卡帳號認定、系統確認後自動贈點，未見需登錄/報名動作（綁定福利卡不算）→not_required。各銀行限量(500–6,000份)為總量不記；『送完即止』『額滿情形請詳見即時贈點網頁』為條件句，無已額滿聲明。國泰CUBE 2%、合併最高8%為頁內另列回饋。
+  - 國泰世華-週六日單筆消費滿1200元贈360福利點(活動期間每福利卡會員限贈一次，活動期間限量2,400份)
+  note: 2026-12-07 換新。實體信用卡刷卡即可，未提登錄=not_required；各行限量份數為總量不入caps；每福利卡會員限贈一次記 1 次。2%小樹點／合併最高5%為國泰CUBE卡自身回饋，非本贈點活動回饋，不記（評分後更正）。「額滿情形請詳見即時贈點網頁」為指引，非已額滿聲明。
   provider: pxmart
-  url: https://www.pxmart.com.tw/campaign/pxpay-card/2026Q4%E9%80%B1%E5%B9%B4%E6%85%B6%E5%8A%A0%E7%A2%BC%E5%AF%A6%E9%AB%94%E4%BF%A1%E7%94%A8%E5%8D%A1%20%E9%80%B1%E5%85%AD%E6%97%A5%E6%B6%88%E8%B2%BB%E6%9C%80%E9%AB%986%25%E6%B4%BB%E5%8B%95
-  title: 2026Q4週年慶加碼實體信用卡 週六日消費最高6%活動
-  content_hash: f13a53baae477381
+  url: https://www.pxmart.com.tw/campaign/pxpay-card/2026Q4%E5%85%A8%E8%81%AF%E5%8D%A1%E5%8F%8B%E6%97%A5%E5%8A%A0%E7%A2%BC%E5%AF%A6%E9%AB%94%E4%BF%A1%E7%94%A8%E5%8D%A1%20%E9%80%B1%E5%85%AD%E6%97%A5%E6%B6%88%E8%B2%BB%E6%9C%80%E9%AB%983%25%E6%B4%BB%E5%8B%95
+  title: 2026Q4全聯卡友日加碼實體信用卡 週六日消費最高3%活動
+  content_hash: 855188c1fd2c6a24
 - id: pxpayplus-01
   provider: pxpayplus
   url: https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=129
@@ -1267,10 +1185,6 @@
   - 每一全支付帳號單筆最高100全點，每週最高享100全點回饋
   note: 國泰世華與將來銀行同為5%、每週每帳號最高100點(單筆最高也是100點)。每週限量80,000/20,000是總預算。連結銀行帳戶為前置不算登錄。
 - id: pxpayplus-06
-  provider: pxpayplus
-  url: https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=130
-  title: 綁定台新卡至全聯實體門市消費，單筆滿額享全點回饋！
-  content_hash: 42378ce0e8650cbf
   is_offer: 'yes'
   registration: not_required
   rewards:
@@ -1278,19 +1192,30 @@
     value: 65
   - unit: 點
     value: 78
+  - unit: 點
+    value: 36
   min_spend:
   - amount: 1300
+    unit: 元
+  - amount: 1200
     unit: 元
   caps:
   - amount: 65
     unit: 點
   - amount: 78
     unit: 點
+  - amount: 36
+    unit: 點
   sold_out: []
   quotes:
-  - 單筆消費滿1,300元，即享65全點（每一全支付帳號每週最高享65全點回饋，以成功綁定後之消費優先順序計算，贈完為止）。
-  - 單筆消費滿1,300元，即享78全點（每一全支付帳號每週最高享78全點回饋，以成功綁定後之消費優先順序計算，贈完為止）。
-  note: 第一波65點、第二波78點，皆為單筆滿1,300元，每帳號每週最高同額(等於1次)。第一波限量195,000、第二波每週78,000為總預算。
+  - 單筆消費滿1,300元，即享65全點（每一全支付帳號每週最高享65全點回饋，以成功綁定後之消費優先順序計算，贈完為止）
+  - 單筆消費滿1,300元，即享78全點（每一全支付帳號每週最高享78全點回饋，以成功綁定後之消費優先順序計算，贈完為止）
+  - 單筆消費滿1,200元，即享36全點（每一全支付帳號每週最高享36全點回饋，以成功綁定後之消費優先順序計算，贈完為止）
+  note: 2026-12-07 換新。綁定台新信用卡屬綁定付款工具，不算登錄=not_required；三波活動（10/9–10/11、10/30–12/3、12/4–12/31）全記；回饋限量195,000/78,000/180,000全點為總量不入caps；「贈完為止」「額滿公告」為條件/指引，無已額滿聲明。
+  provider: pxpayplus
+  url: https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=130
+  title: 綁定台新卡至全聯實體門市消費，單筆滿額享全點回饋！
+  content_hash: c321e3c1fbb9453c
 - id: pxpayplus-07
   provider: pxpayplus
   url: https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=137
