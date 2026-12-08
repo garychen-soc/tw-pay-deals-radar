@@ -69,7 +69,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "ce7505c6b5faceb4",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -97,7 +97,7 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "回饋限量1,000,000全點",
+    "quota_quote": "回饋限量1,000,000全點，按首次成功綁定後並於活動期間內之消費優先順序計算，贈完為止。",
     "review": [],
     "rewards": [
      {
@@ -123,20 +123,20 @@
       "quote": "每一全支付帳號最高享50全點回饋"
      }
     ],
-    "new_users_only": "yes",
-    "new_users_quote": "凡於活動期間內首次完成綁定國泰世華銀行信用卡之用戶，皆符合本活動參與資格",
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參加。",
     "where": "",
     "how": "使用全支付首次綁定之國泰世華銀行信用卡付款",
     "limited": "yes",
-    "limited_quote": "回饋限量1,000,000全點，按首次成功綁定後並於活動期間內之消費優先順序計算，贈完為止。",
+    "limited_quote": "回饋限量1,000,000全點",
     "sold_out": []
    }
   ],
   "title_sold_out": [],
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
-  "content_hash": "4a123b3f14ba79ea",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "content_hash": "488df36388ba06be",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -261,7 +261,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "5247c43112af0c30",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -389,7 +389,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "196b865c20e3d729",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -523,7 +523,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "6d73d2331b3b8db6",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -625,7 +625,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "a6b360db8aea3817",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -685,7 +685,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "accb84c740faa555",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -792,7 +792,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "00963d061e9d6f14",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -981,7 +981,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "799ca0a3d034539f",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1170,7 +1170,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3e2a42e010c5f224",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1323,7 +1323,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "c321e3c1fbb9453c",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1495,7 +1495,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "f86773379b09d553",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1658,7 +1658,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "c3b17ea3bbce191b",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1718,7 +1718,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "251fce0d2c34aa3f",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1991,7 +1991,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "25bb43e7c7a14160",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2006,12 +2006,12 @@
   "category": "",
   "terms_source": "official",
   "external_url": "",
-  "is_offer": "yes",
+  "is_offer": "unknown",
   "registration": "required",
-  "registration_quote": "本活動＼優惠1/需於消費前完成「活動登錄」始享活動行銷回饋資格",
+  "registration_quote": "需於消費前完成「活動登錄」始享活動行銷回饋資格",
   "offers": [
    {
-    "name": "【主活動｜月月需登錄：「品味饗樂」之品牌通路消費滿$1,500享5%回饋】",
+    "name": "主活動｜月月需登錄：「品味饗樂」之品牌通路消費滿$1,500享5%回饋",
     "slots": [
      {
       "start": "2026-11-29T00:00:00+08:00",
@@ -2036,7 +2036,7 @@
      "於2026/11/29(日)00:00始開放登錄"
     ],
     "reregister": "each_period",
-    "reregister_quote": "主活動月月需登錄",
+    "reregister_quote": "月月需登錄",
     "order": "register_before_spend",
     "order_quote": "需於消費前完成「活動登錄」始享活動行銷回饋資格",
     "quota": null,
@@ -2044,10 +2044,10 @@
     "review": [],
     "rewards": [
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 5.0,
       "unit": "%",
-      "quote": "單筆消費滿$1,500（含）元，可享5%全點回饋"
+      "quote": "可享5%全點回饋"
      }
     ],
     "min_spends": [
@@ -2055,7 +2055,7 @@
       "amount": 1500,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆消費滿$1,500（含）元，可享5%全點回饋"
+      "quote": "單筆消費滿$1,500（含）元"
      }
     ],
     "caps": [
@@ -2068,14 +2068,14 @@
     ],
     "new_users_only": "no",
     "new_users_quote": "本活動全支付會員皆可參加",
-    "where": "於指定「品味饗樂」之品牌通路結帳時",
+    "where": "「品味饗樂」之品牌通路",
     "how": "使用全支付「付款碼」",
     "limited": "yes",
-    "limited_quote": "各活動期間回饋限量40萬全點，以成功完成活動登錄後之消費優先順序計算，贈完為止",
+    "limited_quote": "各活動期間回饋限量40萬全點",
     "sold_out": []
    },
    {
-    "name": "【銀行帳戶付款活動：連結「指定銀行帳戶」付款即可筆筆再享最高3%全點回饋！】",
+    "name": "銀行帳戶付款活動：連結「指定銀行帳戶」付款即可筆筆再享最高3%全點回饋！",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -2087,10 +2087,10 @@
     "review": [],
     "rewards": [
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 3.0,
       "unit": "%",
-      "quote": "連結「指定銀行帳戶」付款即可筆筆再享最高3%全點回饋"
+      "quote": "筆筆再享最高3%全點回饋"
      }
     ],
     "min_spends": [],
@@ -2104,7 +2104,7 @@
     "sold_out": []
    },
    {
-    "name": "【信用卡加碼活動：活動期間內，使用全支付連結指定合作銀行信用卡付款即可最高再享筆筆5%回饋！】",
+    "name": "信用卡加碼活動：活動期間內，使用全支付連結指定合作銀行信用卡付款即可最高再享筆筆5%回饋！",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -2116,10 +2116,10 @@
     "review": [],
     "rewards": [
      {
-      "kind": "points",
+      "kind": "percent",
       "value": 5.0,
       "unit": "%",
-      "quote": "使用全支付連結指定合作銀行信用卡付款即可最高再享筆筆5%回饋"
+      "quote": "最高再享筆筆5%回饋"
      }
     ],
     "min_spends": [],
@@ -2133,7 +2133,7 @@
     "sold_out": []
    },
    {
-    "name": "【全支付新戶於「品味饗樂」之品牌通路消費滿$1500享加碼新戶禮：回饋全點50點！】",
+    "name": "全支付新戶於「品味饗樂」之品牌通路消費滿$1500享加碼新戶禮：回饋全點50點！",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -2156,7 +2156,7 @@
       "amount": 1500,
       "unit": "元",
       "per": "txn",
-      "quote": "單筆滿 $1,500(含)元，即符合本優惠回饋資格"
+      "quote": "單筆滿 $1,500(含)元"
      }
     ],
     "caps": [
@@ -2169,18 +2169,18 @@
     ],
     "new_users_only": "yes",
     "new_users_quote": "本優惠限2026/06/30(含)以前從未註冊為全支付會員者適用",
-    "where": "於本活動之「品味饗樂」之品牌通路付款",
-    "how": "首次使用全支付於本活動之「品味饗樂」之品牌通路付款",
+    "where": "「品味饗樂」之品牌通路",
+    "how": "使用全支付「付款碼」",
     "limited": "yes",
-    "limited_quote": "各波段回饋限量 12 萬全點，依於指定時間內成功註冊後之消費優先順序計算，贈完為止",
+    "limited_quote": "各波段回饋限量 12 萬全點",
     "sold_out": []
    }
   ],
   "title_sold_out": [],
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
-  "content_hash": "4da9e8fb313e946c",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "content_hash": "8e441ec8df1962f2",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2290,7 +2290,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "8f9d40d44443cf6d",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2606,7 +2606,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "c1223cc891908c0e",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2757,7 +2757,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "6622a488a810bf47",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2919,14 +2919,14 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "2fd41682441cd59a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
   "id": "pxpayplus-6052521b76",
   "provider_id": "pxpayplus",
   "provider_name": "全支付",
-  "title": "使用乘車碼搭乘桃園捷運最高享10%全點回饋!",
+  "title": "桃園捷運｜使用乘車碼搭乘最高享10%全點回饋，再送5%通勤樂購券",
   "aliases": [],
   "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=156",
   "period_start": "2026-12-08",
@@ -2936,7 +2936,7 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "not_required",
-  "registration_quote": "本活動無需進行活動登錄，惟需使用全支付APP「乘車碼」功能，並以「全支付帳戶」完成付款始符合回饋資格",
+  "registration_quote": "本活動無需進行活動登錄，惟需使用全支付APP「乘車碼」功能",
   "offers": [
    {
     "name": "【主活動｜活動期間內，使用全支付乘車碼搭乘桃園捷運，最高享10%全點回饋！】",
@@ -2990,15 +2990,15 @@
       "kind": "points",
       "value": 5.0,
       "unit": "%",
-      "quote": "最高享5%全點回饋"
+      "quote": "至適用指定場域消費，最高享5%全點回饋!"
      }
     ],
     "min_spends": [],
     "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
+    "new_users_only": "no",
+    "new_users_quote": "全支付會員皆可參加",
     "where": "至適用指定場域消費",
-    "how": "使用全支付乘車碼搭乘並成功扣款，收到樂購券回饋推播後",
+    "how": "使用全支付乘車碼搭乘並成功扣款",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -3007,8 +3007,8 @@
   "title_sold_out": [],
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
-  "content_hash": "dbb98c89d7e09277",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "content_hash": "1e54413057fe8b7e",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3205,7 +3205,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "dd3cc9751f45ee10",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3418,7 +3418,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "600f66b7378c0d7a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3499,7 +3499,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "25674a6231cc4f89",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3610,7 +3610,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "581e051c4097a15e",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3728,7 +3728,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "47f7c195daef15c4",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3795,7 +3795,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3c6ce3382998b33c",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3928,7 +3928,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "990966691e66b195",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -4393,7 +4393,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "e29850733bf3e8a4",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -4519,7 +4519,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "e9748c960d21d6ab",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -4586,7 +4586,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "c9d7d0421fd189d1",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -4718,7 +4718,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "1b869b2a08886ef4",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -4948,7 +4948,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3243237ea2a87eeb",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -5040,7 +5040,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "30e29afd7a51c1d5",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -5113,7 +5113,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "723e2484f229584b",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -5275,7 +5275,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "5cdbe901daa189a1",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -5659,7 +5659,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "76e8b7f2f6935a38",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -5834,7 +5834,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "fa053dfdd7799a11",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -6009,7 +6009,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "e2c71b8e0f7ae813",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -6244,7 +6244,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "36ef7935988c4b59",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -6344,7 +6344,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "f1fab3b37b949466",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -6404,7 +6404,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "db77124ae27e3a1f",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -6655,7 +6655,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "c1c141e65227492a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -6773,7 +6773,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "87ee06b6f96676f4",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -6840,7 +6840,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "b672b90a1c8a3bff",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -7029,7 +7029,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3816c636fb87a47d",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -7218,7 +7218,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "162c29b82272c111",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -7328,7 +7328,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "8182c20a235512ca",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -7477,7 +7477,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "2757276b79c2a4d3",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -7596,7 +7596,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "b0dba425bcd99e0a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -7663,7 +7663,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "00d84eafb92ede56",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -7778,7 +7778,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "84066fb025ea6871",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -7953,7 +7953,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "aaca3c48ddf14fd9",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -8143,7 +8143,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "b915a6678102a3e7",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -8251,7 +8251,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "0dae270f8dff2e07",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -8311,7 +8311,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "1670266dda4e6f3d",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  }
 ]

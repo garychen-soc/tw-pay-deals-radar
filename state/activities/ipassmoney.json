@@ -21,7 +21,7 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "0f1e880c0622372c",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -169,7 +169,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b739223c6ab3558c",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -299,7 +299,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b8d2050c88fd4b7a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -395,7 +395,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "79750ad562c5d187",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -466,7 +466,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "05fe729871eaf25e",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -491,7 +491,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4cc21dff0966b6de",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -558,7 +558,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "5523f4d418bba668",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -674,7 +674,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "8f5dfec97e6186a1",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -796,7 +796,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "da553799c09c896e",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -905,7 +905,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b0e39c46e3e95916",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -972,7 +972,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "89f288eb37c94f4b",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1055,7 +1055,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "9fb55abe62ecc16d",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1106,8 +1106,8 @@
     "new_users_quote": "",
     "where": "",
     "how": "綁定聯邦信用卡",
-    "limited": "yes",
-    "limited_quote": "12 月份回饋上限已於 2026/12/2 21:00 額滿",
+    "limited": "unknown",
+    "limited_quote": "",
     "sold_out": [
      {
       "scope_label": "12 月份",
@@ -1145,7 +1145,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "選擇新增銀行帳戶>聯邦銀行>點選「我要開戶」",
+    "how": "指定連結開立 New New Bank 數位存款帳戶",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -1174,7 +1174,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "",
+    "how": "指定連結開立 Richart 數位存款帳戶",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -1224,7 +1224,7 @@
       "kind": "cash",
       "value": 600.0,
       "unit": "元",
-      "quote": "並符合條件享 600 元回饋"
+      "quote": "符合條件享 600 元回饋"
      }
     ],
     "min_spends": [],
@@ -1232,7 +1232,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "",
+    "how": "指定連結開立王道帳戶",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -1282,7 +1282,7 @@
       "kind": "coupon",
       "value": 50.0,
       "unit": "元",
-      "quote": "輸入指定代碼領元大信用卡專屬優惠券 50 元"
+      "quote": "元大信用卡專屬優惠券 50 元"
      }
     ],
     "min_spends": [],
@@ -1296,7 +1296,7 @@
     "sold_out": []
    },
    {
-    "name": "連結土地銀行帳戶，完成指定任務享 50 元回饋",
+    "name": "連結土地銀行帳戶，完成任務最高享 50 元！",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -1311,7 +1311,7 @@
       "kind": "cash",
       "value": 50.0,
       "unit": "元",
-      "quote": "完成指定任務享 50 元回饋"
+      "quote": "完成任務最高享 50 元"
      }
     ],
     "min_spends": [],
@@ -1322,7 +1322,18 @@
     "how": "連結土地銀行帳戶",
     "limited": "unknown",
     "limited_quote": "",
-    "sold_out": []
+    "sold_out": [
+     {
+      "scope_label": "",
+      "scope_start": null,
+      "scope_end": null,
+      "source": "terms",
+      "evidence": {
+       "quote": "活動一回饋上限已於 2026/12/7 16:00 額滿",
+       "url": "https://www.i-pass.com.tw/Preferential/Detail/GI2TSNQHW7ZKA64RZbVj"
+      }
+     }
+    ]
    },
    {
     "name": "綁定 LINE Bank 快點卡消費，符合條件最高享 4% 回饋",
@@ -1340,7 +1351,7 @@
       "kind": "percent",
       "value": 4.0,
       "unit": "%",
-      "quote": "符合條件最高享 4% 回饋"
+      "quote": "最高享 4% 回饋"
      }
     ],
     "min_spends": [],
@@ -1359,8 +1370,8 @@
   "review": [
    "需登錄或領券，但官方未寫時點"
   ],
-  "content_hash": "4f51e62037873eaf",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "content_hash": "c6b41da3ca9d32a9",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1476,7 +1487,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b90a12081f01b5f5",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1547,7 +1558,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "e98c96abd0760c09",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1625,7 +1636,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "38174ada9b612f2a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1752,7 +1763,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "16eb53e344db51af",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1816,7 +1827,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "4f16702cb43fdb38",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1841,7 +1852,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "c070cf2db0697e31",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1908,7 +1919,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "d938c85688c394c1",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2022,7 +2033,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "3b34222eaa6433ce",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2152,7 +2163,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "2edb6dd264d0073a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2219,7 +2230,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "71787dd62bd20f3d",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2337,7 +2348,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "cdd85374e17871d4",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2415,7 +2426,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "777784f6d5a1c1c4",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2440,7 +2451,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "b2a18ddddcaf0c2d",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2523,7 +2534,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b287b42b3eb4e42a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2692,7 +2703,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "43f3e99343c857f0",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2765,7 +2776,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "eef65a3256ec0e01",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2849,7 +2860,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "dfcef520e45d364a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2874,7 +2885,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "29d310a038e28d96",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2899,7 +2910,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "3c5bb52a59a3f9a4",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -2935,14 +2946,14 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "7c6dd74368ea108a",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
   "id": "ipassmoney-efd4a7f657",
   "provider_id": "ipassmoney",
   "provider_name": "一卡通 iPASS MONEY",
-  "title": "【土地銀行】iPASS MONEY 連結土地銀行帳戶，完成任務最高享 50 元！",
+  "title": "【活動一回饋上限已於 2026/12/7 16:00 額滿】【土地銀行】iPASS MONEY 連結土地銀行帳戶，完成任務最高享 50 元！",
   "aliases": [],
   "url": "https://www.i-pass.com.tw/Preferential/Detail/GM2DINIKFTAWL64pmokA",
   "period_start": "2026-11-10",
@@ -2952,7 +2963,7 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "not_required",
-  "registration_quote": "於活動期間內以 iPASS MONEY「首次連結」土地銀行帳戶，回饋 iPASS MONEY 儲值金 20 元",
+  "registration_quote": "於活動期間使用一卡通 iPASS MONEY APP 單筆消費滿新臺幣(以下同) 150 元（含）以上，享 iPASS MONEY 儲值金 30 元回饋",
   "offers": [
    {
     "name": "活動一:首次連結禮",
@@ -2987,8 +2998,19 @@
     "where": "",
     "how": "於活動期間內以 iPASS MONEY「首次連結」土地銀行帳戶",
     "limited": "yes",
-    "limited_quote": "每人限回饋乙次，限量前 500 名",
-    "sold_out": []
+    "limited_quote": "限量前 500 名",
+    "sold_out": [
+     {
+      "scope_label": "",
+      "scope_start": null,
+      "scope_end": null,
+      "source": "terms",
+      "evidence": {
+       "quote": "【活動一回饋上限已於 2026/12/7 16:00 額滿】",
+       "url": "https://www.i-pass.com.tw/Preferential/Detail/GM2DINIKFTAWL64pmokA"
+      }
+     }
+    ]
    },
    {
     "name": "活動二:消費滿額禮",
@@ -3028,17 +3050,28 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "將上述帳戶設定為「自動儲值」或「同意自動儲值交易差額」帳戶（擇一即可）",
+    "how": "以 iPASS MONEY 連結土地銀行帳戶且自該帳戶儲值，並將上述帳戶設定為「自動儲值」或「同意自動儲值交易差額」帳戶（擇一即可）",
     "limited": "yes",
-    "limited_quote": "每人限回饋乙次，限量前 3000 名",
+    "limited_quote": "限量前 3000 名",
     "sold_out": []
    }
   ],
-  "title_sold_out": [],
+  "title_sold_out": [
+   {
+    "scope_label": "",
+    "scope_start": null,
+    "scope_end": null,
+    "source": "title",
+    "evidence": {
+     "quote": "【活動一回饋上限已於 2026/12/7 16:00 額滿】【土地銀行】iPASS MONEY 連結土地銀行帳戶，完成任務最高享 50 元！",
+     "url": "https://www.i-pass.com.tw/Preferential/Detail/GM2DINIKFTAWL64pmokA"
+    }
+   }
+  ],
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
-  "content_hash": "b86bef0e0af8a161",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "content_hash": "5eeeef5f4e9662fa",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3100,7 +3133,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "096edfc4971ffcaa",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -3125,7 +3158,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "8ba01e8feb247e8d",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  }
 ]

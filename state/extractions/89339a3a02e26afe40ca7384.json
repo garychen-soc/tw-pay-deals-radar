@@ -1,0 +1,228 @@
+{
+ "key": "89339a3a02e26afe40ca7384",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-08T04:52:47+00:00",
+ "title": "Pi拍錢包X新安東京海上產險〡12月感恩季加碼領 P幣！早鳥投保最高領600P幣，月月加碼抽1000P幣",
+ "duration_ms": 10047,
+ "cost_usd": 0.054869600000000004,
+ "usage": {
+  "input": 2,
+  "output": 1603,
+  "cache_creation": 9535,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "每月前100名網路投保指定險種，輸入活動代碼PIAPP並響應環保選擇電子保單，完成登錄即可獲得100P幣"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "輸入活動代碼PIAPP並響應環保選擇電子保單，完成登錄即可獲得100P幣"
+  },
+  "subs": [
+   {
+    "name": "🎁獎項一:《旅平險早鳥禮》",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 100,
+      "unit": "點",
+      "quote": "獎項:100P幣（12/1-12/31加碼至150P幣）"
+     },
+     {
+      "kind": "points",
+      "value": 150,
+      "unit": "點",
+      "quote": "12/1-12/31加碼至150P幣"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 5,
+      "unit": "other",
+      "per": "unclear",
+      "quote": "國內/國外旅平險 (投保天數5天(含)以上)"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "txn",
+      "quote": "活動期間內每筆投保訂單僅限領取一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "網路投保指定險種",
+    "how": "輸入活動代碼PIAPP並響應環保選擇電子保單，完成登錄",
+    "limited": {
+     "value": "yes",
+     "quote": "每月共100名"
+    },
+    "quota": {
+     "seats": 100,
+     "quote": "每月共100名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "🎁獎項二:《汽車險早鳥禮》",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 500,
+      "unit": "點",
+      "quote": "獎項:500P幣（12/1-12/31加碼至600P幣）"
+     },
+     {
+      "kind": "points",
+      "value": 600,
+      "unit": "點",
+      "quote": "12/1-12/31加碼至600P幣"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "txn",
+      "quote": "活動期間內每筆投保訂單僅限領取一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "網路投保指定險種",
+    "how": "輸入活動代碼PIAPP並響應環保選擇電子保單，完成登錄",
+    "limited": {
+     "value": "yes",
+     "quote": "每月共50名"
+    },
+    "quota": {
+     "seats": 50,
+     "quote": "每月共50名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "🎁獎項三:《機車險早鳥禮》",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 100,
+      "unit": "點",
+      "quote": "獎項:100P幣（12/1-12/31加碼至150P幣）"
+     },
+     {
+      "kind": "points",
+      "value": 150,
+      "unit": "點",
+      "quote": "12/1-12/31加碼至150P幣"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "txn",
+      "quote": "活動期間內每筆投保訂單僅限領取一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "網路投保指定險種",
+    "how": "輸入活動代碼PIAPP並響應環保選擇電子保單，完成登錄",
+    "limited": {
+     "value": "yes",
+     "quote": "每月共50名"
+    },
+    "quota": {
+     "seats": 50,
+     "quote": "每月共50名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "🎁獎項四:《月月加碼抽》",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1000,
+      "unit": "點",
+      "quote": "獎項:1000P幣，每月共10名"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "txn",
+      "quote": "活動期間內每筆投保訂單僅限領取一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "網路投保指定險種",
+    "how": "輸入活動代碼PIAPP並響應環保選擇電子保單，完成登錄",
+    "limited": {
+     "value": "yes",
+     "quote": "每月共10名"
+    },
+    "quota": {
+     "seats": 10,
+     "quote": "每月共10名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

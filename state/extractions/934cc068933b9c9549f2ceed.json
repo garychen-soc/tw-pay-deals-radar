@@ -1,0 +1,207 @@
+{
+ "key": "934cc068933b9c9549f2ceed",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-08T04:52:42+00:00",
+ "title": "用街口支付，Apple 服務輕鬆付！",
+ "duration_ms": 9349,
+ "cost_usd": 0.060351600000000005,
+ "usage": {
+  "input": 2,
+  "output": 1532,
+  "cache_creation": 11083,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆消費不限金額即可享有 10% 折抵，每人每券折抵上限 $150 元"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！"
+  },
+  "subs": [
+   {
+    "name": "領券專區｜最高現折 $150",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 10,
+      "unit": "%",
+      "quote": "單筆消費不限金額即可享有 10% 折抵"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 150,
+      "unit": "元",
+      "per": "unclear",
+      "quote": "每人每券折抵上限 $150 元"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "「Apple 服務」付款（含 App Store 購買、iCloud、Apple Music 等服務）",
+    "how": "需綁定街口支付至 Apple 帳戶成為預設付款方式後",
+    "limited": {
+     "value": "yes",
+     "quote": "如街口券名額尚未額滿，系統將自動套用街口券折抵。"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "年末抽抽樂｜單筆滿$300抽 $300",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 300,
+      "unit": "元",
+      "quote": "每名可獲得 $300 街口幣"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $300，即可獲得 1 次抽獎機會"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "Apple 服務付款（含 App Store 遊戲儲值）",
+    "how": "須將街口支付綁定為 Apple 帳號的付款方式，並使用街口支付於 Apple 服務付款",
+    "limited": {
+     "value": "yes",
+     "quote": "活動次月將抽出 100 名中獎者"
+    },
+    "quota": {
+     "seats": 100,
+     "quote": "活動次月將抽出 100 名中獎者"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "首綁抽 $5,000 街口幣",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5000,
+      "unit": "元",
+      "quote": "每名可獲得街口幣 $5,000"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "首次於 Apple 帳號綁定街口支付 App，即可獲得當月抽獎資格。"
+    },
+    "where": "",
+    "how": "首次於 Apple 帳號綁定街口支付 App",
+    "limited": {
+     "value": "yes",
+     "quote": "次月將抽出 10 名中獎者"
+    },
+    "quota": {
+     "seats": 10,
+     "quote": "次月將抽出 10 名中獎者"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "指定付款最高 10%",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 1,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     },
+     {
+      "kind": "discount",
+      "value": 100,
+      "unit": "%",
+      "quote": "筆筆享街口幣 100% 全額折抵"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "全通路",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

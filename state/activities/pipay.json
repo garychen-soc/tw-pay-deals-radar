@@ -56,7 +56,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "a30dd3b348ab14cd",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -188,7 +188,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "d3f1ceea4db5f3d0",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -276,103 +276,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "edf697a8eeff516e",
-  "observed_at": "2026-12-07T09:14:24+08:00",
-  "stale": false
- },
- {
-  "id": "pipay-ad17539b2b",
-  "provider_id": "pipay",
-  "provider_name": "Pi 拍錢包",
-  "title": "7-ELEVEN | 聖誕購物節🎊 指定商品消費滿$999立折$100",
-  "aliases": [],
-  "url": "https://web.piapp.com.tw/events-7-eleven-202612/",
-  "period_start": "2026-12-02",
-  "period_end": "2026-12-07",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "活動期間內，持 Pi 拍錢包至 7-ELEVEN，購買指定商品單筆實付滿 999 元現折 100 元",
-  "offers": [
-   {
-    "name": "活動一:指定商品使用 Pi 拍錢包單筆實付滿 999 元現折 100 元",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 12500,
-    "quota_quote": "限量前 1.25 萬筆訂單",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "discount",
-      "value": 100.0,
-      "unit": "元",
-      "quote": "單筆實付滿 999 元現折 100 元"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 999,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆實付滿 999 元現折 100 元"
-     }
-    ],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "7-ELEVEN",
-    "how": "持 Pi 拍錢包",
-    "limited": "yes",
-    "limited_quote": "限量前 1.25 萬筆訂單，單筆不可累折，總預算 125 萬元",
-    "sold_out": []
-   },
-   {
-    "name": "活動二:綁定中信ALL ME卡享最高 3% 回饋",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 3.0,
-      "unit": "%",
-      "quote": "Pi 拍錢包綁定中信ALL ME卡付款享最高 3% 點數回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 300,
-      "unit": "點",
-      "per": "month",
-      "quote": "每戶每月回饋上限 300 點"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "7-ELEVEN",
-    "how": "Pi 拍錢包綁定中信ALL ME卡付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://web.piapp.com.tw/events/",
-  "review": [],
-  "content_hash": "e952ad44fc957b37",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -420,7 +324,7 @@
      {
       "amount": 5,
       "unit": "other",
-      "per": "txn",
+      "per": "unknown",
       "quote": "國內/國外旅平險 (投保天數5天(含)以上)"
      }
     ],
@@ -566,8 +470,8 @@
   "review": [
    "需登錄或領券，但官方未寫時點"
   ],
-  "content_hash": "794b4386793f932d",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "content_hash": "383d39b5c60ecead",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -788,7 +692,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "fb495abec57f465e",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  },
  {
@@ -1026,7 +930,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "273427f726b97e37",
-  "observed_at": "2026-12-07T09:14:24+08:00",
+  "observed_at": "2026-12-08T12:50:03+08:00",
   "stale": false
  }
 ]
