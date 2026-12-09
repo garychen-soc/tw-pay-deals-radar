@@ -1,0 +1,71 @@
+{
+ "key": "899ab4355f61d57d50121d3a",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-09T04:52:13+00:00",
+ "title": "台灣Pay逛水源 20%回饋樂翻天",
+ "duration_ms": 4248,
+ "cost_usd": 0.043394,
+ "usage": {
+  "input": 2,
+  "output": 565,
+  "cache_creation": 9435,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆消費不限金額可享20%現金回饋(非即時回饋，小數點後四捨五入)"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間於活動地點以「台灣Pay」QR Code掃碼支付，單筆消費不限金額可享20%現金回饋"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 20,
+      "unit": "%",
+      "quote": "單筆消費不限金額可享20%現金回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "campaign",
+      "quote": "每一金融卡號/帳戶於活動期間最高回饋新臺幣(以下同)1,000元為限"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "公有水源市場受理「台灣Pay」交易之指定門市",
+    "how": "以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動回饋總金額上限50萬元，額滿為止，並公告於臺灣銀行官網"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "本活動回饋總金額上限50萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
