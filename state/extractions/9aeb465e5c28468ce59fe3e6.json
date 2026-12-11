@@ -1,0 +1,180 @@
+{
+ "key": "9aeb465e5c28468ce59fe3e6",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-11T00:53:16+00:00",
+ "title": "預訂 Trip.com 用街口",
+ "duration_ms": 15080,
+ "cost_usd": 0.0462116,
+ "usage": {
+  "input": 2,
+  "output": 1852,
+  "cache_creation": 6748,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "「Trip.com 新戶獨家優惠代碼」需至 Trip.com 站內領取。"
+  },
+  "subs": [
+   {
+    "name": "Trip.com新戶獨家最高 15%",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 300,
+      "unit": "元",
+      "quote": "最高 TWD 300"
+     },
+     {
+      "kind": "percent",
+      "value": 10,
+      "unit": "%",
+      "quote": "10% OFF"
+     },
+     {
+      "kind": "percent",
+      "value": 5,
+      "unit": "%",
+      "quote": "5% OFF"
+     },
+     {
+      "kind": "percent",
+      "value": 8,
+      "unit": "%",
+      "quote": "8% OFF"
+     },
+     {
+      "kind": "percent",
+      "value": 15,
+      "unit": "%",
+      "quote": "15% OFF"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "Trip.com新戶獨家最高 15%"
+    },
+    "where": "",
+    "how": "登入 Trip.com App，點選畫面右下角「帳號」，再選擇「歡迎禮包」",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "眾多付款優惠｜最高 10%回饋",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 10,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 1,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     },
+     {
+      "kind": "percent",
+      "value": 1,
+      "unit": "%",
+      "quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "全通路",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "街口新戶註冊 再送$50券",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "即可領取專屬$50街口券"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "「首次註冊」街口支付"
+    },
+    "where": "於指定通路憑券消費不限金額皆可折抵",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

@@ -21,7 +21,7 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "0f1e880c0622372c",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -169,7 +169,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b739223c6ab3558c",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -299,7 +299,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b8d2050c88fd4b7a",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -420,7 +420,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "18f6ed4eb666c250",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -491,7 +491,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "05fe729871eaf25e",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -516,7 +516,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4cc21dff0966b6de",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -567,7 +567,7 @@
       "amount": 1,
       "unit": "次",
       "per": "campaign",
-      "quote": "活動期間每會員限領乙次"
+      "quote": "同一 iPASS MONEY 帳號限兌換乙次"
      }
     ],
     "new_users_only": "unknown",
@@ -582,8 +582,8 @@
   "title_sold_out": [],
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
-  "content_hash": "5523f4d418bba668",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "content_hash": "dbac606c5063cf3e",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -699,7 +699,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "8f5dfec97e6186a1",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -821,7 +821,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "da553799c09c896e",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -930,7 +930,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b0e39c46e3e95916",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -997,7 +997,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "89f288eb37c94f4b",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -1080,7 +1080,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "9fb55abe62ecc16d",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -1131,8 +1131,8 @@
     "new_users_quote": "",
     "where": "",
     "how": "綁定聯邦信用卡",
-    "limited": "unknown",
-    "limited_quote": "",
+    "limited": "yes",
+    "limited_quote": "12 月份回饋上限已於 2026/12/2 21:00 額滿",
     "sold_out": [
      {
       "scope_label": "12 月份",
@@ -1170,7 +1170,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "指定連結開立 New New Bank 數位存款帳戶",
+    "how": "選擇新增銀行帳戶>聯邦銀行>點選「我要開戶」",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -1199,7 +1199,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "指定連結開立 Richart 數位存款帳戶",
+    "how": "",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -1229,9 +1229,20 @@
     "new_users_quote": "",
     "where": "",
     "how": "綁定王道Debit卡消費",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
+    "limited": "yes",
+    "limited_quote": "12 月份回饋上限已於 2026/12/7 額滿",
+    "sold_out": [
+     {
+      "scope_label": "12 月份",
+      "scope_start": "2026-12-01",
+      "scope_end": "2026-12-31",
+      "source": "terms",
+      "evidence": {
+       "quote": "12 月份回饋上限已於 2026/12/7 額滿",
+       "url": "https://www.i-pass.com.tw/Preferential/Detail/GI2TSNQHW7ZKA64RZbVj"
+      }
+     }
+    ]
    },
    {
     "name": "指定連結開立王道帳戶，並符合條件享 600 元回饋",
@@ -1249,7 +1260,7 @@
       "kind": "cash",
       "value": 600.0,
       "unit": "元",
-      "quote": "符合條件享 600 元回饋"
+      "quote": "並符合條件享 600 元回饋"
      }
     ],
     "min_spends": [],
@@ -1257,7 +1268,7 @@
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
-    "how": "指定連結開立王道帳戶",
+    "how": "",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -1307,7 +1318,7 @@
       "kind": "coupon",
       "value": 50.0,
       "unit": "元",
-      "quote": "元大信用卡專屬優惠券 50 元"
+      "quote": "輸入指定代碼領元大信用卡專屬優惠券 50 元"
      }
     ],
     "min_spends": [],
@@ -1345,8 +1356,8 @@
     "new_users_quote": "",
     "where": "",
     "how": "連結土地銀行帳戶",
-    "limited": "unknown",
-    "limited_quote": "",
+    "limited": "yes",
+    "limited_quote": "活動一回饋上限已於 2026/12/7 16:00 額滿",
     "sold_out": [
      {
       "scope_label": "",
@@ -1395,8 +1406,8 @@
   "review": [
    "需登錄或領券，但官方未寫時點"
   ],
-  "content_hash": "c6b41da3ca9d32a9",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "content_hash": "5d42c2ada2c65aa5",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -1512,7 +1523,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b90a12081f01b5f5",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -1583,7 +1594,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "e98c96abd0760c09",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -1661,7 +1672,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "38174ada9b612f2a",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -1788,7 +1799,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "16eb53e344db51af",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -1852,14 +1863,14 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "4f16702cb43fdb38",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
   "id": "ipassmoney-a44ccfca4a",
   "provider_id": "ipassmoney",
   "provider_name": "一卡通 iPASS MONEY",
-  "title": "【王道銀行】綁王道卡消費，最高享 5% 回饋！",
+  "title": "[ 12 月份回饋上限已於 2026/12/7 額滿]【王道銀行】綁王道卡消費，最高享 5% 回饋！",
   "aliases": [],
   "url": "https://www.i-pass.com.tw/Preferential/Detail/GMZTSMIHZAX2I64Cw4rE",
   "period_start": "2026-08-01",
@@ -1871,13 +1882,24 @@
   "registration": "unknown",
   "registration_quote": "",
   "offers": [],
-  "title_sold_out": [],
+  "title_sold_out": [
+   {
+    "scope_label": "12 月份",
+    "scope_start": "2026-12-01",
+    "scope_end": "2026-12-31",
+    "source": "title",
+    "evidence": {
+     "quote": "[ 12 月份回饋上限已於 2026/12/7 額滿]【王道銀行】綁王道卡消費，最高享 5% 回饋！",
+     "url": "https://www.i-pass.com.tw/Preferential/Detail/GMZTSMIHZAX2I64Cw4rE"
+    }
+   }
+  ],
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "c070cf2db0697e31",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -1944,7 +1966,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "d938c85688c394c1",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2058,7 +2080,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "3b34222eaa6433ce",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2188,74 +2210,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "2edb6dd264d0073a",
-  "observed_at": "2026-12-10T09:23:59+08:00",
-  "stale": false
- },
- {
-  "id": "ipassmoney-b1d09d47ce",
-  "provider_id": "ipassmoney",
-  "provider_name": "一卡通 iPASS MONEY",
-  "title": "【大樂購物中心】使用 iPASS MONEY 當日累積消費滿 999 元送造型一卡通！",
-  "aliases": [],
-  "url": "https://www.i-pass.com.tw/Preferential/Detail/GM2DGOATQCWSG64rCfFX",
-  "period_start": "2026-11-13",
-  "period_end": "2026-12-10",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "活動期間於大樂購物中心現場消費，使用一卡通 iPASS MONEY APP 當日累積消費滿 999 元",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 500,
-    "quota_quote": "活動總限量 500 份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "gift",
-      "value": 1.0,
-      "unit": "other",
-      "quote": "兌換領取造型一卡通乙張"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 999,
-      "unit": "元",
-      "per": "day",
-      "quote": "當日累積消費滿 999 元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每人限得 1 次"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "大樂購物中心現場消費",
-    "how": "使用一卡通 iPASS MONEY APP",
-    "limited": "yes",
-    "limited_quote": "活動總限量 500 份",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
-  "review": [],
-  "content_hash": "71787dd62bd20f3d",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2373,7 +2328,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "cdd85374e17871d4",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2451,7 +2406,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "777784f6d5a1c1c4",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2476,7 +2431,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "b2a18ddddcaf0c2d",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2559,7 +2514,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b287b42b3eb4e42a",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2728,7 +2683,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "43f3e99343c857f0",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2801,7 +2756,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "eef65a3256ec0e01",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2885,7 +2840,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "dfcef520e45d364a",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2910,7 +2865,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "29d310a038e28d96",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2935,7 +2890,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "3c5bb52a59a3f9a4",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -2971,7 +2926,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "7c6dd74368ea108a",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -3096,7 +3051,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "5eeeef5f4e9662fa",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -3158,7 +3113,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "096edfc4971ffcaa",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  },
  {
@@ -3183,7 +3138,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "8ba01e8feb247e8d",
-  "observed_at": "2026-12-10T09:23:59+08:00",
+  "observed_at": "2026-12-11T08:50:04+08:00",
   "stale": false
  }
 ]

@@ -1,0 +1,412 @@
+{
+ "key": "e461c37c56e00073373941fb",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-11T00:52:58+00:00",
+ "title": "【iPASS MONEY】連結銀行帳戶/信用卡享優惠！",
+ "duration_ms": 16038,
+ "cost_usd": 0.0472996,
+ "usage": {
+  "input": 2,
+  "output": 2588,
+  "cache_creation": 5180,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "綁定聯邦信用卡單筆消費滿 200 元，最高享 10% 回饋！"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "輸入指定代碼領元大信用卡專屬優惠券 50 元"
+  },
+  "subs": [
+   {
+    "name": "綁定聯邦信用卡單筆消費滿 200 元，最高享 10% 回饋！",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 10,
+      "unit": "%",
+      "quote": "最高享 10% 回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 200 元"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "綁定聯邦信用卡",
+    "limited": {
+     "value": "yes",
+     "quote": "12 月份回饋上限已於 2026/12/2 21:00 額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [
+     {
+      "quote": "12 月份回饋上限已於 2026/12/2 21:00 額滿",
+      "scope_label": "12 月份",
+      "scope_start": {
+       "year": 2026,
+       "month": 12,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "scope_end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": null,
+       "minute": null
+      }
+     }
+    ],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "指定連結開立 New New Bank 數位存款帳戶，完成指定任務最高享 150 元",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 150,
+      "unit": "元",
+      "quote": "完成指定任務最高享 150 元"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "選擇新增銀行帳戶>聯邦銀行>點選「我要開戶」",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "指定連結開立 Richart 數位存款帳戶，完成指定任務享 250 元回饋",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 250,
+      "unit": "元",
+      "quote": "完成指定任務享 250 元回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "綁定王道Debit卡消費最高享 5% 回饋！",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5,
+      "unit": "%",
+      "quote": "最高享 5% 回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "綁定王道Debit卡消費",
+    "limited": {
+     "value": "yes",
+     "quote": "12 月份回饋上限已於 2026/12/7 額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [
+     {
+      "quote": "12 月份回饋上限已於 2026/12/7 額滿",
+      "scope_label": "12 月份",
+      "scope_start": {
+       "year": 2026,
+       "month": 12,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "scope_end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": null,
+       "minute": null
+      }
+     }
+    ],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "指定連結開立王道帳戶，並符合條件享 600 元回饋",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 600,
+      "unit": "元",
+      "quote": "並符合條件享 600 元回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "綁定玉山 Unicard 消費，最高享 4.5% 回饋",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 4.5,
+      "unit": "%",
+      "quote": "最高享 4.5% 回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "綁定玉山 Unicard 消費",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "輸入指定代碼領元大信用卡專屬優惠券 50 元",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "輸入指定代碼領元大信用卡專屬優惠券 50 元"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "輸入指定代碼領元大信用卡專屬優惠券",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "連結土地銀行帳戶，完成任務最高享 50 元！",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 50,
+      "unit": "元",
+      "quote": "完成任務最高享 50 元"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "連結土地銀行帳戶",
+    "limited": {
+     "value": "yes",
+     "quote": "活動一回饋上限已於 2026/12/7 16:00 額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [
+     {
+      "quote": "活動一回饋上限已於 2026/12/7 16:00 額滿",
+      "scope_label": "活動一",
+      "scope_start": null,
+      "scope_end": null
+     }
+    ],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "綁定 LINE Bank 快點卡消費，符合條件最高享 4% 回饋",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 4,
+      "unit": "%",
+      "quote": "最高享 4% 回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "綁定 LINE Bank 快點卡消費",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
