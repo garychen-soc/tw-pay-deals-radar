@@ -1,0 +1,329 @@
+{
+ "key": "86fd4b83c3be28ed3628d94d",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-12T01:49:19+00:00",
+ "title": "momo購物網歡樂年末購｜滿千最高8%｜滿額再加碼$1,500",
+ "duration_ms": 12757,
+ "cost_usd": 0.0577076,
+ "usage": {
+  "input": 2,
+  "output": 2372,
+  "cache_creation": 8322,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "活動期間於momo購物網使用悠遊付錢包或綁定銀行帳戶扣款支付，享有以下活動優惠。"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "悠遊付會員自12/1起於指定領券頁面點擊「立即領取」，即可獲得「500元指定電商先用先賺現金回饋券」1張。"
+  },
+  "subs": [
+   {
+    "name": "活動一:滿千最高8%回饋",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 3,
+      "unit": "%",
+      "quote": "每筆扣款享3%悠遊付回饋金"
+     },
+     {
+      "kind": "percent",
+      "value": 3,
+      "unit": "%",
+      "quote": "月級挑戰最高3%回饋。"
+     },
+     {
+      "kind": "percent",
+      "value": 2,
+      "unit": "%",
+      "quote": "週五會員日筆筆2%回饋。"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "活動期間單筆滿1,000元以上"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 120,
+      "unit": "元",
+      "per": "month",
+      "quote": "每會員最高回饋120元"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "活動期間於momo購物網使用悠遊付錢包或綁定銀行帳戶扣款支付",
+    "how": "使用悠遊付錢包或綁定銀行帳戶扣款支付",
+    "limited": {
+     "value": "yes",
+     "quote": "12月回饋上限新臺幣(下同)30萬元"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "12月回饋上限新臺幣(下同)30萬元"
+    },
+    "sold_out": [
+     {
+      "quote": "活動一回饋已於12/11早上08:51額滿。",
+      "scope_label": "",
+      "scope_start": null,
+      "scope_end": null
+     }
+    ],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "活動二:滿8千加碼$1,000現金回饋券",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 1000,
+      "unit": "元",
+      "quote": "回饋1,000元禮包一份，內含「500元momo購物網專用現金回饋券」2張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 8000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿8,000元以上"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "unclear",
+      "quote": "每悠遊付會員限贈1份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "momo購物網",
+    "how": "使用悠遊付錢包或綁定銀行帳戶扣款支付",
+    "limited": {
+     "value": "yes",
+     "quote": "活動限量500份"
+    },
+    "quota": {
+     "seats": 500,
+     "quote": "活動限量500份"
+    },
+    "sold_out": [
+     {
+      "quote": "活動二回饋已於12/11凌晨02:53額滿。",
+      "scope_label": "",
+      "scope_start": null,
+      "scope_end": null
+     }
+    ],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "活動三:$500先用先賺",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 500,
+      "unit": "元",
+      "quote": "獲得「500元指定電商先用先賺現金回饋券」1張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 5000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿5,000元以上使用"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定電商(含momo購物網)",
+    "how": "於指定領券頁面點擊「立即領取」",
+    "limited": {
+     "value": "yes",
+     "quote": "12/11回饋名額限量200份"
+    },
+    "quota": {
+     "seats": 200,
+     "quote": "12/11回饋名額限量200份"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "悠遊付會員自12/1起於指定領券頁面點擊「立即領取」",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": 12,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "悠遊付會員自12/1起於指定領券頁面點擊「立即領取」，即可獲得「500元指定電商先用先賺現金回饋券」1張。"
+    }
+   },
+   {
+    "name": "活動四:累積最高加碼$300",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 100,
+      "unit": "元",
+      "quote": "回饋「100元momo購物網專用現金回饋券」1張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1500,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿1,500元以上"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "txn",
+      "quote": "每訂單回饋上限3張"
+     },
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "每悠遊付會員回饋上限3張"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "momo購物網",
+    "how": "使用悠遊付錢包或綁定銀行帳戶扣款支付",
+    "limited": {
+     "value": "yes",
+     "quote": "活動總限量3,200張"
+    },
+    "quota": {
+     "seats": 3200,
+     "quote": "活動總限量3,200張"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "活動五:指定週五及月底再加碼$300",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 300,
+      "unit": "元",
+      "quote": "回饋「300元momo購物網專用現金回饋券」1張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 5000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "指定加碼日當天單筆滿5,000元以上"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "day",
+      "quote": "每悠遊付會員於每個指定加碼日回饋上限1張"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "momo購物網",
+    "how": "使用悠遊付錢包或綁定銀行帳戶扣款支付",
+    "limited": {
+     "value": "yes",
+     "quote": "每指定加碼日各限量100張"
+    },
+    "quota": {
+     "seats": 100,
+     "quote": "每指定加碼日各限量100張"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

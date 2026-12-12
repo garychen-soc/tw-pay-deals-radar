@@ -56,7 +56,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "a30dd3b348ab14cd",
-  "observed_at": "2026-12-11T08:50:04+08:00",
+  "observed_at": "2026-12-12T09:46:39+08:00",
   "stale": false
  },
  {
@@ -188,7 +188,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "d3f1ceea4db5f3d0",
-  "observed_at": "2026-12-11T08:50:04+08:00",
+  "observed_at": "2026-12-12T09:46:39+08:00",
   "stale": false
  },
  {
@@ -276,7 +276,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "edf697a8eeff516e",
-  "observed_at": "2026-12-11T08:50:04+08:00",
+  "observed_at": "2026-12-12T09:46:39+08:00",
   "stale": false
  },
  {
@@ -471,7 +471,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "383d39b5c60ecead",
-  "observed_at": "2026-12-11T08:50:04+08:00",
+  "observed_at": "2026-12-12T09:46:39+08:00",
   "stale": false
  },
  {
@@ -692,7 +692,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "fb495abec57f465e",
-  "observed_at": "2026-12-11T08:50:04+08:00",
+  "observed_at": "2026-12-12T09:46:39+08:00",
   "stale": false
  },
  {
@@ -709,7 +709,7 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "本活動需登錄，活動期間僅需登錄 1 次即可參加每月加碼活動",
+  "registration_quote": "單筆滿 499 元登錄享最高 5% P幣回饋 (需登錄)",
   "offers": [
    {
     "name": "活動一、單筆滿 $15,000 贈 500 P",
@@ -748,7 +748,7 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "PChome 24h 購物",
+    "where": "於 PChome 24h 購物",
     "how": "使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡",
     "limited": "yes",
     "limited_quote": "活動一回饋總預算 9 萬元，分兩波段開放預算，各波段額滿為止。",
@@ -760,6 +760,16 @@
       "source": "terms",
       "evidence": {
        "quote": "12/1-12/9活動一預算已於12/3 下午17:59額滿",
+       "url": "https://web.piapp.com.tw/2612p24/"
+      }
+     },
+     {
+      "scope_label": "第二波 (12/10~12/12)",
+      "scope_start": "2026-12-10",
+      "scope_end": "2026-12-12",
+      "source": "terms",
+      "evidence": {
+       "quote": "12/10-12/12活動一預算已於12/11 晚上22:19額滿",
        "url": "https://web.piapp.com.tw/2612p24/"
       }
      }
@@ -802,7 +812,7 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "PChome 24h 購物",
+    "where": "於 PChome 24h 購物",
     "how": "使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡",
     "limited": "yes",
     "limited_quote": "活動二回饋總預算 21 萬元，分兩波段開放預算，各波段額滿為止。",
@@ -835,8 +845,8 @@
     "rules": [],
     "reregister": "once",
     "reregister_quote": "活動期間僅需登錄 1 次即可參加每月加碼活動",
-    "order": "retroactive_ok",
-    "order_quote": "例如 2026/12/15 登錄，則可參加 2026/12/1~2027/2/28 之每月加碼活動",
+    "order": "unknown",
+    "order_quote": "",
     "quota": null,
     "quota_quote": "",
     "review": [],
@@ -875,14 +885,18 @@
    {
     "name": "持玉山 Pi 拍錢包信用卡消費累積滿額享加碼回饋，最高回饋 3,000 P幣 (需登錄)",
     "slots": [],
-    "rules": [],
+    "rules": [
+     "2026/9/1~2027/2/28 使用玉山 Pi 拍錢包信用卡消費 (含綁定 Pi 拍錢包支付)，正卡人完成活動登錄"
+    ],
     "reregister": "once",
-    "reregister_quote": "2026/2/28~2026/8/31 已登錄者，無須再次登錄。",
+    "reregister_quote": "活動期間僅需登錄 1 次即可參加每月刷卡活動",
     "order": "retroactive_ok",
-    "order_quote": "例如 2026/12/15 登錄，則可參加 2026/12/1~2027/2/28 之每月刷卡活動",
+    "order_quote": "自登錄當月始計算當月國內一般消費累積金額，不溯及既往。例如 2026/12/15 登錄，則可參加 2026/12/1~2027/2/28 之每月刷卡活動。",
     "quota": null,
     "quota_quote": "",
-    "review": [],
+    "review": [
+     "登錄時點 2026/09/01 遠早於活動開始日"
+    ],
     "rewards": [
      {
       "kind": "points",
@@ -930,11 +944,9 @@
   ],
   "title_sold_out": [],
   "portal_url": "https://web.piapp.com.tw/events/",
-  "review": [
-   "需登錄或領券，但官方未寫時點"
-  ],
-  "content_hash": "26b77fb02a0d4f1c",
-  "observed_at": "2026-12-11T08:50:04+08:00",
+  "review": [],
+  "content_hash": "daffecdb9a4748ea",
+  "observed_at": "2026-12-12T09:46:39+08:00",
   "stale": false
  }
 ]

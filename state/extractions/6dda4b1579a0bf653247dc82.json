@@ -1,0 +1,78 @@
+{
+ "key": "6dda4b1579a0bf653247dc82",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-12T01:49:01+00:00",
+ "title": "燦坤1212一起幸福感謝祭，悠遊付滿額最高回饋900元",
+ "duration_ms": 5254,
+ "cost_usd": 0.045079999999999995,
+ "usage": {
+  "input": 2,
+  "output": 594,
+  "cache_creation": 9784,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "即贈悠遊付500元現金回饋券1張，每悠遊付會員帳戶限回饋1次，限量100張，送完為止"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間於燦坤3C家電門市或燦坤線上購物網站使用悠遊付單筆消費滿萬元(含)以上，即贈悠遊付500元現金回饋券1張"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 500,
+      "unit": "元",
+      "quote": "即贈悠遊付500元現金回饋券1張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 10000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "使用悠遊付單筆消費滿萬元(含)以上"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每悠遊付會員帳戶限回饋1次"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "每悠遊付會員帳戶限回饋1次"
+    },
+    "where": "燦坤3C家電門市或燦坤線上購物網站",
+    "how": "使用悠遊付單筆消費滿萬元(含)以上",
+    "limited": {
+     "value": "yes",
+     "quote": "限量100張，送完為止"
+    },
+    "quota": {
+     "seats": 100,
+     "quote": "限量100張"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
