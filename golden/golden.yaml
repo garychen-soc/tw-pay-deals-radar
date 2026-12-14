@@ -340,7 +340,7 @@
   - 以icash Pay結帳方可享有優惠，不得與其他優惠合併使用。
   note: 買4送1為贈品記other；「買4」不是金額/筆數門檻，不記min_spend。
 - id: ipassmoney-01
-  is_offer: 'yes'
+  is_offer: true
   registration: required
   rewards:
   - unit: '%'
@@ -364,20 +364,34 @@
     unit: 元
   caps: []
   sold_out:
-  - scope_label: 12 月份
+  - scope_label: 12月份
     scope_start: '2026-12-01'
     scope_end: '2026-12-31'
     quote: 12 月份回饋上限已於 2026/12/2 21:00 額滿
+  - scope_label: 12月份
+    scope_start: '2026-12-01'
+    scope_end: '2026-12-31'
+    quote: 12 月份回饋上限已於 2026/12/7 額滿
+  - scope_label: 活動一
+    scope_start: null
+    scope_end: null
+    quote: 【活動一回饋上限已於 2026/12/7 16:00 額滿】
   quotes:
   - 綁定聯邦信用卡單筆消費滿 200 元，最高享 10% 回饋！
+  - 指定連結開立 New New Bank 數位存款帳戶，完成指定任務最高享 150 元
   - 指定連結開立 Richart 數位存款帳戶，完成指定任務享 250 元回饋
-  - 輸入指定代碼領元大信用卡專屬優惠券 50 元
   - 綁定王道Debit卡消費最高享 5% 回饋！
-  note: 2026-12-07 換新。聚合頁列多個子優惠，全記；輸入指定代碼領券、開戶任務=required。額滿聲明在頁首、緊接聯邦信用卡項（12月份回饋上限），月份範圍取12/1~12/31。
+  - 指定連結開立王道帳戶，並符合條件享 600 元回饋
+  - 綁定玉山 Unicard 消費，最高享 4.5% 回饋
+  - 輸入指定代碼領元大信用卡專屬優惠券 50 元
+  - 連結土地銀行帳戶，完成任務最高享 50 元！
+  - 綁定 LINE Bank 快點卡消費，符合條件最高享 4% 回饋
+  note: 2026-12-14 換新（整筆重標）。聚合頁列多個子優惠全記；輸入指定代碼領券、指定連結開戶完成任務=required。50元（元大券、土銀）重複只記一次。額滿聲明三則：聯邦（12/2 21:00）、王道Debit（12/7）皆為『12 月份回饋上限』→12/1~12/31；土銀為『活動一』無日期只填 scope_label。各子優惠無每人上限數字，caps 不記；min_spend
+    只有聯邦『單筆滿200元』明確，其餘為任務／符合條件未列金額不記。
   provider: ipassmoney
   url: https://www.i-pass.com.tw/Preferential/Detail/GI2TSNQHW7ZKA64RZbVj
   title: 【iPASS MONEY】連結銀行帳戶/信用卡享優惠！
-  content_hash: 4f51e62037873eaf
+  content_hash: 5d42c2ada2c65aa5
 - id: ipassmoney-02
   provider: ipassmoney
   url: https://www.i-pass.com.tw/Preferential/Detail/GM2DAMADJE3436443FDm
@@ -469,25 +483,27 @@
   - amount: 200
     unit: 點
   sold_out:
-  - scope_label: 優惠二 11月份
-    scope_start: '2026-11-01'
-    scope_end: '2026-11-30'
+  - scope_label: 優惠二
+    scope_start: null
+    scope_end: null
     quote: '[本活動回饋上限已於 2026/11/23 16:00 額滿]'
   - scope_label: 優惠三
     scope_start: null
     scope_end: null
     quote: '[本活動回饋上限已於 2026/11/11 19:00 額滿]'
   quotes:
+  - 消費金額享 10% 現金回饋。
   - 每人每帳戶每月回饋上限 200 元
+  - 消費金額加碼享一卡通綠點 5% 回饋。
   - 每人每月回饋上限 50 點
-  - 請先同意加入 一卡通綠點回饋計畫 方可獲得活動回饋
-  - '[本活動回饋上限已於 2026/11/23 16:00 額滿]'
-  - '[本活動回饋上限已於 2026/11/11 19:00 額滿]'
-  note: 2026-11-30 換新。優惠二須先同意加入一卡通綠點回饋計畫→任一子活動需要即 required。優惠一10%現金、優惠二5%綠點、優惠三10%綠點（與優惠一同值只記一次）。caps：優惠一200元、優惠二50點、優惠三200點/月；每月總回饋上限(16萬/23萬/2萬點/3,000萬點)為總預算不記。優惠二額滿屬『每月總回饋上限』且公告日11/23，範圍判為2026-11；優惠三為活動總限量額滿，無月份範圍。
+  - 享一卡通綠點10%回饋（每人每月回饋上限200點，活動總限量3,000萬點）
+  - 請先同意加入 一卡通綠點回饋計畫 方可獲得活動回饋。
+  note: 2026-12-14 換新（整筆重標）。優惠一 10% 現金、優惠二 5% 綠點、優惠三 10% 綠點（與優惠一同值只記一次）；標題『最高享 25%』為三者合計不另記。優惠二須同意加入一卡通綠點回饋計畫→required。每月總回饋上限（16萬／23萬／2萬點）、活動總限量3,000萬點為總預算不入 caps。額滿聲明：優惠二 11/23 16:00、優惠三 11/11 19:00，皆只寫『本活動回饋上限已額滿』，未明寫整檔或僅當月，故只填
+    scope_label 不填日期。優惠一『每月贈完為止』為條件句不記。
   provider: ipassmoney
   url: https://www.i-pass.com.tw/Preferential/Detail/GMZDSNALO3OM764nIIXY
   title: '[優惠二活動回饋上限已於 2026/11/23 16:00 額滿 ] [優惠三活動回饋上限已於 2026/11/11 19:00 額滿 ] TWQR 今夜留給我，高雄兩大夜市消費最高享 25% 回饋'
-  content_hash: 43f3e99343c857f0
+  content_hash: 988ecb25c24faaf7
 - id: ipassmoney-09
   provider: ipassmoney
   url: https://www.i-pass.com.tw/Preferential/Detail/GMZTINYWBREUA64ayotP
@@ -666,7 +682,7 @@
   title: 週四、五吃麥當勞賺回饋
   content_hash: b30078590029d0ce
 - id: jkopay-05
-  is_offer: 'yes'
+  is_offer: true
   registration: required
   rewards:
   - unit: '%'
@@ -697,23 +713,32 @@
   caps:
   - amount: 200
     unit: 元
+  - amount: 1
+    unit: 次
   - amount: 250
     unit: 元
   - amount: 50
     unit: 元
-  - amount: 1
-    unit: 次
   sold_out: []
   quotes:
-  - 單筆實際支付金額滿 $1,000 享 8% 即時回饋，最高可回饋 $200 街口幣。(每週回饋金額 $80,000、每人每週限回饋一次，先回饋先贏)
-  - 不限消費筆數當週累積付款金額達指定門檻，即可領取對應街口幣獎勵，每週最高累積共可領取 $250 街口幣。
-  - 於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！
-  - （每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
-  note: 2026-12-07 換新。需先登記活動頁=required。累積門檻 $1,500→$100、$3,000→$150（表格，名額每週205/145為總量不入caps）；每週最高 $250 記為 caps。額滿皆條件句，無已額滿聲明。
+  - 單筆實際支付金額滿 $1,000 享 8% 即時回饋，最高可回饋 $200 街口幣
+  - 每人每週限回饋一次
+  - 需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。
+  - 每週最高累積共可領取 $250 街口幣
+  - $1,500
+  - $3,000
+  - 享全通路筆筆 10% 街口幣回饋
+  - 享最高 2.5% 街口幣回饋
+  - 筆筆享 1% 街口幣回饋無上限
+  - 單筆消費滿 $100 享 30% 街口幣回饋
+  - 每人最高拿 $50 街口幣
+  - 即可領取專屬$50街口券
+  note: 2026-12-14 換新（整筆重標）。整頁含：週四8%（登記）、週四累積滿額送（$1,500→$100、$3,000→$150，每週最高$250）、華南10%／街利存2.5%／豬富卡1%、5號會員日30%（滿$100、每人最高$50）、新戶$50街口券。街口幣以 1:1 元記；50元重複只記一次。caps：單筆最高200、每人每週限回饋一次(1次)、每週最高累積250、會員日每人最高50；每週回饋金額$80,000、每週名額（205／145名）為總預算／名額不入
+    caps。『額滿將於活動頁公告』『先領先贏』為條件句，sold_out 不記。
   provider: jkopay
   url: https://mkt.jkopay.com/zh-TW/campaign/coupang
   title: 酷澎週四品牌日
-  content_hash: 17d89ce098829274
+  content_hash: 3d861f6856fad73f
 - id: jkopay-06
   is_offer: 'yes'
   registration: required
@@ -878,41 +903,34 @@
   - 活動期間內，持 Pi 拍錢包綁定中信ALL ME卡，於指定四大超商、超市、交通運輸、美食等通路付款，享最高3%點數回饋。
   - 核發點數為ALL ME點，1ALL ME點=新臺幣1元=1 P幣，每戶每月回饋上限300點，所有指定合作商店及更多詳情請見中國信託ALL ME卡官網。
   note: 全文未提登錄；綁定付款工具不算。1%基本+2%加碼(四大超商3%加碼)；通路加碼3%與總3%同值。
-- id: pipay-04
+- id: pipay-05
   is_offer: true
-  registration: unknown
+  registration: required
   rewards:
-  - unit: 點
-    value: 100
-  - unit: 點
+  - unit: 元
+    value: 1000
+  - unit: 元
+    value: 500
+  - unit: 元
     value: 300
-  min_spend:
-  - amount: 5000
-    unit: 元
-  - amount: 10000
-    unit: 元
+  - unit: 元
+    value: 200
+  - unit: 元
+    value: 100
+  min_spend: []
   caps:
   - amount: 1
-    unit: 次
-  sold_out:
-  - scope_label: 活動一
-    scope_start: null
-    scope_end: null
-    quote: 活動一預算已於11/17 下午13:41額滿
-  - scope_label: 活動二
-    scope_start: null
-    scope_end: null
-    quote: 活動二預算已於11/21 凌晨00:07額滿
+    unit: 份
+  sold_out: []
   quotes:
-  - 單筆滿 5,000 元贈 100 P幣 (活動一預算已於11/17 下午13:41額滿)
-  - 單筆滿 10,000 元贈 300 P幣 (活動二預算已於11/21 凌晨00:07額滿)
-  - ＊活動一、二擇優發放，每人僅贈點一次，不重複回饋。
-  - 綁卡成功並申請玉山信用卡帳單e化始享 P幣回饋
-  note: 2026-11-23 換新。P幣1=1元，依前例記『點』。活動一、二預算額滿皆為官方已發生聲明，範圍為子活動（無日期範圍，只填 scope_label）。每人僅贈點一次記 1 次；活動回饋總預算8.5萬元為總預算不入caps。registration：條款只要求註冊/綁定Pi拍錢包App及申請信用卡帳單e化（參加資格，非活動登錄），沿用11-06仲裁精神記 unknown 不計分。
+  - 活動期間內於活動網頁完成登記以及相關個人資料告知及同意程序
+  - 價值新臺幣 1,000 元好禮即享券
+  - 亦僅能憑身分證字號領取一份獎項，同一人不得重複領獎
+  note: 2026-12-14 換新（取代 pipay-04）。抽獎活動，須於活動網頁填單登記→required。獎項為價值 1,000／500／300／200／100 元好禮即享券，以元記。caps：同一人僅能領取一份獎項→1 份；『每位會員僅具一次抽獎資格』為抽獎機會不另記；每月名額、活動總名額為總名額不入 caps。無消費門檻。
   provider: pipay
-  url: https://web.piapp.com.tw/hucc-coop_202611/
-  title: 主婦聯盟生活消費合作社｜ 2027年貨年菜預購滿額最高加碼贈300 P幣
-  content_hash: d3f1ceea4db5f3d0
+  url: https://web.piapp.com.tw/events-chubb2026/
+  title: Pi拍錢包 X 安達產險〡月月抽千元好禮即享券🎉 填單留資即可抽！
+  content_hash: edf697a8eeff516e
 - id: pluspay-01
   provider: pluspay
   url: https://www.pluspay.com.tw/Campaign/Promotion/202607Events
