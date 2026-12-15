@@ -42,7 +42,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "4e1180bbcb3c0cd5",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -102,7 +102,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "2f22cc1905aa92fc",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -169,7 +169,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "4eae827f0c6e4919",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -304,7 +304,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "fd118dc06fe3bfe5",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -364,7 +364,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "affd4995eab45fdd",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -424,7 +424,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "8c3eaf2de41946af",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -484,7 +484,60 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "808837e78fc1a721",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
+  "stale": false
+ },
+ {
+  "id": "opay-769db21cfc",
+  "provider_id": "opay",
+  "provider_name": "歐付寶",
+  "title": "歐付寶成功繳納一筆停車費，有機會抽中紅利點數1000點",
+  "aliases": [],
+  "url": "https://www.opay.tw/Announcement/DetailAnnouncement?nID=4707",
+  "period_start": "2026-12-14",
+  "period_end": "2027-01-15",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "於活動期間使用歐付寶繳納路邊停車費，符合資格者都可參加本活動",
+  "offers": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 10,
+    "quota_quote": "歐付寶紅利1,000點，共抽10名。",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1000.0,
+      "unit": "點",
+      "quote": "歐付寶紅利1,000點，共抽10名。"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "活動期間於歐付寶綁定車號並繳交任乙筆路邊停車停車費",
+    "limited": "yes",
+    "limited_quote": "歐付寶紅利1,000點，共抽10名。",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.opay.tw/Banner/Event",
+  "review": [],
+  "content_hash": "82139df667e16e5d",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -544,7 +597,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "7f7143137a54a4e2",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -604,7 +657,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "7cc8e5e49761bf8e",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -664,7 +717,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "db16b7813853c5d5",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -710,7 +763,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "a92757e98baead7a",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -770,7 +823,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "42755d504495ce67",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -830,7 +883,7 @@
   "portal_url": "https://www.opay.tw/Banner/Event",
   "review": [],
   "content_hash": "efe969983cd0efab",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  }
 ]

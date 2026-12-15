@@ -1,0 +1,127 @@
+{
+ "key": "d4d7be77a0d31c3750d8223a",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-15T01:31:53+00:00",
+ "title": "【德誼數位】使用 iPASS MONEY 當日單筆消費滿 3,888 元贈造型一卡通！",
+ "duration_ms": 11534,
+ "cost_usd": 0.0399076,
+ "usage": {
+  "input": 2,
+  "output": 1030,
+  "cache_creation": 7227,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "當日單筆消費滿 3,888 元，即可憑一卡通 iPASS MONEY APP 滿額贈推播通知及發票（含銷貨明細表），至當日消費的德誼數位門市櫃台，兌換造型一卡通乙張（市值 980 元）"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間於德誼數位指定門市/維修中心現場消費，使用一卡通 iPASS MONEY APP 開啟「付款碼」付款，可享以下優惠"
+  },
+  "subs": [
+   {
+    "name": "優惠一:單筆消費滿 3,888 元贈精美好禮",
+    "rewards": [
+     {
+      "kind": "gift",
+      "value": 1,
+      "unit": "other",
+      "quote": "兌換造型一卡通乙張（市值 980 元）"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 3888,
+      "unit": "元",
+      "per": "txn",
+      "quote": "當日單筆消費滿 3,888 元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "活動期間每人限領一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "活動期間於德誼數位指定門市/維修中心現場消費",
+    "how": "使用一卡通 iPASS MONEY APP 開啟「付款碼」付款",
+    "limited": {
+     "value": "yes",
+     "quote": "總限量 300 份，數量有限，兌完為止"
+    },
+    "quota": {
+     "seats": 300,
+     "quote": "總限量 300 份"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "優惠二:綁定指定信用卡付款加碼享回饋",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 4.5,
+      "unit": "%",
+      "quote": "綁定玉山unicard 消費最高享 4.5% 回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 4,
+      "unit": "%",
+      "quote": "12/27 前綁定 LINE BANK 快點卡消費滿額最高享 4% 回饋"
+     },
+     {
+      "kind": "cash",
+      "value": 600,
+      "unit": "元",
+      "quote": "12/30 前，綁定王道簽帳金融卡新卡消費最高享 600 元回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "活動期間於德誼數位指定門市/維修中心現場消費",
+    "how": "綁定指定信用卡付款加碼享回饋",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

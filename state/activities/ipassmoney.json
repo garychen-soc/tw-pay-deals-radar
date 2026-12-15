@@ -21,7 +21,7 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "0f1e880c0622372c",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -169,7 +169,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b739223c6ab3558c",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -299,7 +299,115 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b8d2050c88fd4b7a",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
+  "stale": false
+ },
+ {
+  "id": "ipassmoney-1dd47d0596",
+  "provider_id": "ipassmoney",
+  "provider_name": "一卡通 iPASS MONEY",
+  "title": "【德誼數位】使用 iPASS MONEY 當日單筆消費滿 3,888 元贈造型一卡通！",
+  "aliases": [],
+  "url": "https://www.i-pass.com.tw/Preferential/Detail/GM2DKNI73AQDU64o0qeE",
+  "period_start": "2026-12-15",
+  "period_end": "2026-12-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "活動期間於德誼數位指定門市/維修中心現場消費，使用一卡通 iPASS MONEY APP 開啟「付款碼」付款，可享以下優惠",
+  "offers": [
+   {
+    "name": "優惠一:單筆消費滿 3,888 元贈精美好禮",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 300,
+    "quota_quote": "總限量 300 份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "gift",
+      "value": 1.0,
+      "unit": "other",
+      "quote": "兌換造型一卡通乙張（市值 980 元）"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 3888,
+      "unit": "元",
+      "per": "txn",
+      "quote": "當日單筆消費滿 3,888 元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "活動期間每人限領一次"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "活動期間於德誼數位指定門市/維修中心現場消費",
+    "how": "使用一卡通 iPASS MONEY APP 開啟「付款碼」付款",
+    "limited": "yes",
+    "limited_quote": "總限量 300 份，數量有限，兌完為止",
+    "sold_out": []
+   },
+   {
+    "name": "優惠二:綁定指定信用卡付款加碼享回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 4.5,
+      "unit": "%",
+      "quote": "綁定玉山unicard 消費最高享 4.5% 回饋"
+     },
+     {
+      "kind": "percent",
+      "value": 4.0,
+      "unit": "%",
+      "quote": "12/27 前綁定 LINE BANK 快點卡消費滿額最高享 4% 回饋"
+     },
+     {
+      "kind": "cash",
+      "value": 600.0,
+      "unit": "元",
+      "quote": "12/30 前，綁定王道簽帳金融卡新卡消費最高享 600 元回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "活動期間於德誼數位指定門市/維修中心現場消費",
+    "how": "綁定指定信用卡付款加碼享回饋",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
+  "review": [],
+  "content_hash": "69a2230032916855",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -420,7 +528,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "18f6ed4eb666c250",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -491,7 +599,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "05fe729871eaf25e",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -516,7 +624,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4cc21dff0966b6de",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -583,7 +691,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "dbac606c5063cf3e",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -699,7 +807,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "8f5dfec97e6186a1",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -821,7 +929,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "da553799c09c896e",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -930,7 +1038,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b0e39c46e3e95916",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -997,7 +1105,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "89f288eb37c94f4b",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1080,7 +1188,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "9fb55abe62ecc16d",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1407,7 +1515,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "5d42c2ada2c65aa5",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1523,7 +1631,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b90a12081f01b5f5",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1594,7 +1702,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "e98c96abd0760c09",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1672,7 +1780,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "38174ada9b612f2a",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1799,7 +1907,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "16eb53e344db51af",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1863,7 +1971,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "4f16702cb43fdb38",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1899,7 +2007,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "c070cf2db0697e31",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -1966,7 +2074,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "d938c85688c394c1",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2080,7 +2188,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "3b34222eaa6433ce",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2210,7 +2318,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "2edb6dd264d0073a",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2328,7 +2436,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "cdd85374e17871d4",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2406,7 +2514,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "777784f6d5a1c1c4",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2431,7 +2539,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "b2a18ddddcaf0c2d",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2514,7 +2622,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "b287b42b3eb4e42a",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2681,7 +2789,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "988ecb25c24faaf7",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2754,7 +2862,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "eef65a3256ec0e01",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2838,7 +2946,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "dfcef520e45d364a",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2863,7 +2971,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "29d310a038e28d96",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2888,7 +2996,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "3c5bb52a59a3f9a4",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -2924,7 +3032,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "7c6dd74368ea108a",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -3049,7 +3157,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "5eeeef5f4e9662fa",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -3111,7 +3219,7 @@
   "portal_url": "https://www.i-pass.com.tw/Preferential?type=0",
   "review": [],
   "content_hash": "096edfc4971ffcaa",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  },
  {
@@ -3136,7 +3244,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "8ba01e8feb247e8d",
-  "observed_at": "2026-12-14T09:25:28+08:00",
+  "observed_at": "2026-12-15T09:26:47+08:00",
   "stale": false
  }
 ]

@@ -1,0 +1,64 @@
+{
+ "key": "85dec764a416a8c731d40d65",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-15T01:32:32+00:00",
+ "title": "歐付寶成功繳納一筆停車費，有機會抽中紅利點數1000點",
+ "duration_ms": 4543,
+ "cost_usd": 0.0290756,
+ "usage": {
+  "input": 2,
+  "output": 484,
+  "cache_creation": 5884,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "繳交任乙筆路邊停車停車費，可獲得乙次抽獎機會，繳交兩筆可獲得兩次抽獎機會，有機會抽中「紅利1,000點」"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "於活動期間使用歐付寶繳納路邊停車費，符合資格者都可參加本活動"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1000,
+      "unit": "點",
+      "quote": "歐付寶紅利1,000點，共抽10名。"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "活動期間於歐付寶綁定車號並繳交任乙筆路邊停車停車費",
+    "limited": {
+     "value": "yes",
+     "quote": "歐付寶紅利1,000點，共抽10名。"
+    },
+    "quota": {
+     "seats": 10,
+     "quote": "歐付寶紅利1,000點，共抽10名。"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
