@@ -1,0 +1,647 @@
+{
+ "key": "735a2dfa077702284ac99171",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-16T01:36:21+00:00",
+ "title": "街口年末狂歡祭",
+ "duration_ms": 24714,
+ "cost_usd": 0.09073,
+ "usage": {
+  "input": 2,
+  "output": 4441,
+  "cache_creation": 11579,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "即可享 10% 街口幣回饋。回饋名額有限，每人限領一次，先領先贏。"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "登記時間內於街口支付 App 活動頁「完成登記」，並於回饋時間內至「指定合作通路」使用街口支付 APP 消費付款"
+  },
+  "subs": [
+   {
+    "name": "狂歡品牌任你選",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": null,
+      "unit": "other",
+      "quote": "即可到活動頁手動領取對應街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 0,
+      "unit": "元",
+      "per": "campaign",
+      "quote": "活動期間於指定店家消費累積達金額門檻"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unclear",
+      "quote": "每人每回饋限領一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "至「指定合作店家」使用街口支付 APP 付款",
+    "how": "使用街口支付 APP 付款",
+    "limited": {
+     "value": "yes",
+     "quote": "活動採限量名額，額滿將於本活動頁公告。"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "活動採限量名額，額滿將於本活動頁公告。"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "合作品牌",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10,
+      "unit": "%",
+      "quote": "即可享 10% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 0,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆實際支付達各通路指定金額"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unclear",
+      "quote": "每人限領一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "至「指定合作通路」使用街口支付 APP 消費付款",
+    "how": "使用街口支付 APP 消費付款",
+    "limited": {
+     "value": "yes",
+     "quote": "回饋名額有限，每人限領一次，先領先贏。"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "回饋名額有限，每人限領一次，先領先贏。"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "登記時間:2026/12/1（二）- 2027/1/3（日）",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": 2027,
+       "month": 1,
+       "day": 3,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "需先於指定「登記時間」內，先至「街口支付」活動頁進行付款加碼回饋登記；登記確認成功後，於指定「回饋時間」內方可獲得加碼回饋"
+    }
+   },
+   {
+    "name": "聖誕 8 折券",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 225,
+      "unit": "元",
+      "quote": "單筆消費滿 $1,225 現折 $225"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1225,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $1,225 現折 $225"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unclear",
+      "quote": "每人每券限使用一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "至「線下通路」使用街口支付付款",
+    "how": "於街口支付 App 活動頁領取「年末狂歡聖誕 8 折街口券」",
+    "limited": {
+     "value": "yes",
+     "quote": "限量 100 名，每人每券限使用一次，先折先贏"
+    },
+    "quota": {
+     "seats": 100,
+     "quote": "限量 100 名"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "2026/12/21 00:00 - 12/25 23:59",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 21,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 25,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "於街口支付 App 活動頁領取「年末狂歡聖誕 8 折街口券」，並於指定時間內至「線下通路」使用街口支付付款"
+    }
+   },
+   {
+    "name": "跨年 8 折券",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 225,
+      "unit": "元",
+      "quote": "單筆消費滿 $1,225 現折 $225"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1225,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $1,225 現折 $225"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unclear",
+      "quote": "每人每券限使用一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "至「線下通路」使用街口支付付款",
+    "how": "於街口支付 App 活動頁領取「年末狂歡跨年 8 折街口券」",
+    "limited": {
+     "value": "yes",
+     "quote": "限量 100 名，每人每券限使用一次，先折先贏"
+    },
+    "quota": {
+     "seats": 100,
+     "quote": "限量 100 名"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "2026/12/21 00:00 - 12/31 23:59",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 21,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": {
+       "year": 2026,
+       "month": 12,
+       "day": 31,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "於街口支付 App 活動頁領取「年末狂歡跨年 8 折街口券」，並於指定時間內至「線下通路」使用街口支付付款"
+    }
+   },
+   {
+    "name": "筆筆不限金額消費，享 10% 街口幣回饋無上限",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10,
+      "unit": "%",
+      "quote": "享 10% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "使用街口支付 APP 消費後，店員提供領券 QRcode，掃描可領取招待券一張，後 60 天內可於全台直營店內用兌換任一套餐",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 1,
+      "unit": "other",
+      "quote": "掃描可領取招待券一張"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "全台直營店內用",
+    "how": "使用街口支付 APP 消費後，店員提供領券 QRcode",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "華南銀行",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10,
+      "unit": "%",
+      "quote": "享全通路筆筆 10% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "全通路",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "豬富卡",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "精選通路",
+    "how": "若選擇使用「台新街口豬富卡」付款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "街利存",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "若選擇使用「街利存帳戶」 付款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "街口帳戶",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "no",
+     "quote": "銀牌會員以上"
+    },
+    "where": "",
+    "how": "若選擇使用「街口帳戶」 付款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "5 號會員日 最高拿 $50 街口幣",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 30,
+      "unit": "%",
+      "quote": "享 30% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "unclear",
+      "quote": "每人最高拿 $50 街口幣"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "不分會員等級可登記會員日街口幣回饋活動"
+    },
+    "where": "指定通路",
+    "how": "",
+    "limited": {
+     "value": "yes",
+     "quote": "回饋金額有限，先拿先贏"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "回饋金額有限，先拿先贏"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": null,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋"
+    }
+   },
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "即可領取專屬$50街口券"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "「首次註冊」街口支付"
+    },
+    "where": "指定通路",
+    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
