@@ -1,0 +1,71 @@
+{
+ "key": "f712be5fb7f9da5dd66d4fb7",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-17T01:26:42+00:00",
+ "title": "金羊迎春🎉全家年菜預購滿額贈💰",
+ "duration_ms": 6845,
+ "cost_usd": 0.0320096,
+ "usage": {
+  "input": 2,
+  "output": 565,
+  "cache_creation": 6415,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆滿新臺幣1,299元(含)以上贈15,000全家Fa點"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "於全家實體門市購買「全家春節年菜預購型錄」之指定商品，並使用全盈+PAY付款，單筆滿新臺幣1,299元(含)以上贈15,000全家Fa點"
+  },
+  "subs": [
+   {
+    "name": "【金羊迎春🎉全家年菜預購滿額贈💰】",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 15000,
+      "unit": "點",
+      "quote": "單筆滿新臺幣1,299元(含)以上贈15,000全家Fa點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1299,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿新臺幣1,299元(含)以上"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "於全家實體門市購買「全家春節年菜預購型錄」之指定商品",
+    "how": "使用全盈+PAY付款",
+    "limited": {
+     "value": "yes",
+     "quote": "（活動總回饋上限2,000份）"
+    },
+    "quota": {
+     "seats": 2000,
+     "quote": "（活動總回饋上限2,000份）"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

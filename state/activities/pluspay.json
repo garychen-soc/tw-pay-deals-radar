@@ -56,7 +56,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "ef006cc70962829b",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -116,7 +116,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "f4a9d9f82701fb5b",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -189,7 +189,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "83443555826b2a80",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -255,7 +255,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "e2030cfa09a0a3fe",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -315,7 +315,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "c33e766a4febefe7",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -382,7 +382,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "10935f6ba5ac976d",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -435,7 +435,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "05337b1e841022b7",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -497,7 +497,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "1332d946bc39651d",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -557,7 +557,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "ab3a01d70a6ecabc",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -624,7 +624,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "fd636067da4cfe5a",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -684,7 +684,129 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "d1bf2f416455d103",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
+  "stale": false
+ },
+ {
+  "id": "pluspay-5453a067e0",
+  "provider_id": "pluspay",
+  "provider_name": "全盈+PAY",
+  "title": "玉山信用卡綁定全盈+PAY 6%玉山e point回饋!",
+  "aliases": [],
+  "url": "https://www.pluspay.com.tw/Campaign/Promotion/202611Events",
+  "period_start": "2026-11-04",
+  "period_end": "2026-12-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "本活動採登錄參加，需於指定登錄時間 (11月於11/4、12月於12/1上午10:00起開放登錄活動，於當月最後一日截止登錄",
+  "offers": [
+   {
+    "name": "【玉山信用卡綁定全盈+PAY 6%玉山e point回饋!】",
+    "slots": [],
+    "rules": [
+     "11月於11/4、12月於12/1上午10:00起開放登錄活動，於當月最後一日截止登錄"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "當月登錄限享當月消費回饋，不跨月計算",
+    "order": "register_before_spend",
+    "order_quote": "若11月份未登錄成功，則11月份之消費即不享有此活動回饋",
+    "quota": 20000,
+    "quota_quote": "每月限量登錄20,000名",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 6.0,
+      "unit": "%",
+      "quote": "筆筆享最高6%玉山e point回饋！(1點=1元)"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 100,
+      "unit": "點",
+      "per": "month",
+      "quote": "每歸戶每月回饋上限100點玉山e point"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "玉山信用卡綁定全盈+PAY (不限首綁)",
+    "where": "全盈+PAY適用通路 (含全家便利商店)",
+    "how": "玉山信用卡綁定全盈+PAY",
+    "limited": "yes",
+    "limited_quote": "每月限量登錄20,000名，如遇額滿，活動登錄將提前結束",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
+  "review": [],
+  "content_hash": "829662f4cd73abde",
+  "observed_at": "2026-12-17T09:22:22+08:00",
+  "stale": false
+ },
+ {
+  "id": "pluspay-573057d757",
+  "provider_id": "pluspay",
+  "provider_name": "全盈+PAY",
+  "title": "OK超商歡慶新夥伴加入🥳便利生活再升級❤️",
+  "aliases": [],
+  "url": "https://www.pluspay.com.tw/Campaign/Promotion/202611Events",
+  "period_start": "2026-11-16",
+  "period_end": "2026-12-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "活動期間內於「OK mart」實體門市，使用全盈+PAY付款，單筆消費滿新台幣200元(含)以上回饋10%全盈儲值金",
+  "offers": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "本活動設有回饋總上限，如活動期間內已達回饋總上限",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "單筆消費滿新台幣200元(含)以上回饋10%全盈儲值金"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿新台幣200元(含)以上"
+     }
+    ],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "「OK mart」實體門市",
+    "how": "使用全盈+PAY付款",
+    "limited": "yes",
+    "limited_quote": "本活動設有回饋總上限，如活動期間內已達回饋總上限",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
+  "review": [],
+  "content_hash": "ed11d10b1d576a34",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -803,7 +925,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "ba6f1bca72477ce0",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -881,7 +1003,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "071cc563ea9bce57",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -967,7 +1089,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "aaed9e309d5bd733",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1125,7 +1247,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "f47832eff1d13770",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1192,7 +1314,67 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "038f02c04efd90dd",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
+  "stale": false
+ },
+ {
+  "id": "pluspay-9488feeb1c",
+  "provider_id": "pluspay",
+  "provider_name": "全盈+PAY",
+  "title": "金羊迎春🎉全家年菜預購滿額贈💰",
+  "aliases": [],
+  "url": "https://www.pluspay.com.tw/Campaign/Promotion/202611Events",
+  "period_start": "2026-11-23",
+  "period_end": "2027-02-10",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "於全家實體門市購買「全家春節年菜預購型錄」之指定商品，並使用全盈+PAY付款，單筆滿新臺幣1,299元(含)以上贈15,000全家Fa點",
+  "offers": [
+   {
+    "name": "【金羊迎春🎉全家年菜預購滿額贈💰】",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 2000,
+    "quota_quote": "（活動總回饋上限2,000份）",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 15000.0,
+      "unit": "點",
+      "quote": "單筆滿新臺幣1,299元(含)以上贈15,000全家Fa點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1299,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿新臺幣1,299元(含)以上"
+     }
+    ],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於全家實體門市購買「全家春節年菜預購型錄」之指定商品",
+    "how": "使用全盈+PAY付款",
+    "limited": "yes",
+    "limited_quote": "（活動總回饋上限2,000份）",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
+  "review": [],
+  "content_hash": "cd72cb898bb3e9e5",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1389,7 +1571,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "0b291ce74c2bba0c",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1456,7 +1638,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "9e3dc40cb0d14dcd",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1519,7 +1701,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "146b71328d8ad3ca",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1586,7 +1768,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "78c1f2669b3d0aca",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1653,105 +1835,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "445bcacbd9811833",
-  "observed_at": "2026-12-16T09:24:36+08:00",
-  "stale": false
- },
- {
-  "id": "pluspay-b59673ddc1",
-  "provider_id": "pluspay",
-  "provider_name": "全盈+PAY",
-  "title": "TWQR今夜留給我，高雄兩大夜市消費最高享15%回饋",
-  "aliases": [],
-  "url": "https://www.pluspay.com.tw/Campaign/Promotion/202605Events",
-  "period_start": "2026-05-01",
-  "period_end": "2026-12-31",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "required",
-  "registration_quote": "請先同意加入一卡通綠點回饋計畫方可獲得活動回饋",
-  "offers": [
-   {
-    "name": "優惠一:掃「一卡通TWQR立牌」付款享10%回饋！",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "優惠一2026年5月至2026年11月期間，每月總回饋上限16萬元",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "消費金額享10% 現金回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 200,
-      "unit": "元",
-      "per": "month",
-      "quote": "每人每帳戶每月回饋上限200元"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "高雄六合夜市與瑞豐夜市指定TWQR店家",
-    "how": "掃描「一卡通TWQR立牌」付款",
-    "limited": "yes",
-    "limited_quote": "每月贈完為止",
-    "sold_out": []
-   },
-   {
-    "name": "優惠二:iPASS MONEY消費加碼享5%回饋!",
-    "slots": [],
-    "rules": [
-     "至遲須於消費當月底前完成同意加入一卡通綠點回饋"
-    ],
-    "reregister": "once",
-    "reregister_quote": "請先同意加入一卡通綠點回饋計畫方可獲得活動回饋",
-    "order": "retroactive_ok",
-    "order_quote": "至遲須於消費當月底前完成同意加入一卡通綠點回饋",
-    "quota": null,
-    "quota_quote": "優惠二每月總回饋上限2萬點",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 5.0,
-      "unit": "%",
-      "quote": "消費金額加碼享一卡通綠點5%回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 50,
-      "unit": "點",
-      "per": "month",
-      "quote": "每人每月回饋上限50點"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "高雄六合夜市與瑞豐夜市指定店家",
-    "how": "使用iPASS MONEY APP掃描「一卡通TWQR立牌」付款",
-    "limited": "yes",
-    "limited_quote": "每月總回饋上限2萬點，每月贈完為止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
-  "review": [],
-  "content_hash": "4d0e0ef660b0a5d4",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1824,7 +1908,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "914eeecac44c9d75",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -1897,7 +1981,67 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "8db5c21d1f85f546",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
+  "stale": false
+ },
+ {
+  "id": "pluspay-bf92ee65da",
+  "provider_id": "pluspay",
+  "provider_name": "全盈+PAY",
+  "title": "電量補滿✨讓每一次出發都更有力量🚗",
+  "aliases": [],
+  "url": "https://www.pluspay.com.tw/Campaign/Promotion/202611Events",
+  "period_start": "2026-11-15",
+  "period_end": "2026-12-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "活動期間內於「猩動力」，使用全盈+PAY付款，單月累積消費滿新台幣250元(含)以上回饋8%全盈儲值金",
+  "offers": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "於每月回饋總金額上限內，先完成交易者先獲回饋",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 8.0,
+      "unit": "%",
+      "quote": "回饋8%全盈儲值金"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 250,
+      "unit": "元",
+      "per": "month",
+      "quote": "單月累積消費滿新台幣250元(含)以上"
+     }
+    ],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "「猩動力」",
+    "how": "使用全盈+PAY「付款碼」",
+    "limited": "yes",
+    "limited_quote": "本活動設有回饋總上限",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
+  "review": [],
+  "content_hash": "96fe81694dcbd4f2",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2011,7 +2155,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "7feca6b8ae165010",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2170,7 +2314,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "08cf0b0cad20f444",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2284,7 +2428,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "bbb35c993131663c",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2400,7 +2544,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "7a90030f23db631c",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2514,7 +2658,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "014a8e9dc85b2444",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2574,7 +2718,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "18ef932f1050da47",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2657,7 +2801,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "119175e0a154deed",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2726,7 +2870,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "a0366126dfcd701c",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  },
  {
@@ -2797,7 +2941,7 @@
   "portal_url": "https://www.pluspay.com.tw/Campaign/Promotion",
   "review": [],
   "content_hash": "beb52ab2e092f163",
-  "observed_at": "2026-12-16T09:24:36+08:00",
+  "observed_at": "2026-12-17T09:22:22+08:00",
   "stale": false
  }
 ]
