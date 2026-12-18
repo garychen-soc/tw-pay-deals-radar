@@ -1,0 +1,78 @@
+{
+ "key": "b2a0f1e7b09dc93d548fa6c0",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-18T01:16:35+00:00",
+ "title": "【智慧停車功能新上線】指定停車場繳費任一筆，即贈 50 元加油券！",
+ "duration_ms": 5978,
+ "cost_usd": 0.0385996,
+ "usage": {
+  "input": 2,
+  "output": 554,
+  "cache_creation": 8090,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "即贈加油站優惠券 50 元"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間內，於指定停車場實體繳費機使用 iPASS MONEY APP 繳納任一筆停車費，且扣款金額大於0元，即贈加油站優惠券 50 元。"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "即贈加油站優惠券 50 元"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 600,
+      "unit": "元",
+      "per": "txn",
+      "quote": "使用 iPASS MONEY APP 單筆消費滿 600 元可兌換 1 張"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "活動期間每人限得 1 份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "於指定停車場實體繳費機",
+    "how": "使用 iPASS MONEY APP 繳納任一筆停車費",
+    "limited": {
+     "value": "yes",
+     "quote": "總限量 1 萬份，數量有限送完為止"
+    },
+    "quota": {
+     "seats": 10000,
+     "quote": "總限量 1 萬份"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

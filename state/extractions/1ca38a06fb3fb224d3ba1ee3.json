@@ -1,0 +1,57 @@
+{
+ "key": "1ca38a06fb3fb224d3ba1ee3",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-18T01:16:23+00:00",
+ "title": "大全聯新護活動",
+ "duration_ms": 4856,
+ "cost_usd": 0.03486,
+ "usage": {
+  "input": 2,
+  "output": 276,
+  "cache_creation": 8024,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "unclear",
+   "quote": "大全聯新春加碼"
+  },
+  "registration": {
+   "value": "unclear",
+   "quote": ""
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

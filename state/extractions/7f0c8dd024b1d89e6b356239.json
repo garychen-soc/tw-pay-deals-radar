@@ -1,0 +1,57 @@
+{
+ "key": "7f0c8dd024b1d89e6b356239",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-18T01:16:24+00:00",
+ "title": "大全聯新春加碼",
+ "duration_ms": 6175,
+ "cost_usd": 0.0217396,
+ "usage": {
+  "input": 2,
+  "output": 286,
+  "cache_creation": 4545,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "unclear",
+   "quote": "大全聯新春加碼：大全聯新春加碼"
+  },
+  "registration": {
+   "value": "unclear",
+   "quote": ""
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
