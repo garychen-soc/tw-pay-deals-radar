@@ -62,7 +62,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "b88813f50880181f",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -188,7 +188,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "b6f6da28195f500e",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -454,7 +454,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "4c513750728bfbc1",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -507,7 +507,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "cd80e6324d3cb4e9",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -535,20 +535,20 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "12月回饋上限新臺幣(下同)30萬元",
+    "quota_quote": "活動總回饋上限:12月回饋上限新臺幣(下同)30萬元。",
     "review": [],
     "rewards": [
      {
       "kind": "discount",
-      "value": 3.0,
-      "unit": "%",
+      "value": null,
+      "unit": "other",
       "quote": "每筆扣款享3%悠遊付回饋金"
      },
      {
       "kind": "percent",
       "value": 3.0,
       "unit": "%",
-      "quote": "月級挑戰最高3%回饋。"
+      "quote": "每筆扣款享3%悠遊付回饋金"
      },
      {
       "kind": "percent",
@@ -578,7 +578,7 @@
     "where": "活動期間於momo購物網使用悠遊付錢包或綁定銀行帳戶扣款支付",
     "how": "使用悠遊付錢包或綁定銀行帳戶扣款支付",
     "limited": "yes",
-    "limited_quote": "12月回饋上限新臺幣(下同)30萬元",
+    "limited_quote": "活動總回饋上限:12月回饋上限新臺幣(下同)30萬元。",
     "sold_out": [
      {
       "scope_label": "",
@@ -669,7 +669,7 @@
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "register_before_spend",
-    "order_quote": "悠遊付會員自12/1起於指定領券頁面點擊「立即領取」，即可獲得「500元指定電商先用先賺現金回饋券」1張。",
+    "order_quote": "點擊「立即領取」，即可獲得「500元指定電商先用先賺現金回饋券」1張。限於12/11 00:00~23:59",
     "quota": 200,
     "quota_quote": "12/11回饋名額限量200份",
     "review": [],
@@ -678,7 +678,7 @@
       "kind": "coupon",
       "value": 500.0,
       "unit": "元",
-      "quote": "獲得「500元指定電商先用先賺現金回饋券」1張"
+      "quote": "「500元指定電商先用先賺現金回饋券」1張"
      }
     ],
     "min_spends": [
@@ -692,7 +692,7 @@
     "caps": [],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "指定電商(含momo購物網)",
+    "where": "於指定電商(含momo購物網)",
     "how": "於指定領券頁面點擊「立即領取」",
     "limited": "yes",
     "limited_quote": "12/11回饋名額限量200份",
@@ -728,14 +728,14 @@
     "caps": [
      {
       "amount": 3,
-      "unit": "份",
+      "unit": "other",
       "per": "txn",
       "quote": "每訂單回饋上限3張"
      },
      {
       "amount": 3,
-      "unit": "份",
-      "per": "campaign",
+      "unit": "other",
+      "per": "unknown",
       "quote": "每悠遊付會員回饋上限3張"
      }
     ],
@@ -777,7 +777,7 @@
     "caps": [
      {
       "amount": 1,
-      "unit": "份",
+      "unit": "other",
       "per": "day",
       "quote": "每悠遊付會員於每個指定加碼日回饋上限1張"
      }
@@ -788,14 +788,25 @@
     "how": "使用悠遊付錢包或綁定銀行帳戶扣款支付",
     "limited": "yes",
     "limited_quote": "每指定加碼日各限量100張",
-    "sold_out": []
+    "sold_out": [
+     {
+      "scope_label": "12/18",
+      "scope_start": "2026-12-18",
+      "scope_end": "2026-12-18",
+      "source": "terms",
+      "evidence": {
+       "quote": "活動五12/18回饋已於凌晨05:52額滿。",
+       "url": "https://easywallet.easycard.com.tw/benefit/content?id=1795150558"
+      }
+     }
+    ]
    }
   ],
   "title_sold_out": [],
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
-  "content_hash": "fffdd89cc1e4a719",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "content_hash": "f7e1cdf03f53917a",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -914,7 +925,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "82f0a7b096fc1989",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1245,7 +1256,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "5811ac7dba9c8be4",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1312,7 +1323,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "dd4360f73c2c2fc1",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1383,7 +1394,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "4b7454ed10311622",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1516,7 +1527,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "deef2ff2e47dd032",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1713,7 +1724,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "02db32092b74d473",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1809,7 +1820,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8da4cb4eea92548c",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1862,7 +1873,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "2f02437dc2e9c03b",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2060,7 +2071,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "255de4abc7bae5ea",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2119,7 +2130,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "f618a40a37d3ff66",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2198,7 +2209,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "e9a70628b6bdd155",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2271,7 +2282,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "afdc59fda7cd3d82",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2355,7 +2366,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "72b97bb4f6922be1",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2550,7 +2561,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "31131f1b9544bf0c",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2680,7 +2691,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "2aada8139ed72be3",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2747,7 +2758,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "13ba0d90a4908137",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2807,7 +2818,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "7c20030df1901191",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2824,7 +2835,7 @@
   "external_url": "",
   "is_offer": "yes",
   "registration": "required",
-  "registration_quote": "新加入新光三越會員，並輸入指定序號【easy2026】，即可獲得100點skm points 1份",
+  "registration_quote": "活動期間新加入新光三越會員，並輸入指定序號【easy2026】，即可獲得100點skm points 1份",
   "offers": [
    {
     "name": "首筆消費禮",
@@ -2850,7 +2861,7 @@
       "amount": 100,
       "unit": "元",
       "per": "txn",
-      "quote": "消費當日單筆滿100元"
+      "quote": "消費當日單筆滿100元贈100點skm points 1份"
      }
     ],
     "caps": [
@@ -2863,8 +2874,8 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "新光三越百貨",
-    "how": "使用悠遊付消費",
+    "where": "活動期間於新光三越百貨使用悠遊付消費",
+    "how": "活動期間持新光三越貴賓卡/金卡/銀卡/新光三越APP過卡並使用悠遊付支付",
     "limited": "yes",
     "limited_quote": "全台總限量20,000份",
     "sold_out": []
@@ -2893,7 +2904,7 @@
       "amount": 1888,
       "unit": "元",
       "per": "txn",
-      "quote": "消費當日單筆滿1,888元"
+      "quote": "消費當日單筆滿1,888元贈1,000點skm points 1份"
      }
     ],
     "caps": [
@@ -2906,8 +2917,8 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "新光三越百貨",
-    "how": "使用悠遊付消費",
+    "where": "活動期間於新光三越百貨使用悠遊付消費",
+    "how": "活動期間持新光三越貴賓卡/金卡/銀卡/新光三越APP過卡並使用悠遊付支付",
     "limited": "yes",
     "limited_quote": "全台總限量5,000份",
     "sold_out": []
@@ -2915,18 +2926,14 @@
    {
     "name": "新會員禮",
     "slots": [],
-    "rules": [
-     "活動期間新加入新光三越會員，並輸入指定序號【easy2026】"
-    ],
+    "rules": [],
     "reregister": "unknown",
     "reregister_quote": "",
-    "order": "retroactive_ok",
-    "order_quote": "活動期間新加入新光三越會員，並輸入指定序號【easy2026】",
+    "order": "unknown",
+    "order_quote": "",
     "quota": 1000,
     "quota_quote": "全台限量1,000份",
-    "review": [
-     "規則無法驗證（month=12 在引句中找不到）：活動期間新加入新光三越會員，並輸入指定序號【easy2026】"
-    ],
+    "review": [],
     "rewards": [
      {
       "kind": "points",
@@ -2946,7 +2953,7 @@
     ],
     "new_users_only": "yes",
     "new_users_quote": "活動期間新加入新光三越會員",
-    "where": "新光三越",
+    "where": "",
     "how": "輸入指定序號【easy2026】",
     "limited": "yes",
     "limited_quote": "全台限量1,000份",
@@ -2955,9 +2962,11 @@
   ],
   "title_sold_out": [],
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
-  "review": [],
-  "content_hash": "dd41cd4d0b57ac8e",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "review": [
+   "需登錄或領券，但官方未寫時點"
+  ],
+  "content_hash": "e68688308be5de14",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3071,7 +3080,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "306123a4dc90d037",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3173,7 +3182,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "01ee32d815976f88",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3226,7 +3235,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "ce9e52cb28407f1c",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3534,7 +3543,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8d8ca8961d779d36",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3609,7 +3618,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "bc8deb226a8d050e",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3669,7 +3678,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "4f079ddab2e8d171",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3731,7 +3740,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "1492890979662a9f",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3763,10 +3772,16 @@
     "review": [],
     "rewards": [
      {
-      "kind": "cash",
+      "kind": "percent",
       "value": 3.0,
       "unit": "%",
       "quote": "每筆扣款享3%悠遊付回饋金"
+     },
+     {
+      "kind": "percent",
+      "value": 2.0,
+      "unit": "%",
+      "quote": "週五會員日筆筆2%回饋"
      }
     ],
     "min_spends": [
@@ -3787,11 +3802,22 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "於博客來使用悠遊付",
+    "where": "活動期間於博客來使用悠遊付錢包或綁定銀行帳戶扣款支付",
     "how": "使用悠遊付錢包或綁定銀行帳戶扣款支付",
     "limited": "yes",
-    "limited_quote": "額滿即止，額滿於悠遊付APP本活動頁公告",
-    "sold_out": []
+    "limited_quote": "先扣款先得回饋，額滿即止",
+    "sold_out": [
+     {
+      "scope_label": "12月份",
+      "scope_start": "2026-12-01",
+      "scope_end": "2026-12-31",
+      "source": "terms",
+      "evidence": {
+       "quote": "活動一12月份回饋已於12/18上午10:01額滿。",
+       "url": "https://easywallet.easycard.com.tw/benefit/content?id=1789389304"
+      }
+     }
+    ]
    },
    {
     "name": "活動二:雙12搶回饋｜$500先用先賺",
@@ -3822,10 +3848,10 @@
     "review": [],
     "rewards": [
      {
-      "kind": "cash",
+      "kind": "coupon",
       "value": 500.0,
       "unit": "元",
-      "quote": "使用後回饋500元悠遊付回饋金"
+      "quote": "「500元指定電商先用先賺現金回饋券」1張"
      }
     ],
     "min_spends": [
@@ -3836,17 +3862,10 @@
       "quote": "單筆滿5,000元以上使用"
      }
     ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "份",
-      "per": "campaign",
-      "quote": "即可獲得「500元指定電商先用先賺現金回饋券」1張"
-     }
-    ],
+    "caps": [],
     "new_users_only": "no",
     "new_users_quote": "悠遊付會員自12/1起於指定領券頁面點擊「立即領取」",
-    "where": "於指定電商(含博客來)",
+    "where": "指定電商(含博客來)",
     "how": "於指定領券頁面點擊「立即領取」",
     "limited": "yes",
     "limited_quote": "12/11回饋名額限量200份",
@@ -3856,8 +3875,8 @@
   "title_sold_out": [],
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
-  "content_hash": "367851749b93e098",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "content_hash": "27c255c6db0f7c65",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3928,7 +3947,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "134fa7e7c05feb31",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4070,7 +4089,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "cdbb40e186ce8491",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4240,7 +4259,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "f375f636c63a3dfc",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4305,7 +4324,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "b56b082b7d59b11e",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4365,7 +4384,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "f4fa1c679ee1b0ce",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4436,7 +4455,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "3012ceb2cba1496e",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4517,7 +4536,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "30230b345491a3af",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4577,7 +4596,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "5a3addd8092f50c2",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4688,7 +4707,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "3ea58bb96cfd9648",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4755,7 +4774,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "57f7afe7679c1c0b",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4866,7 +4885,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "acb4d2fd4b3983f8",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4975,7 +4994,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "ddaefd9cfb1017be",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5182,7 +5201,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "de283b63155b1f6c",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5353,7 +5372,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "91400f7bd5561b92",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5426,7 +5445,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "86d764ef2a08489b",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5509,7 +5528,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8556ff4ca8e3797b",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5574,7 +5593,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "a9032829f5155f89",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5759,7 +5778,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "bcc0863585304327",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5882,7 +5901,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "903ed233abbe16e2",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -6391,7 +6410,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "9210a1d4f4c79cd1",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -6501,7 +6520,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "16d8cd36e2ee2912",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -6568,7 +6587,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "c41134f4a168dc7a",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -6635,7 +6654,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "f983ea6bef3b127c",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -6975,7 +6994,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "17a895fd73c96655",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -7109,7 +7128,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "a8e8db54379bff6d",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -7182,7 +7201,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "fc2506d025fe054a",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -8000,7 +8019,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "ff76aa73594ea5c5",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -8085,7 +8104,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "df0f5c839156005f",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -8266,7 +8285,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "44ac91f9b3fe17f8",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -8328,7 +8347,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8237086c155b6a06",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -8388,7 +8407,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "1fc36840aa50bd44",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -8624,7 +8643,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "d5f158224c810ddb",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -8803,7 +8822,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "7b44a58adae307ca",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -9028,7 +9047,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "c77ad854c39bc211",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -9088,7 +9107,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "2c24c5fbb08f39d6",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -9160,7 +9179,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "c8d93473e0d478a1",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -9220,7 +9239,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "85181e02d3c15b9f",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -9335,7 +9354,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "f1fe8d192db34ba7",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -9355,7 +9374,7 @@
   "registration_quote": "悠遊付會員自12/1起於指定領券頁面點擊「立即領取」，即可獲得「500元指定電商先用先賺現金回饋券」1張。",
   "offers": [
    {
-    "name": "滿千最高8%現金回饋",
+    "name": "限定電商遊戲娛樂｜滿千最高8%回饋",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -9363,11 +9382,11 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "每月回饋上限新臺幣(下同)各5萬元",
+    "quota_quote": "活動總回饋上限:每月回饋上限新臺幣(下同)各5萬元。",
     "review": [],
     "rewards": [
      {
-      "kind": "percent",
+      "kind": "cash",
       "value": 3.0,
       "unit": "%",
       "quote": "每筆扣款享3%悠遊付回饋金"
@@ -9402,7 +9421,7 @@
       "scope_end": "2026-10-31",
       "source": "terms",
       "evidence": {
-       "quote": "活動一10月份回饋已於10/20晚上20:01額滿。",
+       "quote": "活動10月份回饋已於10/20晚上20:01額滿。",
        "url": "https://easywallet.easycard.com.tw/benefit/content?id=1789386225"
       }
      },
@@ -9412,7 +9431,17 @@
       "scope_end": "2026-11-30",
       "source": "terms",
       "evidence": {
-       "quote": "活動一11月份回饋已於11/20凌晨00:02額滿。",
+       "quote": "活動11月份回饋已於11/20凌晨00:02額滿。",
+       "url": "https://easywallet.easycard.com.tw/benefit/content?id=1789386225"
+      }
+     },
+     {
+      "scope_label": "12月份",
+      "scope_start": "2026-12-01",
+      "scope_end": "2026-12-31",
+      "source": "terms",
+      "evidence": {
+       "quote": "活動12月份回饋已於12/17晚上19:31額滿。",
        "url": "https://easywallet.easycard.com.tw/benefit/content?id=1789386225"
       }
      }
@@ -9438,19 +9467,19 @@
     "rules": [
      "悠遊付會員自12/1起於指定領券頁面點擊「立即領取」"
     ],
-    "reregister": "unknown",
-    "reregister_quote": "",
+    "reregister": "once",
+    "reregister_quote": "即可獲得「500元指定電商先用先賺現金回饋券」1張",
     "order": "register_before_spend",
-    "order_quote": "獲得「500元指定電商先用先賺現金回饋券」1張。限於12/11 00:00~23:59於本活動指定電商",
+    "order_quote": "點擊「立即領取」，即可獲得「500元指定電商先用先賺現金回饋券」1張。限於12/11 00:00~23:59於本活動指定電商",
     "quota": 200,
     "quota_quote": "12/11回饋名額限量200份",
     "review": [],
     "rewards": [
      {
-      "kind": "coupon",
+      "kind": "cash",
       "value": 500.0,
       "unit": "元",
-      "quote": "500元指定電商先用先賺現金回饋券"
+      "quote": "使用後回饋500元悠遊付回饋金"
      }
     ],
     "min_spends": [
@@ -9464,8 +9493,8 @@
     "caps": [],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "本活動指定電商",
-    "how": "於指定領券頁面點擊「立即領取」",
+    "where": "於本活動指定電商(使用前請確認適用通路)",
+    "how": "悠遊付會員自12/1起於指定領券頁面點擊「立即領取」",
     "limited": "yes",
     "limited_quote": "12/11回饋名額限量200份",
     "sold_out": []
@@ -9474,8 +9503,8 @@
   "title_sold_out": [],
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
-  "content_hash": "8356f19cf7928b4f",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "content_hash": "1de754a98dbb54be",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -9542,7 +9571,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "4eeaff5f332e9912",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -9602,7 +9631,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8a75d6cca26d0d79",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  }
 ]

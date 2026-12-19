@@ -21,7 +21,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "589f0cac00a918f5",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -307,7 +307,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "06430fa7141fb147",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -332,7 +332,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4be8f0876616ffd1",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -555,7 +555,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "9bb786fb49918f3e",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -847,7 +847,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "5f1222f43c921791",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1131,7 +1131,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "3d861f6856fad73f",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1280,7 +1280,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "e11a17567e1ed17b",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1517,7 +1517,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "b2d0e6cbd16b3d0e",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -1545,7 +1545,7 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "活動採限量名額，額滿將於本活動頁公告。",
+    "quota_quote": "活動採限量名額，額滿將於本活動頁公告",
     "review": [
      "門檻 0 在引句中找不到：活動期間於指定店家消費累積達金額門檻"
     ],
@@ -1558,20 +1558,13 @@
      }
     ],
     "min_spends": [],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "unknown",
-      "quote": "每人每回饋限領一次"
-     }
-    ],
+    "caps": [],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "至「指定合作店家」使用街口支付 APP 付款",
+    "where": "指定合作店家",
     "how": "使用街口支付 APP 付款",
     "limited": "yes",
-    "limited_quote": "活動採限量名額，額滿將於本活動頁公告。",
+    "limited_quote": "活動採限量名額，額滿將於本活動頁公告",
     "sold_out": []
    },
    {
@@ -1599,7 +1592,7 @@
     "order": "register_before_spend",
     "order_quote": "需先於指定「登記時間」內，先至「街口支付」活動頁進行付款加碼回饋登記；登記確認成功後，於指定「回饋時間」內方可獲得加碼回饋",
     "quota": null,
-    "quota_quote": "回饋名額有限，每人限領一次，先領先贏。",
+    "quota_quote": "回饋名額有限，每人限領一次，先領先贏",
     "review": [
      "門檻 0 在引句中找不到：單筆實際支付達各通路指定金額"
     ],
@@ -1608,7 +1601,7 @@
       "kind": "points",
       "value": 10.0,
       "unit": "%",
-      "quote": "即可享 10% 街口幣回饋"
+      "quote": "單筆實際支付達各通路指定金額，即可享 10% 街口幣回饋"
      }
     ],
     "min_spends": [],
@@ -1616,20 +1609,20 @@
      {
       "amount": 1,
       "unit": "次",
-      "per": "unknown",
+      "per": "campaign",
       "quote": "每人限領一次"
      }
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "至「指定合作通路」使用街口支付 APP 消費付款",
+    "where": "指定合作通路",
     "how": "使用街口支付 APP 消費付款",
     "limited": "yes",
-    "limited_quote": "回饋名額有限，每人限領一次，先領先贏。",
+    "limited_quote": "回饋名額有限，每人限領一次，先領先贏",
     "sold_out": []
    },
    {
-    "name": "聖誕 8 折券",
+    "name": "聖誕突襲券",
     "slots": [
      {
       "start": "2026-12-21T00:00:00+08:00",
@@ -1651,7 +1644,7 @@
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "register_before_spend",
-    "order_quote": "於街口支付 App 活動頁領取「年末狂歡聖誕 8 折街口券」，並於指定時間內至「線下通路」使用街口支付付款",
+    "order_quote": "於街口支付 App 活動頁領取「年末狂歡聖誕突襲券」，並於指定時間內至「線下通路」使用街口支付付款",
     "quota": 100,
     "quota_quote": "限量 100 名",
     "review": [],
@@ -1675,20 +1668,20 @@
      {
       "amount": 1,
       "unit": "次",
-      "per": "unknown",
+      "per": "campaign",
       "quote": "每人每券限使用一次"
      }
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "至「線下通路」使用街口支付付款",
-    "how": "於街口支付 App 活動頁領取「年末狂歡聖誕 8 折街口券」",
+    "where": "線下通路",
+    "how": "使用街口支付付款",
     "limited": "yes",
     "limited_quote": "限量 100 名，每人每券限使用一次，先折先贏",
     "sold_out": []
    },
    {
-    "name": "跨年 8 折券",
+    "name": "跨年突襲券",
     "slots": [
      {
       "start": "2026-12-21T00:00:00+08:00",
@@ -1710,7 +1703,7 @@
     "reregister": "unknown",
     "reregister_quote": "",
     "order": "register_before_spend",
-    "order_quote": "於街口支付 App 活動頁領取「年末狂歡跨年 8 折街口券」，並於指定時間內至「線下通路」使用街口支付付款",
+    "order_quote": "於街口支付 App 活動頁領取「年末狂歡跨年突襲券」，並於指定時間內至「線下通路」使用街口支付付款",
     "quota": 100,
     "quota_quote": "限量 100 名",
     "review": [],
@@ -1734,242 +1727,39 @@
      {
       "amount": 1,
       "unit": "次",
-      "per": "unknown",
+      "per": "campaign",
       "quote": "每人每券限使用一次"
      }
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "至「線下通路」使用街口支付付款",
-    "how": "於街口支付 App 活動頁領取「年末狂歡跨年 8 折街口券」",
+    "where": "線下通路",
+    "how": "使用街口支付付款",
     "limited": "yes",
     "limited_quote": "限量 100 名，每人每券限使用一次，先折先贏",
     "sold_out": []
    },
    {
-    "name": "筆筆不限金額消費，享 10% 街口幣回饋無上限",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "享 10% 街口幣回饋無上限"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "使用街口支付 APP 消費後，店員提供領券 QRcode，掃描可領取招待券一張，後 60 天內可於全台直營店內用兌換任一套餐",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 1.0,
-      "unit": "other",
-      "quote": "掃描可領取招待券一張"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "全台直營店內用",
-    "how": "使用街口支付 APP 消費後，店員提供領券 QRcode",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "華南銀行",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "享全通路筆筆 10% 街口幣回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "子活動名稱不在原文中：豬富卡"
-    ],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 3.5,
-      "unit": "%",
-      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "精選通路",
-    "how": "若選擇使用「台新街口豬富卡」付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [
-     "子活動名稱不在原文中：街利存"
-    ],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 2.5,
-      "unit": "%",
-      "quote": "享最高 2.5% 街口幣回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "若選擇使用「街利存帳戶」 付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
-    "name": "街口帳戶",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "no",
-    "new_users_quote": "銀牌會員以上",
-    "where": "",
-    "how": "若選擇使用「街口帳戶」 付款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   },
-   {
     "name": "5 號會員日 最高拿 $50 街口幣",
-    "slots": [
-     {
-      "start": "2026-12-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/2026endfestival"
-      }
-     },
-     {
-      "start": "2027-01-01T00:00:00+08:00",
-      "end": null,
-      "kind": "opens_at",
-      "origin": "rule",
-      "precision": "day",
-      "holiday_shifted": false,
-      "note": "",
-      "evidence": {
-       "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
-       "url": "https://mkt.jkopay.com/zh-TW/campaign/2026endfestival"
-      }
-     }
-    ],
+    "slots": [],
     "rules": [
      "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
     ],
-    "reregister": "each_period",
-    "reregister_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
+    "reregister": "unknown",
+    "reregister_quote": "",
     "order": "register_before_spend",
-    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋",
+    "order_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動，當月 5 號 10:00 - 23:59 至指定通路單筆消費",
     "quota": null,
     "quota_quote": "回饋金額有限，先拿先贏",
-    "review": [],
+    "review": [
+     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
+    ],
     "rewards": [
      {
       "kind": "points",
       "value": 30.0,
       "unit": "%",
-      "quote": "享 30% 街口幣回饋"
+      "quote": "單筆消費滿 $100 享 30% 街口幣回饋"
      }
     ],
     "min_spends": [
@@ -1984,7 +1774,7 @@
      {
       "amount": 50,
       "unit": "元",
-      "per": "unknown",
+      "per": "campaign",
       "quote": "每人最高拿 $50 街口幣"
      }
     ],
@@ -1994,6 +1784,53 @@
     "how": "",
     "limited": "yes",
     "limited_quote": "回饋金額有限，先拿先贏",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "筆筆不限金額消費，享 10% 街口幣回饋無上限"
+     },
+     {
+      "kind": "points",
+      "value": 3.5,
+      "unit": "%",
+      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 2.5,
+      "unit": "%",
+      "quote": "享最高 2.5% 街口幣回饋"
+     },
+     {
+      "kind": "points",
+      "value": 1.0,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記",
+    "limited": "unknown",
+    "limited_quote": "",
     "sold_out": []
    },
    {
@@ -2020,7 +1857,7 @@
     "new_users_only": "yes",
     "new_users_quote": "「首次註冊」街口支付",
     "where": "指定通路",
-    "how": "完成「實名認證或身份認證」，並綁定支付工具後",
+    "how": "「首次註冊」街口支付，完成「實名認證或身份認證」，並綁定支付工具",
     "limited": "unknown",
     "limited_quote": "",
     "sold_out": []
@@ -2029,8 +1866,8 @@
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "da1645299bfff582",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "content_hash": "03e9bba051aaf1f5",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2254,7 +2091,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "61bbffbea23ef4e4",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2279,7 +2116,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "7517d33edb20d6c9",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2325,7 +2162,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "e8f49c59afbaca06",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2350,7 +2187,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "66f3e06d593e747c",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2375,7 +2212,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "d23577bf0c00fcbf",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2400,7 +2237,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "518e2774536b335b",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2662,7 +2499,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "5a17039793ef642f",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -2939,7 +2776,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "1d24228bce1d7cbe",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3174,7 +3011,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "4ee9053b25f7bb05",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3260,7 +3097,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "a93380776cb8d4aa",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3428,7 +3265,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "b533b11f40e369a5",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3648,7 +3485,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "47f53ad931d2411c",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3673,7 +3510,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "caa64783e39dc5ed",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -3929,7 +3766,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "f92e8678abbe64fb",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4441,7 +4278,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "506994e50bf5bc72",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4639,7 +4476,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "f2b7319e36555e81",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -4840,7 +4677,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "de8504db4f835ac4",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5079,7 +4916,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "b30078590029d0ce",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5313,7 +5150,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "8bd2c3f080082b71",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5338,7 +5175,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4f81ce274bfea9d8",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5655,7 +5492,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "b9c45e53db7975c1",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -5867,7 +5704,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "d272070f655a3fff",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  },
  {
@@ -6128,7 +5965,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "fe904dc41596a5be",
-  "observed_at": "2026-12-18T09:12:53+08:00",
+  "observed_at": "2026-12-19T09:26:03+08:00",
   "stale": false
  }
 ]
