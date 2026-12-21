@@ -286,59 +286,6 @@
   url: https://www.gamapay.com.tw/news.html?id=4936
   title: 台中「AVI無紙化綁定自動扣繳」活動
   content_hash: 0fdebca88b57d3f8
-- id: icashpay-01
-  provider: icashpay
-  url: https://www.icashpay.com.tw/event/memberbenefits/
-  title: 統一超商
-  content_hash: 938db8c9f82c8cb5
-  is_offer: 'yes'
-  registration: not_required
-  rewards:
-  - unit: '%'
-    value: 0.5
-  min_spend: []
-  caps: []
-  sold_out: []
-  quotes:
-  - 使用 icash Pay 結帳享 0.5% OPENPOINT 回饋（含基本點 0.33%）。
-  note: 0.33%為含在0.5%內之基本點，不另記。
-- id: icashpay-02
-  provider: icashpay
-  url: https://www.icashpay.com.tw/event/memberbenefits/
-  title: 博客來
-  content_hash: 6cd5b6e51936a442
-  is_offer: 'yes'
-  registration: not_required
-  rewards:
-  - unit: 元
-    value: 50
-  min_spend:
-  - amount: 2
-    unit: 次
-  - amount: 499
-    unit: 元
-  caps: []
-  sold_out: []
-  quotes:
-  - 當月於博客來使用 icash Pay 消費達 2 次（含）以上，次月贈 50 元 E-Coupon；滿 $499 可折抵、使用效期自發送日起至次月月底截止，每月限量 5000 份。
-  note: 2次為參加門檻(單位次)；499元為券的折抵門檻，一併記入min_spend，若評分認為只算參加門檻則此項可能多記；每月限量5000份為總名額非caps。
-- id: icashpay-03
-  provider: icashpay
-  url: https://www.icashpay.com.tw/event/memberbenefits/
-  title: Mister Donut
-  content_hash: a25e0a4c6aea5a1d
-  is_offer: 'yes'
-  registration: not_required
-  rewards:
-  - unit: other
-    value: null
-  min_spend: []
-  caps: []
-  sold_out: []
-  quotes:
-  - 平日週一至週五，甜甜圈/點心/現做飲品買4送1
-  - 以icash Pay結帳方可享有優惠，不得與其他優惠合併使用。
-  note: 買4送1為贈品記other；「買4」不是金額/筆數門檻，不記min_spend。
 - id: ipassmoney-01
   is_offer: true
   registration: required
@@ -950,31 +897,6 @@
   - 首次綁定兆豐銀行信用卡(含VISA金融卡)/帳戶於全盈+PAY合作通路（不包含全家便利商店)，筆筆消費不限金額享20%全盈儲值金回饋。
   - 每會員活動期間信用卡(含VISA金融卡)/帳戶限回饋上限100元全盈儲值金
   note: 首次綁定屬綁定付款工具，不算登錄；額滿僅條件句。
-- id: pluspay-02
-  provider: pluspay
-  url: https://www.pluspay.com.tw/Campaign/Promotion/202605Events
-  title: TWQR今夜留給我，高雄兩大夜市消費最高享15%回饋
-  content_hash: 4d0e0ef660b0a5d4
-  is_offer: 'yes'
-  registration: required
-  rewards:
-  - unit: '%'
-    value: 10
-  - unit: '%'
-    value: 5
-  min_spend: []
-  caps:
-  - amount: 200
-    unit: 元
-  - amount: 50
-    unit: 點
-  sold_out: []
-  quotes:
-  - 活動期間於高雄六合夜市與瑞豐夜市指定TWQR店家消費，使用支援TWQR交易之金融機構支付工具，包含「台灣Pay」(行動銀行/台灣行動支付APP) (限金融卡/帳戶)、電子支付機構APP(下稱指定電支機構APP)掃描「一卡通TWQR立牌」付款，消費金額享10% 現金回饋。
-  - (一)每人每帳戶每月回饋上限200元
-  - 一卡通綠點1點價值新台幣1元，每人每月回饋上限50點
-  - 請先同意加入一卡通綠點回饋計畫方可獲得活動回饋。
-  note: 優惠二須先同意加入一卡通綠點回饋計畫→required。總回饋上限為預算非caps；5月20日提前額滿僅為舉例。
 - id: pluspay-03
   provider: pluspay
   url: https://www.pluspay.com.tw/Campaign/Promotion/202609Events
@@ -1004,6 +926,25 @@
   - 整檔活動(2026/9/1~2026/12/31)合計最高每人可獲得400點小樹點(信用卡)。
   - 每正卡戶限回饋乙次
   note: 標題/文中『最高8%』為4%+100點的換算加總，不記；領券→required。
+- id: pluspay-04
+  is_offer: true
+  registration: unknown
+  rewards:
+  - unit: 點
+    value: 15000
+  min_spend:
+  - amount: 1299
+    unit: 元
+  caps: []
+  sold_out: []
+  quotes:
+  - 單筆滿新臺幣1,299元(含)以上贈15,000全家Fa點
+  - 額滿情形將於本活動頁面公告
+  note: 2026-12-21 換新。須先完成全盈+PAY註冊開通並綁定全家會員，屬帳號綁定而非明確登錄／報名，判讀有分歧故記 unknown。活動總回饋上限2,000份為總名額，非每人上限；額滿僅條件句，未有已額滿聲明。
+  provider: pluspay
+  url: https://www.pluspay.com.tw/Campaign/Promotion/202611Events
+  title: 金羊迎春🎉全家年菜預購滿額贈💰
+  content_hash: cd72cb898bb3e9e5
 - id: pxmart-02
   provider: pxmart
   url: https://www.pxmart.com.tw/campaign/pxpay-card/20261002-1231%20%E4%B8%80%E5%8D%A1%E9%80%9A%E5%8D%A1%E5%8F%8B%E6%97%A5
@@ -1439,24 +1380,6 @@
   quotes:
   - 單筆交易回饋金上限新臺幣(以下同) 1,000元，活動期間每一金融卡號/帳戶最高回饋1,000元為限。
   note: 每人上限1,000元(與單筆上限同額)。總上限47萬元不記。『如經主辦單位確認已達…即停止回饋』條件句。1.5%紅利點數是他活動提醒，不記。
-- id: taiwanpay-08
-  provider: taiwanpay
-  url: https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M3RQRFNF47TZRD8068R819G2
-  title: 頂上加碼 掃 TWQR 享 10% 回饋
-  content_hash: 46788654e49b4a21
-  is_offer: 'yes'
-  registration: not_required
-  rewards:
-  - unit: '%'
-    value: 10
-  min_spend: []
-  caps:
-  - amount: 500
-    unit: 元
-  sold_out: []
-  quotes:
-  - 每一帳戶於活動期間最高回饋等值新臺幣(以下同)500元為限
-  note: 10%(街口為街口幣、其他現金或紅利點)，每帳戶最高500元；總上限30萬元不記。1.5%紅利點數是他活動提醒，不記。
 - id: taiwanpay-09
   provider: taiwanpay
   url: https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M63DDBGY0P3HK98RVSXNG6DQ
@@ -1475,3 +1398,33 @@
   quotes:
   - 每一金融卡/帳戶/信用卡回饋上限新臺幣(以下同)1,000元，本活動回饋總金額上限110萬元整
   note: 15%現金回饋，每卡/帳戶上限1,000元；總上限110萬元不記。1.5%紅利點數是他活動提醒，不記。
+- id: taiwanpay-10
+  is_offer: true
+  registration: required
+  rewards:
+  - unit: 元
+    value: 2
+  - unit: 元
+    value: 5
+  - unit: 元
+    value: 8
+  - unit: 元
+    value: 888
+  min_spend:
+  - amount: 666
+    unit: 元
+  caps:
+  - amount: 1
+    unit: 次
+  sold_out: []
+  quotes:
+  - 並註冊紅包服務（須同意紅包服務條款，註冊方式詳附圖說明）
+  - 紅包中獎金額分別為2元、5元、8元或未中獎
+  - 每包中獎金額均為888元
+  - 用戶活動期間限中獎乙次
+  - 每成功完成一筆新臺幣(以下同)666元(含)以上轉帳至「手機門號」之轉出交易
+  note: 2026-12-21 換新。抽獎活動；每日最多10次抽獎機會與紅包總量2,083,333包、每期88包皆非每人回饋上限，不記為 caps；「用戶活動期間限中獎乙次」比照「每人限贈1份」記 1 次（2026-12-21 score 後更正：初版漏記）。無已額滿聲明（僅「提前發放完畢活動即結束」條件句）。
+  provider: taiwanpay
+  url: https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25CYPR7C5B412Z21PPAJ4N4
+  title: 手機門號就是帳號，「號」運連連抽 888！
+  content_hash: 8f31ee5fd6db2dbd
