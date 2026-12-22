@@ -1,0 +1,78 @@
+{
+ "key": "a61713269dec6123ba917ecf",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-22T00:53:15+00:00",
+ "title": "街口年末狂歡祭",
+ "duration_ms": 8318,
+ "cost_usd": 0.038279600000000004,
+ "usage": {
+  "input": 2,
+  "output": 544,
+  "cache_creation": 8035,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆實際支付達各通路指定金額，即可享 10% 街口幣回饋"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "登記時間內於街口支付 App 活動頁「完成登記」，並於回饋時間內至「指定合作通路」使用街口支付 APP 消費付款"
+  },
+  "subs": [
+   {
+    "name": "狂歡品牌任你選",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": null,
+      "unit": "other",
+      "quote": "即可到活動頁手動領取對應街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 0,
+      "unit": "元",
+      "per": "campaign",
+      "quote": "活動期間於指定店家消費累積達金額門檻"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每人每回饋限領一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定「指定合作店家」",
+    "how": "使用街口支付 APP 付款",
+    "limited": {
+     "value": "yes",
+     "quote": "街口幣回饋名額有限"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "活動採限量名額，額滿將於本活動頁公告"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

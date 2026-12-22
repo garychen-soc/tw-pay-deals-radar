@@ -1,0 +1,122 @@
+{
+ "key": "82be978b0656713ec40b31d3",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-22T00:52:49+00:00",
+ "title": "全支付旅遊專區｜不限消費金額、次數享1%全點回饋！新戶滿額再加碼3%",
+ "duration_ms": 9912,
+ "cost_usd": 0.054998,
+ "usage": {
+  "input": 2,
+  "output": 1055,
+  "cache_creation": 11111,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "消費不限金額、不限次數享1%全點回饋，活動期間每一全支付帳號每月最高可享100全點回饋"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間內，於全支付APP指定頁面消費，選擇以全支付付款並完成訂單，可享以下回饋"
+  },
+  "subs": [
+   {
+    "name": "主活動：消費不限金額、不限次數享1%全點回饋，活動期間每一全支付帳號每月最高可享100全點回饋，數量有限送完為止！",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1,
+      "unit": "%",
+      "quote": "消費不限金額可享1%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 100,
+      "unit": "點",
+      "per": "month",
+      "quote": "每一全支付帳號每月最高享100全點回饋"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "本活動全支付會員皆可參與"
+    },
+    "where": "於全支付APP全旅遊專區活動頁選購合作夥伴商品",
+    "how": "並使用全支付完成付款",
+    "limited": {
+     "value": "yes",
+     "quote": "每月預算 NT$50,000，數量有限贈完為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "每月預算 NT$50,000，數量有限贈完為止"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "新戶活動：於指定活動期間內註冊全支付會員，首筆消費於全支付App全旅遊專區購物滿$1,000完成付款，即享新戶3%全點首購回饋！",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 3,
+      "unit": "%",
+      "quote": "即享新戶3%全點首購回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "首筆消費於全支付App全旅遊專區購物滿$1,000完成付款"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 100,
+      "unit": "點",
+      "per": "month",
+      "quote": "當月回饋最高100點回饋"
+     }
+    ],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "限過往從未註冊全支付會員（曾註冊為全支付會員其後註銷帳戶者，亦不符合本活動資格）"
+    },
+    "where": "全支付App旅遊專區",
+    "how": "並於註冊當月至「全支付App旅遊專區」消費完成付款",
+    "limited": {
+     "value": "yes",
+     "quote": "每月預算 NT$10,000，數量有限贈完為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "每月預算 NT$10,000，數量有限贈完為止"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

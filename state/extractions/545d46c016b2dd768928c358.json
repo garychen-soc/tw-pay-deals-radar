@@ -1,0 +1,78 @@
+{
+ "key": "545d46c016b2dd768928c358",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-22T00:53:15+00:00",
+ "title": "聖誕跨年慶 悠遊付全通路錢包/帳戶滿百享2%回饋",
+ "duration_ms": 8318,
+ "cost_usd": 0.0337796,
+ "usage": {
+  "input": 2,
+  "output": 572,
+  "cache_creation": 6840,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆扣款滿100元(含)以上享2%回饋金，每日每會員回饋上限100元。"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間使用悠遊付消費之人，視同參加本活動，為活動參加人"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 2,
+      "unit": "%",
+      "quote": "單筆扣款滿100元(含)以上享2%回饋金"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆扣款滿100元(含)以上享2%回饋金"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "day",
+      "quote": "每日每會員回饋上限100元"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "活動期間悠遊付會員使用悠遊付錢包"
+    },
+    "where": "不限定通路所有扣款交易皆計入回饋",
+    "how": "使用悠遊付錢包、綁定銀行帳戶扣款交易",
+    "limited": {
+     "value": "yes",
+     "quote": "每日回饋總金額45萬元，先扣款先得回饋，額滿即止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "每日回饋總金額45萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
