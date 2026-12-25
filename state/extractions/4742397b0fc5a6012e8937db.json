@@ -1,0 +1,71 @@
+{
+ "key": "4742397b0fc5a6012e8937db",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-25T00:53:27+00:00",
+ "title": "福懋台灣Pay 加油享回饋",
+ "duration_ms": 4468,
+ "cost_usd": 0.0290676,
+ "usage": {
+  "input": 2,
+  "output": 558,
+  "cache_creation": 5697,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆消費汽油1公升(含)以上，即享有每公升現折新臺幣(以下同) 0.7元優惠"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "用戶於活動期間內至活動地點進行人工加油服務(限加入單台車輛油箱內)，並出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 0.7,
+      "unit": "元",
+      "quote": "即享有每公升現折新臺幣(以下同) 0.7元優惠"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1,
+      "unit": "other",
+      "per": "txn",
+      "quote": "單筆消費汽油1公升(含)以上"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "受理「台灣Pay」之福懋人工加油站(參與本活動之加油站據點詳福懋加油站官網公告)",
+    "how": "出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

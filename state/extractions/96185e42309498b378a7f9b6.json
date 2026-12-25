@@ -1,0 +1,143 @@
+{
+ "key": "96185e42309498b378a7f9b6",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-25T00:53:38+00:00",
+ "title": "【星城】到全家用iPASS MONEY買「遊e卡」，完成指定任務享一卡通綠點5%回饋！",
+ "duration_ms": 7009,
+ "cost_usd": 0.0418416,
+ "usage": {
+  "input": 2,
+  "output": 1075,
+  "cache_creation": 7598,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "遊e卡儲值金額享一卡通綠點 5% 回饋"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "並成功於星城官網儲值且於活動網頁完成登錄，遊 e 卡儲值金額享一卡通綠點 5% 回饋"
+  },
+  "subs": [
+   {
+    "name": "【優惠一】到全家買遊 e 卡於活動頁面儲值與登錄享一卡通綠點 5% 回饋",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5,
+      "unit": "%",
+      "quote": "遊 e 卡儲值金額享一卡通綠點 5% 回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 300,
+      "unit": "點",
+      "per": "unclear",
+      "quote": "每人回饋上限 300 點"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "活動期間於全家便利商店使用 iPASS MONEY APP 購買遊 e 卡",
+    "how": "於全家便利商店使用 iPASS MONEY APP 購買遊 e 卡商品。",
+    "limited": {
+     "value": "yes",
+     "quote": "活動總限量 5 萬點"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "活動總限量 5 萬點"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "活動期間於全家便利商店使用 iPASS MONEY APP 購買遊 e 卡，並成功於星城官網儲值且於活動網頁完成登錄",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 23,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": 2027,
+       "month": 1,
+       "day": 19,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "retroactive_ok",
+     "quote": "於 1/15 15:00 後於星城官網登錄金額即不納入回饋計算"
+    }
+   },
+   {
+    "name": "【優惠二】星城免費虛寶大放送",
+    "rewards": [
+     {
+      "kind": "gift",
+      "value": 1,
+      "unit": "份",
+      "quote": "即可領取【100 萬銅幣】虛寶一份"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unclear",
+      "quote": "每個手機門號限兌換一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "星城活動網頁",
+    "how": "登入遊戲帳號並輸入虛寶序號【STAR77】",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

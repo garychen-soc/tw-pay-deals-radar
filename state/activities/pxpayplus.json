@@ -69,7 +69,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "ce7505c6b5faceb4",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -136,7 +136,188 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "488df36388ba06be",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-04f1241ed2",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "天天全享-日常享｜登錄消費單筆不限金額享5%全點回饋！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=175",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+  "offers": [
+   {
+    "name": "主活動：單筆不限金額享5%全點回饋",
+    "slots": [
+     {
+      "start": "2026-12-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2026/12/30(三)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=175"
+      }
+     },
+     {
+      "start": "2027-01-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/01/30(六)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=175"
+      }
+     },
+     {
+      "start": "2027-02-27T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/02/27(六)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=175"
+      }
+     },
+     {
+      "start": "2027-03-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/03/30(二)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=175"
+      }
+     },
+     {
+      "start": "2027-04-29T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/04/29(四)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=175"
+      }
+     },
+     {
+      "start": "2027-05-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/05/30(日)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=175"
+      }
+     }
+    ],
+    "rules": [
+     "於2026/12/30(三)00:00始開放登錄",
+     "於2027/01/30(六)00:00始開放登錄",
+     "於2027/02/27(六)00:00始開放登錄",
+     "於2027/03/30(二)00:00始開放登錄",
+     "於2027/04/29(四)00:00始開放登錄",
+     "於2027/05/30(日)00:00始開放登錄"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "月月需登錄",
+    "order": "register_before_spend",
+    "order_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+    "quota": null,
+    "quota_quote": "總預算限量132萬全點",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "單筆不限金額享5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 30,
+      "unit": "點",
+      "per": "txn",
+      "quote": "單筆回饋上限為30全點"
+     },
+     {
+      "amount": 50,
+      "unit": "點",
+      "per": "month",
+      "quote": "最高可得50全點回饋"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參加",
+    "where": "指定「日常享」之品牌通路",
+    "how": "使用全支付「付款碼」",
+    "limited": "yes",
+    "limited_quote": "本活動為限量回饋",
+    "sold_out": []
+   },
+   {
+    "name": "指定銀行付款：加碼最高5%全點回饋",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "本活動為限量回饋",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "加碼最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "本活動為限量回饋",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [],
+  "content_hash": "bad977b987e6e8d5",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -261,7 +442,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "5247c43112af0c30",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -389,7 +570,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "196b865c20e3d729",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -523,7 +704,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "6d73d2331b3b8db6",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -625,7 +806,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "a6b360db8aea3817",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -685,7 +866,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "accb84c740faa555",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -792,7 +973,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "00963d061e9d6f14",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -981,7 +1162,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "799ca0a3d034539f",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1170,7 +1351,104 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3e2a42e010c5f224",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-25293f2761",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "foodpanda｜登錄活動，連結帳戶付款筆筆享1.5%回饋！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=178",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "本活動「主活動」需於消費前至全支付或PX Pay APP完成「活動登錄」始享活動行銷回饋資格。",
+  "offers": [
+   {
+    "name": "主活動｜需登錄：連結銀行帳戶或全支付帳戶付款享1.5%",
+    "slots": [
+     {
+      "start": "2026-12-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "第一波活動於 2026/12/30 00:00 起開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=178"
+      }
+     },
+     {
+      "start": "2027-01-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "第二波活動於 2027/01/30 00:00 起開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=178"
+      }
+     },
+     {
+      "start": "2027-02-27T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "第三波活動於 2027/02/27 00:00 起開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=178"
+      }
+     }
+    ],
+    "rules": [
+     "第一波活動於 2026/12/30 00:00 起開放登錄。",
+     "第二波活動於 2027/01/30 00:00 起開放登錄。",
+     "第三波活動於 2027/02/27 00:00 起開放登錄。"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "第二波活動於 2027/01/30 00:00 起開放登錄。",
+    "order": "register_before_spend",
+    "order_quote": "本活動「主活動」需於消費前至全支付或PX Pay APP完成「活動登錄」始享活動行銷回饋資格。",
+    "quota": null,
+    "quota_quote": "每一波段活動總回饋限量 140,000 全點",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1.5,
+      "unit": "%",
+      "quote": "筆筆消費不限金額，享 1.5% 全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參加",
+    "where": "foodpanda APP",
+    "how": "結帳時選擇以「全支付」連結「銀行帳戶」或使用「全支付帳戶」付款",
+    "limited": "yes",
+    "limited_quote": "每一波段活動總回饋限量 140,000 全點，以成功完成活動登錄後之消費優先順序計算，贈完為止。",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [],
+  "content_hash": "0a41ca61946b87ed",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1190,7 +1468,7 @@
   "registration_quote": "活動期間內，於全支付APP指定頁面消費，選擇以全支付付款並完成訂單，可享以下回饋",
   "offers": [
    {
-    "name": "主活動：消費不限金額、不限次數享1%全點回饋，活動期間每一全支付帳號每月最高可享100全點回饋，數量有限送完為止！",
+    "name": "主活動：消費不限金額1%回饋！最高100全點",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -1198,7 +1476,7 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "每月預算 NT$50,000，數量有限贈完為止",
+    "quota_quote": "每月預算 NT$50,000",
     "review": [],
     "rewards": [
      {
@@ -1218,15 +1496,15 @@
      }
     ],
     "new_users_only": "no",
-    "new_users_quote": "本活動全支付會員皆可參與",
+    "new_users_quote": "本活動全支付會員皆可參加，不限付款方式",
     "where": "於全支付APP全旅遊專區活動頁選購合作夥伴商品",
     "how": "並使用全支付完成付款",
     "limited": "yes",
-    "limited_quote": "每月預算 NT$50,000，數量有限贈完為止",
+    "limited_quote": "數量有限贈完為止，實際回饋以系統紀錄為準",
     "sold_out": []
    },
    {
-    "name": "新戶活動：於指定活動期間內註冊全支付會員，首筆消費於全支付App全旅遊專區購物滿$1,000完成付款，即享新戶3%全點首購回饋！",
+    "name": "新戶活動：首購單筆消費滿$1000享3%回饋",
     "slots": [],
     "rules": [],
     "reregister": "unknown",
@@ -1234,14 +1512,14 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "每月預算 NT$10,000，數量有限贈完為止",
+    "quota_quote": "每月預算 NT$10,000",
     "review": [],
     "rewards": [
      {
       "kind": "points",
       "value": 3.0,
       "unit": "%",
-      "quote": "即享新戶3%全點首購回饋"
+      "quote": "即享3%全點回饋"
      }
     ],
     "min_spends": [
@@ -1249,7 +1527,7 @@
       "amount": 1000,
       "unit": "元",
       "per": "txn",
-      "quote": "首筆消費於全支付App全旅遊專區購物滿$1,000完成付款"
+      "quote": "首購單筆消費滿$1000享3%回饋"
      }
     ],
     "caps": [
@@ -1261,19 +1539,290 @@
      }
     ],
     "new_users_only": "yes",
-    "new_users_quote": "限過往從未註冊全支付會員（曾註冊為全支付會員其後註銷帳戶者，亦不符合本活動資格）",
+    "new_users_quote": "限過往從未註冊全支付會員",
     "where": "全支付App旅遊專區",
     "how": "並於註冊當月至「全支付App旅遊專區」消費完成付款",
     "limited": "yes",
-    "limited_quote": "每月預算 NT$10,000，數量有限贈完為止",
+    "limited_quote": "數量有限贈完為止，實際回饋以系統紀錄為準",
+    "sold_out": []
+   },
+   {
+    "name": "樂購券：消費不限金額5%回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "下一筆全支付消費即享5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 15,
+      "unit": "點",
+      "per": "txn",
+      "quote": "每筆最高15全點回饋"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於指定通路消費",
+    "how": "",
+    "limited": "yes",
+    "limited_quote": "數量有限送完為止",
     "sold_out": []
    }
   ],
   "title_sold_out": [],
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
-  "content_hash": "38ed5d9ce289a44b",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "content_hash": "cf2d73ec666d5622",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-26e7458dc5",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "天天全享-旅遊享｜登錄消費單筆滿額最高享5%全點回饋！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=177",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+  "offers": [
+   {
+    "name": "主活動｜月月需登錄：「旅遊享」之品牌通路消費滿額享5%全點回饋！",
+    "slots": [
+     {
+      "start": "2026-12-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2026/12/30(三)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=177"
+      }
+     },
+     {
+      "start": "2027-01-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/01/30(六)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=177"
+      }
+     },
+     {
+      "start": "2027-02-27T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/02/27(六)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=177"
+      }
+     },
+     {
+      "start": "2027-03-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/03/30(二)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=177"
+      }
+     },
+     {
+      "start": "2027-04-29T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/04/29(四)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=177"
+      }
+     },
+     {
+      "start": "2027-05-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/05/30(日)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=177"
+      }
+     }
+    ],
+    "rules": [
+     "於2026/12/30(三)00:00始開放登錄",
+     "於2027/01/30(六)00:00始開放登錄",
+     "於2027/02/27(六)00:00始開放登錄",
+     "於2027/03/30(二)00:00始開放登錄",
+     "於2027/04/29(四)00:00始開放登錄",
+     "於2027/05/30(日)00:00始開放登錄"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "主活動｜月月需登錄",
+    "order": "register_before_spend",
+    "order_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+    "quota": null,
+    "quota_quote": "總預算限量90萬全點",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 25.0,
+      "unit": "點",
+      "quote": "單筆消費滿$500（含）元，可享25全點回饋"
+     },
+     {
+      "kind": "points",
+      "value": 100.0,
+      "unit": "點",
+      "quote": "單筆消費滿$2000（含）元，可享100全點回饋"
+     },
+     {
+      "kind": "points",
+      "value": 200.0,
+      "unit": "點",
+      "quote": "單筆消費滿$4000（含）元，可享200全點回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 500,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿$500（含）元"
+     },
+     {
+      "amount": 2000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿$2000（含）元"
+     },
+     {
+      "amount": 4000,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿$4000（含）元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 200,
+      "unit": "點",
+      "per": "month",
+      "quote": "最高可得200全點回饋"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參加",
+    "where": "指定「旅遊享」之品牌通路",
+    "how": "使用全支付「付款碼」",
+    "limited": "yes",
+    "limited_quote": "各活動期間回饋限量15萬全點，總預算限量90萬全點",
+    "sold_out": []
+   },
+   {
+    "name": "銀行帳戶付款活動：連結「指定銀行帳戶」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "連結「指定銀行帳戶」付款即可筆筆再享最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "連結「指定銀行帳戶」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "信用卡付款活動：綁定「指定信用卡」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "綁定「指定信用卡」付款即可筆筆再享最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "綁定「指定信用卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [],
+  "content_hash": "39e970d0dc29f156",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1426,7 +1975,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "c321e3c1fbb9453c",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1598,7 +2147,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "f86773379b09d553",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1761,7 +2310,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "c3b17ea3bbce191b",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1821,7 +2370,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "251fce0d2c34aa3f",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2094,7 +2643,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "25bb43e7c7a14160",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2283,7 +2832,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "8e441ec8df1962f2",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2393,7 +2942,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "8f9d40d44443cf6d",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2544,7 +3093,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "6622a488a810bf47",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2706,7 +3255,436 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "2fd41682441cd59a",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-572e207381",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "天天全享-樂活享｜登錄消費單筆滿$600元享5%全點回饋！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=173",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+  "offers": [
+   {
+    "name": "主活動：消費滿$600享5%全點回饋！",
+    "slots": [
+     {
+      "start": "2026-12-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2026/12/30(三)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=173"
+      }
+     },
+     {
+      "start": "2027-01-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/01/30(六)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=173"
+      }
+     },
+     {
+      "start": "2027-02-27T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/02/27(六)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=173"
+      }
+     },
+     {
+      "start": "2027-03-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/03/30(二)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=173"
+      }
+     },
+     {
+      "start": "2027-04-29T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/04/29(四)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=173"
+      }
+     },
+     {
+      "start": "2027-05-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/05/30(日)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=173"
+      }
+     }
+    ],
+    "rules": [
+     "於2026/12/30(三)00:00始開放登錄",
+     "於2027/01/30(六)00:00始開放登錄",
+     "於2027/02/27(六)00:00始開放登錄",
+     "於2027/03/30(二)00:00始開放登錄",
+     "於2027/04/29(四)00:00始開放登錄",
+     "於2027/05/30(日)00:00始開放登錄"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "月月需登錄",
+    "order": "register_before_spend",
+    "order_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+    "quota": null,
+    "quota_quote": "總預算限量36萬全點",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "可享5%全點回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 600,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿$600（含）元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 60,
+      "unit": "點",
+      "per": "txn",
+      "quote": "單筆回饋上限為60全點"
+     },
+     {
+      "amount": 100,
+      "unit": "點",
+      "per": "month",
+      "quote": "個別活動期間內，最高可得100全點回饋"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參加",
+    "where": "指定「樂活享」之品牌通路",
+    "how": "(a)使用全支付「付款碼」；(b)使用「掃描條碼」功能付款者，需掃描「全支付QR Code」或「全支付TWQR」立牌",
+    "limited": "yes",
+    "limited_quote": "各活動期間回饋限量6萬全點，總預算限量36萬全點",
+    "sold_out": []
+   },
+   {
+    "name": "銀行帳戶付款活動：連結「指定銀行帳戶」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "筆筆再享最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "連結「指定銀行帳戶」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "信用卡付款活動：綁定「指定信用卡」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "筆筆再享最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "綁定「指定信用卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [],
+  "content_hash": "f1bf99264d49a722",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-5c8f5ac0b7",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "天天全享-在地享｜登錄消費單筆不限金額享5%全點回饋！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=176",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "每一全支付帳號於全支付首頁活動登錄頁面，完成「在地享 | 消費回饋活動」活動登錄後，以全支付進行付款",
+  "offers": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2026-12-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2026/12/30(三)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=176"
+      }
+     },
+     {
+      "start": "2027-01-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/01/30(六)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=176"
+      }
+     },
+     {
+      "start": "2027-02-27T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/02/27(六)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=176"
+      }
+     },
+     {
+      "start": "2027-03-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/03/30(二)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=176"
+      }
+     },
+     {
+      "start": "2027-04-29T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/04/29(四)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=176"
+      }
+     },
+     {
+      "start": "2027-05-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/05/30(日)00:00始開放登錄",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=176"
+      }
+     }
+    ],
+    "rules": [
+     "於2026/12/30(三)00:00始開放登錄",
+     "於2027/01/30(六)00:00始開放登錄",
+     "於2027/02/27(六)00:00始開放登錄",
+     "於2027/03/30(二)00:00始開放登錄",
+     "於2027/04/29(四)00:00始開放登錄",
+     "於2027/05/30(日)00:00始開放登錄"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "【主活動｜月月需登錄：",
+    "order": "register_before_spend",
+    "order_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+    "quota": null,
+    "quota_quote": "各活動期間回饋限量12萬全點，總預算限量72萬全點",
+    "review": [
+     "子活動名稱不在原文中：主活動"
+    ],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "單筆不限金額享5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 30,
+      "unit": "點",
+      "per": "txn",
+      "quote": "單筆回饋上限為30全點"
+     },
+     {
+      "amount": 50,
+      "unit": "點",
+      "per": "month",
+      "quote": "個別活動期間內，最高可得50全點回饋"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參加",
+    "where": "於指定「在地享」之品牌通路結帳時",
+    "how": "使用全支付「付款碼」",
+    "limited": "yes",
+    "limited_quote": "各活動期間回饋限量12萬全點，總預算限量72萬全點",
+    "sold_out": []
+   },
+   {
+    "name": "銀行帳戶付款活動：連結「指定銀行帳戶」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "連結「指定銀行帳戶」付款即可筆筆再享最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "連結「指定銀行帳戶」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "信用卡付款活動：綁定「指定信用卡」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "綁定「指定信用卡」付款即可筆筆再享最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "綁定「指定信用卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [],
+  "content_hash": "ab83d47c2f6d09f5",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2795,7 +3773,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "1e54413057fe8b7e",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2992,7 +3970,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "dd3cc9751f45ee10",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3017,7 +3995,7 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "e0f05da93a0f5a86",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3230,7 +4208,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "600f66b7378c0d7a",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3311,7 +4289,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "25674a6231cc4f89",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3336,7 +4314,32 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "73d3f1ba062585bc",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-717b2f3d88",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "樂購券三重送｜完成繳費/搭車/日韓消費送全通路5%樂購券！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=170",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "category": "",
+  "terms_source": "image",
+  "external_url": "",
+  "is_offer": "unknown",
+  "registration": "unknown",
+  "registration_quote": "",
+  "offers": [],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [
+   "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
+  ],
+  "content_hash": "734d0759cdb4e0d0",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3447,7 +4450,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "581e051c4097a15e",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3565,7 +4568,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "47f7c195daef15c4",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3611,7 +4614,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "bc52dd634277c4a3",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3678,7 +4681,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3c6ce3382998b33c",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3811,7 +4814,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "990966691e66b195",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4276,7 +5279,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "e29850733bf3e8a4",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4402,7 +5405,32 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "e9748c960d21d6ab",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-94940e534a",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "首次停車費自動扣款成功享10全點再送5%樂購券",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=171",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "category": "",
+  "terms_source": "image",
+  "external_url": "",
+  "is_offer": "unknown",
+  "registration": "unknown",
+  "registration_quote": "",
+  "offers": [],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [
+   "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
+  ],
+  "content_hash": "284de502c9847342",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4469,7 +5497,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "c9d7d0421fd189d1",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4601,7 +5629,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "1b869b2a08886ef4",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4831,7 +5859,79 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3243237ea2a87eeb",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-9e44d2771c",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "跨境日韓｜不限消費方式與金額，送全通路返台樂購券！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=179",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "本活動無需進行活動登錄，惟需使用全支付在日本/韓國跨境完成付款，即可符合回饋資格。",
+  "offers": [
+   {
+    "name": "主活動：日韓消費就送5%返台樂購券",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1000000,
+    "quota_quote": "本活動總回饋點數上限為100萬點",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "成功付款將收到全通路5%返台樂購券"
+     },
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "可享消費5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "other",
+      "per": "month",
+      "quote": "每一全支付帳號每月最多可領取3張"
+     },
+     {
+      "amount": 15,
+      "unit": "點",
+      "per": "txn",
+      "quote": "每一符合活動資格之全支付帳號單筆回饋上限15全點"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參與",
+    "where": "使用全支付跨境於日本/韓國實體合作通路消費",
+    "how": "日韓跨境消費限以全支付帳戶或綁定指定合作銀行帳戶/信用卡付款",
+    "limited": "yes",
+    "limited_quote": "本活動為限量回饋，回饋金額之計算，詳情參閱本活動內容公告。",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [],
+  "content_hash": "bc5d89b8bce94fb4",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4923,7 +6023,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "30e29afd7a51c1d5",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4969,7 +6069,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3f9807cb9ae9fb6c",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4994,7 +6094,7 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "79d6eaa2676189eb",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -5067,7 +6167,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "723e2484f229584b",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -5229,7 +6329,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "5cdbe901daa189a1",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -5613,7 +6713,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "76e8b7f2f6935a38",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -5788,7 +6888,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "fa053dfdd7799a11",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -5963,7 +7063,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "e2c71b8e0f7ae813",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -6190,7 +7290,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "d3306da3873e9d62",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -6290,7 +7390,224 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "f1fab3b37b949466",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-c1aa04bf42",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "天天全享-品味享｜登錄消費單筆滿$1,500元享5%全點回饋！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=172",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+  "offers": [
+   {
+    "name": "主活動｜月月需登錄：「品味享」之品牌通路消費滿$1,500享5%全點回饋！",
+    "slots": [
+     {
+      "start": "2026-12-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2026/12/30(三)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=172"
+      }
+     },
+     {
+      "start": "2027-01-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/01/30(六)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=172"
+      }
+     },
+     {
+      "start": "2027-02-27T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/02/27(六)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=172"
+      }
+     },
+     {
+      "start": "2027-03-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/03/30(二)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=172"
+      }
+     },
+     {
+      "start": "2027-04-29T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/04/29(四)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=172"
+      }
+     },
+     {
+      "start": "2027-05-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/05/30(日)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=172"
+      }
+     }
+    ],
+    "rules": [
+     "於2026/12/30(三)00:00始開放登錄。",
+     "於2027/01/30(六)00:00始開放登錄。",
+     "於2027/02/27(六)00:00始開放登錄。",
+     "於2027/03/30(二)00:00始開放登錄。",
+     "於2027/04/29(四)00:00始開放登錄。",
+     "於2027/05/30(日)00:00始開放登錄。"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "主活動｜月月需登錄",
+    "order": "register_before_spend",
+    "order_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+    "quota": null,
+    "quota_quote": "總預算限量180萬全點",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "單筆消費滿$1,500（含）元，可享5%全點回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1500,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿$1,500（含）元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 80,
+      "unit": "點",
+      "per": "txn",
+      "quote": "單筆回饋上限為80全點"
+     },
+     {
+      "amount": 150,
+      "unit": "點",
+      "per": "month",
+      "quote": "個別活動期間內，最高可得150全點回饋"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參加",
+    "where": "「品味享」之品牌通路",
+    "how": "使用全支付「付款碼」",
+    "limited": "yes",
+    "limited_quote": "各活動期間回饋限量30萬全點，總預算限量180萬全點",
+    "sold_out": []
+   },
+   {
+    "name": "銀行帳戶付款活動：連結「指定銀行帳戶」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "筆筆再享最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "「品味享」之品牌通路",
+    "how": "連結「指定銀行帳戶」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "信用卡付款活動：綁定「指定信用卡」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "筆筆再享最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "「品味享」之品牌通路",
+    "how": "綁定「指定信用卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [],
+  "content_hash": "47db088f84697d09",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -6350,7 +7667,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "db77124ae27e3a1f",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -6468,7 +7785,224 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "87ee06b6f96676f4",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "pxpayplus-d094700e37",
+  "provider_id": "pxpayplus",
+  "provider_name": "全支付",
+  "title": "天天全享-美味享｜登錄消費單筆滿$200元享5%全點回饋！",
+  "aliases": [],
+  "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=174",
+  "period_start": "2027-01-01",
+  "period_end": "2027-06-30",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+  "offers": [
+   {
+    "name": "主活動：單筆滿$200元享5%全點回饋！",
+    "slots": [
+     {
+      "start": "2026-12-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2026/12/30(三)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=174"
+      }
+     },
+     {
+      "start": "2027-01-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/01/30(六)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=174"
+      }
+     },
+     {
+      "start": "2027-02-27T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/02/27(六)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=174"
+      }
+     },
+     {
+      "start": "2027-03-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/03/30(二)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=174"
+      }
+     },
+     {
+      "start": "2027-04-29T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/04/29(四)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=174"
+      }
+     },
+     {
+      "start": "2027-05-30T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "explicit",
+      "precision": "minute",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "於2027/05/30(日)00:00始開放登錄。",
+       "url": "https://marketing.pxpayplus.com/pxplus_marketing_page/activity_content_page?EventId=174"
+      }
+     }
+    ],
+    "rules": [
+     "於2026/12/30(三)00:00始開放登錄。",
+     "於2027/01/30(六)00:00始開放登錄。",
+     "於2027/02/27(六)00:00始開放登錄。",
+     "於2027/03/30(二)00:00始開放登錄。",
+     "於2027/04/29(四)00:00始開放登錄。",
+     "於2027/05/30(日)00:00始開放登錄。"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "月月需登錄",
+    "order": "register_before_spend",
+    "order_quote": "本活動需於消費前完成「活動登錄」始享活動行銷回饋資格",
+    "quota": null,
+    "quota_quote": "總預算限量240萬全點",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "單筆消費滿$200（含）元，可享5%全點回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿$200（含）元"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "點",
+      "per": "txn",
+      "quote": "單筆回饋上限為50全點"
+     },
+     {
+      "amount": 80,
+      "unit": "點",
+      "per": "month",
+      "quote": "最高可得80全點回饋"
+     }
+    ],
+    "new_users_only": "no",
+    "new_users_quote": "本活動全支付會員皆可參加",
+    "where": "指定「美味享」之品牌通路",
+    "how": "使用全支付「付款碼」",
+    "limited": "yes",
+    "limited_quote": "贈完為止",
+    "sold_out": []
+   },
+   {
+    "name": "銀行帳戶付款活動：連結「指定銀行帳戶」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "連結「指定銀行帳戶」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   },
+   {
+    "name": "信用卡付款活動：綁定「指定信用卡」付款即可筆筆再享最高5%全點回饋！",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "最高5%全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "綁定「指定信用卡」付款",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.pxpayplus.com/",
+  "review": [],
+  "content_hash": "39c6f2af19ee78b4",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -6535,7 +8069,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "b672b90a1c8a3bff",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -6724,7 +8258,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "3816c636fb87a47d",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -6913,7 +8447,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "ead86b6d4aa44cde",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7023,7 +8557,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "8182c20a235512ca",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7172,7 +8706,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "2757276b79c2a4d3",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7291,7 +8825,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "b0dba425bcd99e0a",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7358,7 +8892,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "00d84eafb92ede56",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7473,7 +9007,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "84066fb025ea6871",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7648,7 +9182,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "aaca3c48ddf14fd9",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7838,7 +9372,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "b915a6678102a3e7",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7946,7 +9480,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "0dae270f8dff2e07",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -7971,7 +9505,7 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "80c3cd40fa35f908",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -8031,7 +9565,7 @@
   "portal_url": "https://www.pxpayplus.com/",
   "review": [],
   "content_hash": "1670266dda4e6f3d",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  }
 ]

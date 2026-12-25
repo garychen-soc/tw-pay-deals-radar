@@ -56,7 +56,7 @@
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
   "content_hash": "a30dd3b348ab14cd",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -79,16 +79,16 @@
     "name": "",
     "slots": [],
     "rules": [
-     "活動期間內於活動網頁完成登記"
+     "活動期間內於活動網頁完成登記以及相關個人資料告知及同意程序"
     ],
     "reregister": "once",
     "reregister_quote": "每位會員僅具一次抽獎資格",
     "order": "retroactive_ok",
-    "order_quote": "活動期間內於活動網頁完成登記",
+    "order_quote": "活動期間內於活動網頁完成登記以及相關個人資料告知及同意程序",
     "quota": null,
     "quota_quote": "活動總名額",
     "review": [
-     "規則無法驗證（year=2026 在引句中找不到）：活動期間內於活動網頁完成登記"
+     "規則無法驗證（year=2026 在引句中找不到）：活動期間內於活動網頁完成登記以及相關個人資料告知及同意程序"
     ],
     "rewards": [
      {
@@ -123,14 +123,7 @@
      }
     ],
     "min_spends": [],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每位會員僅具一次抽獎資格"
-     }
-    ],
+    "caps": [],
     "new_users_only": "unknown",
     "new_users_quote": "",
     "where": "",
@@ -143,8 +136,8 @@
   "title_sold_out": [],
   "portal_url": "https://web.piapp.com.tw/events/",
   "review": [],
-  "content_hash": "edf697a8eeff516e",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "content_hash": "1d98c7e8a5254bab",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -339,7 +332,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "383d39b5c60ecead",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -560,7 +553,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "fb495abec57f465e",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  }
 ]

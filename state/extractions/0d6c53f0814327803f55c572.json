@@ -1,0 +1,128 @@
+{
+ "key": "0d6c53f0814327803f55c572",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-25T00:53:14+00:00",
+ "title": "foodpanda｜登錄活動，連結帳戶付款筆筆享1.5%回饋！",
+ "duration_ms": 7183,
+ "cost_usd": 0.0406476,
+ "usage": {
+  "input": 2,
+  "output": 1046,
+  "cache_creation": 7372,
+  "cache_read": 3478
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "筆筆消費不限金額，享 1.5% 全點回饋"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "本活動「主活動」需於消費前至全支付或PX Pay APP完成「活動登錄」始享活動行銷回饋資格。"
+  },
+  "subs": [
+   {
+    "name": "主活動｜需登錄：連結銀行帳戶或全支付帳戶付款享1.5%",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1.5,
+      "unit": "%",
+      "quote": "筆筆消費不限金額，享 1.5% 全點回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "no",
+     "quote": "本活動全支付會員皆可參加"
+    },
+    "where": "foodpanda APP",
+    "how": "結帳時選擇以「全支付」連結「銀行帳戶」或使用「全支付帳戶」付款",
+    "limited": {
+     "value": "yes",
+     "quote": "每一波段活動總回饋限量 140,000 全點，以成功完成活動登錄後之消費優先順序計算，贈完為止。"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "每一波段活動總回饋限量 140,000 全點"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "第一波活動於 2026/12/30 00:00 起開放登錄。",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2026,
+       "month": 12,
+       "day": 30,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "第二波活動於 2027/01/30 00:00 起開放登錄。",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 1,
+       "day": 30,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "第三波活動於 2027/02/27 00:00 起開放登錄。",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": 2027,
+       "month": 2,
+       "day": 27,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "第二波活動於 2027/01/30 00:00 起開放登錄。"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "本活動「主活動」需於消費前至全支付或PX Pay APP完成「活動登錄」始享活動行銷回饋資格。"
+    }
+   }
+  ]
+ }
+}

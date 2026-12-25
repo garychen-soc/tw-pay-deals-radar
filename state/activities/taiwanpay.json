@@ -49,7 +49,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "826874960b3baa4d",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -139,7 +139,67 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "f8cff8071e48cf28",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
+  "stale": false
+ },
+ {
+  "id": "taiwanpay-045f641e9b",
+  "provider_id": "taiwanpay",
+  "provider_name": "台灣Pay",
+  "title": "福懋台灣Pay 加油享回饋",
+  "aliases": [],
+  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01MAKT8SV5254C1BBZJ80SWH6D",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "category": "條碼支付",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "用戶於活動期間內至活動地點進行人工加油服務(限加入單台車輛油箱內)，並出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付",
+  "offers": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 0.7,
+      "unit": "元",
+      "quote": "即享有每公升現折新臺幣(以下同) 0.7元優惠"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1,
+      "unit": "other",
+      "per": "txn",
+      "quote": "單筆消費汽油1公升(含)以上"
+     }
+    ],
+    "caps": [],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "受理「台灣Pay」之福懋人工加油站(參與本活動之加油站據點詳福懋加油站官網公告)",
+    "how": "出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付",
+    "limited": "unknown",
+    "limited_quote": "",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
+  "review": [],
+  "content_hash": "21c883b9fee68ae6",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -199,7 +259,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "30dcc9bec4f68b00",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -278,7 +338,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "a1265cc2864d6419",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -289,7 +349,7 @@
   "aliases": [],
   "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M1XEMCRWGCH13W37HK8SBS4B",
   "period_start": "2026-09-09",
-  "period_end": "2026-12-31",
+  "period_end": "2027-03-31",
   "category": "條碼支付",
   "terms_source": "official",
   "external_url": "",
@@ -306,7 +366,7 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "本活動回饋總金額上限125萬元整",
+    "quota_quote": "本活動回饋總金額上限125萬元整，如達該總金額上限即停止回饋",
     "review": [],
     "rewards": [
      {
@@ -356,8 +416,8 @@
   "title_sold_out": [],
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
-  "content_hash": "c6bc8b9fc3041817",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "content_hash": "56a9d7b6d2ff1a2d",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -417,7 +477,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "65cb5d84a4191939",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -490,7 +550,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "8912a1977870109a",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -569,7 +629,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "dac97c7cd830928e",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -635,7 +695,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "1be8cc8f72652647",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -701,7 +761,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "85b2db36b720ec13",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -768,7 +828,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "35f7521bcc8863cd",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -821,7 +881,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "063ed80b900c85f5",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -881,7 +941,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "cb2fcd2fdb0c539d",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -941,7 +1001,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "f426d0681b5e75f0",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1014,7 +1074,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "ff1808965de98f9f",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1039,7 +1099,7 @@
    "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
   ],
   "content_hash": "868549d5664a0227",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1099,7 +1159,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "63c3b54da414b976",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1170,7 +1230,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "b2e6673d4038ab34",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1241,7 +1301,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "a35c26f1c02f011a",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1301,7 +1361,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "aa1e19cebc4ae0d1",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1361,7 +1421,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "1e60cb2611835476",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1434,7 +1494,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "c58d04455a94459a",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1494,7 +1554,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "26193abc311c32be",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1554,7 +1614,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "5d87ed4b70a344e7",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1614,7 +1674,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "fbf12de052254181",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1674,7 +1734,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "98664840ae44b7c1",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1747,7 +1807,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "fc9fe864944c6839",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1807,7 +1867,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "e788362298ac7ada",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1867,7 +1927,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "58b763004a286825",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1933,14 +1993,14 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "0609e4530df8b25c",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
   "id": "taiwanpay-ac92fed6a7",
   "provider_id": "taiwanpay",
   "provider_name": "台灣Pay",
-  "title": "相揪汐止買菜趣 TWQR獨享20%回饋",
+  "title": "(活動額滿)相揪汐止買菜趣 TWQR獨享20%回饋",
   "aliases": [],
   "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25DF97H38K4205DRVJ2VYKJ",
   "period_start": "2026-10-08",
@@ -1989,11 +2049,22 @@
     "sold_out": []
    }
   ],
-  "title_sold_out": [],
+  "title_sold_out": [
+   {
+    "scope_label": "",
+    "scope_start": null,
+    "scope_end": null,
+    "source": "title",
+    "evidence": {
+     "quote": "(活動額滿)相揪汐止買菜趣 TWQR獨享20%回饋",
+     "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25DF97H38K4205DRVJ2VYKJ"
+    }
+   }
+  ],
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
-  "content_hash": "c2da6337ccc60c6d",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "content_hash": "ec21c67cb84f1ddc",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2059,7 +2130,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "a669bd4e906e00fc",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2119,7 +2190,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "16cb3fbf64aa3b59",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2179,14 +2250,14 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "b50e95032103e022",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
   "id": "taiwanpay-d0e842f95c",
   "provider_id": "taiwanpay",
   "provider_name": "台灣Pay",
-  "title": "TWQR趣苗栗 10%回饋很給利",
+  "title": "(活動額滿)TWQR趣苗栗 10%回饋很給利",
   "aliases": [],
   "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25D0MERJR5AF2HN4QMR4DW1",
   "period_start": "2026-12-01",
@@ -2207,8 +2278,10 @@
     "order": "unknown",
     "order_quote": "",
     "quota": null,
-    "quota_quote": "本活動回饋總金額上限5萬元，額滿為止",
-    "review": [],
+    "quota_quote": "本活動回饋總金額上限5萬元",
+    "review": [
+     "額滿引句不在原文中：(活動額滿)"
+    ],
     "rewards": [
      {
       "kind": "percent",
@@ -2235,11 +2308,22 @@
     "sold_out": []
    }
   ],
-  "title_sold_out": [],
+  "title_sold_out": [
+   {
+    "scope_label": "",
+    "scope_start": null,
+    "scope_end": null,
+    "source": "title",
+    "evidence": {
+     "quote": "(活動額滿)TWQR趣苗栗 10%回饋很給利",
+     "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25D0MERJR5AF2HN4QMR4DW1"
+    }
+   }
+  ],
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "da3fcc44a4ba9b20",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2299,7 +2383,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "4bd5bdaeb503f7dd",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2416,7 +2500,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "8f31ee5fd6db2dbd",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2476,7 +2560,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "e8eeeb46f614fa4d",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2536,7 +2620,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "dab36d49776de3e1",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2603,7 +2687,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "18f3202e2e8a5651",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2676,7 +2760,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "6ce724d429738a3d",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2743,7 +2827,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "099ad3d3c33b2f87",
-  "observed_at": "2026-12-22T08:50:11+08:00",
+  "observed_at": "2026-12-25T08:50:09+08:00",
   "stale": false
  }
 ]
