@@ -1,5 +1,5 @@
 {
- "observed_at": "2026-12-26T08:50:09+08:00",
+ "observed_at": "2026-12-27T09:59:32+08:00",
  "llm_calls": 0,
  "llm_failures": 0,
  "llm_usage": {
@@ -21,8 +21,8 @@
    "provider_name": "全支付",
    "status": "ok",
    "entry_url": "https://service.pxpayplus.com/px-advertise/web/activity/detail/1",
-   "stubs": 71,
-   "activities": 71,
+   "stubs": 70,
+   "activities": 70,
    "detail_failures": 0,
    "message": "",
    "carried": 0,
