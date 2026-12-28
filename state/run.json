@@ -1,5 +1,5 @@
 {
- "observed_at": "2026-12-27T09:59:32+08:00",
+ "observed_at": "2026-12-28T08:50:30+08:00",
  "llm_calls": 0,
  "llm_failures": 0,
  "llm_usage": {
@@ -45,8 +45,8 @@
    "provider_name": "一卡通 iPASS MONEY",
    "status": "ok",
    "entry_url": "https://www.i-pass.com.tw/Preferential?type=0&page=1",
-   "stubs": 39,
-   "activities": 39,
+   "stubs": 37,
+   "activities": 37,
    "detail_failures": 0,
    "message": "",
    "carried": 0,
@@ -69,8 +69,8 @@
    "provider_name": "街口支付",
    "status": "ok",
    "entry_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
-   "stubs": 31,
-   "activities": 30,
+   "stubs": 30,
+   "activities": 29,
    "detail_failures": 0,
    "message": "",
    "carried": 0,
