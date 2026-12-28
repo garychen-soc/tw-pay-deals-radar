@@ -136,18 +136,21 @@
   - scope_label: 10月份
     scope_start: '2026-10-01'
     scope_end: '2026-10-31'
-    quote: 本活動10月份限量回饋2萬份於10/29(四)18:00已額滿
+    quote: 本活動10月份限量回饋2萬份於10/29(四)18:00已額滿。
+  - scope_label: 12月份
+    scope_start: '2026-12-01'
+    scope_end: '2026-12-31'
+    quote: 12月份限量回饋2萬份於12/22(二)14:00已額滿。
   quotes:
-  - 單筆結帳金額滿500元享現折50元優惠(單筆不累折)
-  - 活動期間使用悠遊卡於7-ELEVEN消費之人，視同參加本活動
-  - 本活動10月份限量回饋2萬份於10/29(四)18:00已額滿
-  note: 2026-11-30 換新。刷悠遊卡即視同參加→not_required。10月份已於10/29額滿（官方已發生聲明）；每月2萬份為總量非每人上限，『單筆不累折』無數字不記 caps。『同享好康』的首次自動加值50元回饋券為另一活動連結，不記。
+  - 單筆結帳金額滿500元享現折50元優惠(單筆不累折)。每月限量2萬份，送完為止。
+  - 活動期間使用悠遊卡於7-ELEVEN消費之人，視同參加本活動，為活動參加人。
+  note: 2026-12-28 換新。每月2萬份是總預算不記 caps。10月與12月額滿為已發生聲明；11月無額滿聲明不記。嗶卡即參加，不需登錄。
   provider: easywallet
   url: https://easywallet.easycard.com.tw/benefit/content?id=1788682579
   title: 7-ELEVEN 嗶悠遊卡結帳滿$500現折$50
-  content_hash: 4b7454ed10311622
+  content_hash: 6c01985f379bf308
 - id: easywallet-07
-  is_offer: 'yes'
+  is_offer: true
   registration: required
   rewards:
   - unit: '%'
@@ -162,19 +165,16 @@
     unit: 元
   - amount: 150
     unit: 元
-  - amount: 1
-    unit: 份
   sold_out: []
   quotes:
+  - '悠遊付會員於指定領券頁面可領取下列主題之現金回饋券(下稱主題券)，至指定餐廳品牌以悠遊付消費達門檻享8%回饋:'
   - 至指定日常餐飲品牌單筆滿百元可抵用1張主題券，每券回饋上限15元
   - 至指定聚餐品牌單筆滿千元可抵用1張主題券，每券回饋上限150元
-  - 活動期間每主題券每會員每週限領取1張
-  - 悠遊付會員於指定領券頁面可領取下列主題之現金回饋券(下稱主題券)，至指定餐廳品牌以悠遊付消費達門檻享8%回饋
-  note: 2026-12-07 換新。每週四領券=required。3%（月級挑戰）、2%（週五會員日）為另外兩個活動的同享回饋，13% 為三者疊加後的最高值，皆非本活動回饋，不記（評分後更正）。每週用券上限3,500/3,900/200/300張為總量不入caps；「額滿於領券頁面公告」為條件句不算已額滿。每會員每週限領1張記為 1 份。
+  note: 2026-12-28 換新。需領券故 required。每券回饋上限視為單筆上限記 caps；每週用券張數是總預算不記。「同享」月級3%、週五2%屬其他活動，只記本活動8%。額滿只有條件句(額滿於領券頁面公告)不記。
   provider: easywallet
   url: https://easywallet.easycard.com.tw/benefit/content?id=1789526598
   title: 【指定餐廳】 悠遊付週週領券最高回饋13%
-  content_hash: 2aada8139ed72be3
+  content_hash: 5550930bb4067e5e
 - id: easywallet-08
   provider: easywallet
   url: https://easywallet.easycard.com.tw/benefit/content?id=1789555490
@@ -421,6 +421,8 @@
     value: 10
   - unit: '%'
     value: 5
+  - unit: '%'
+    value: 10
   min_spend: []
   caps:
   - amount: 200
@@ -431,26 +433,23 @@
     unit: 點
   sold_out:
   - scope_label: 優惠二
-    scope_start: null
-    scope_end: null
-    quote: '[本活動回饋上限已於 2026/11/23 16:00 額滿]'
+    scope_start: '2026-12-01'
+    scope_end: '2026-12-31'
+    quote: '[本活動回饋上限已於 2026/12/23 09:00 額滿]'
   - scope_label: 優惠三
     scope_start: null
     scope_end: null
     quote: '[本活動回饋上限已於 2026/11/11 19:00 額滿]'
   quotes:
-  - 消費金額享 10% 現金回饋。
   - 每人每帳戶每月回饋上限 200 元
-  - 消費金額加碼享一卡通綠點 5% 回饋。
-  - 每人每月回饋上限 50 點
-  - 享一卡通綠點10%回饋（每人每月回饋上限200點，活動總限量3,000萬點）
+  - 一卡通綠點 1 點價值新台幣 1 元，每人每月回饋上限 50 點
+  - 每人每月回饋上限200點，活動總限量3,000萬點
   - 請先同意加入 一卡通綠點回饋計畫 方可獲得活動回饋。
-  note: 2026-12-14 換新（整筆重標）。優惠一 10% 現金、優惠二 5% 綠點、優惠三 10% 綠點（與優惠一同值只記一次）；標題『最高享 25%』為三者合計不另記。優惠二須同意加入一卡通綠點回饋計畫→required。每月總回饋上限（16萬／23萬／2萬點）、活動總限量3,000萬點為總預算不入 caps。額滿聲明：優惠二 11/23 16:00、優惠三 11/11 19:00，皆只寫『本活動回饋上限已額滿』，未明寫整檔或僅當月，故只填
-    scope_label 不填日期。優惠一『每月贈完為止』為條件句不記。
+  note: 2026-12-28 換新。優惠二需先同意加入綠點計畫故 required。總回饋上限(16萬/23萬/2萬點/3,000萬點)是總預算不記 caps。優惠二額滿發生在12月故範圍記12月；優惠三為活動總限量額滿，範圍留空。
   provider: ipassmoney
   url: https://www.i-pass.com.tw/Preferential/Detail/GMZDSNALO3OM764nIIXY
-  title: '[優惠二活動回饋上限已於 2026/11/23 16:00 額滿 ] [優惠三活動回饋上限已於 2026/11/11 19:00 額滿 ] TWQR 今夜留給我，高雄兩大夜市消費最高享 25% 回饋'
-  content_hash: 988ecb25c24faaf7
+  title: '[優惠二活動回饋上限已於 2026/12/23 09:00 額滿 ][優惠三活動回饋上限已於 2026/11/11 19:00 額滿 ] TWQR 今夜留給我，高雄兩大夜市消費最高享 25% 回饋'
+  content_hash: 3d28b255187dfde9
 - id: ipassmoney-09
   provider: ipassmoney
   url: https://www.i-pass.com.tw/Preferential/Detail/GMZTINYWBREUA64ayotP
@@ -668,34 +667,30 @@
     unit: 元
   sold_out: []
   quotes:
-  - 單筆實際支付金額滿 $1,000 享 8% 即時回饋，最高可回饋 $200 街口幣
-  - 每人每週限回饋一次
+  - 單筆實際支付金額滿 $1,000 享 8% 即時回饋，最高可回饋 $200 街口幣。
   - 需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。
-  - 每週最高累積共可領取 $250 街口幣
-  - $1,500
-  - $3,000
-  - 享全通路筆筆 10% 街口幣回饋
-  - 享最高 2.5% 街口幣回饋
-  - 筆筆享 1% 街口幣回饋無上限
-  - 單筆消費滿 $100 享 30% 街口幣回饋
-  - 每人最高拿 $50 街口幣
-  - 即可領取專屬$50街口券
-  note: 2026-12-14 換新（整筆重標）。整頁含：週四8%（登記）、週四累積滿額送（$1,500→$100、$3,000→$150，每週最高$250）、華南10%／街利存2.5%／豬富卡1%、5號會員日30%（滿$100、每人最高$50）、新戶$50街口券。街口幣以 1:1 元記；50元重複只記一次。caps：單筆最高200、每人每週限回饋一次(1次)、每週最高累積250、會員日每人最高50；每週回饋金額$80,000、每週名額（205／145名）為總預算／名額不入
-    caps。『額滿將於活動頁公告』『先領先贏』為條件句，sold_out 不記。
+  - 每人每週限回饋一次
+  - 每週最高累積共可領取 $250 街口幣。
+  - 當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋！（每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
+  note: 2026-12-28 換新。含週四8%、週累積任務(100/150元，門檻1500/3000)、指定付款(華南10%、街利存2.5%、豬富卡1%)、5號會員日30%、新戶$50券。每週8萬與每週名額是總預算不記 caps；「每人每週限回饋一次」記 1 次(更正：首版漏記，score 後依原文補上)。額滿只有條件句與查詢說明，無已發生聲明，不記。
   provider: jkopay
   url: https://mkt.jkopay.com/zh-TW/campaign/coupang
   title: 酷澎週四品牌日
-  content_hash: 3d861f6856fad73f
-- id: jkopay-06
-  is_offer: 'yes'
+  content_hash: 1b927f8f31d9b002
+- id: jkopay-07
+  is_offer: true
   registration: required
   rewards:
-  - unit: '%'
-    value: 8
+  - unit: 元
+    value: 10
   - unit: 元
     value: 20
+  - unit: 元
+    value: 30
   - unit: '%'
     value: 10
+  - unit: '%'
+    value: 3.5
   - unit: '%'
     value: 2.5
   - unit: '%'
@@ -705,26 +700,26 @@
   - unit: 元
     value: 50
   min_spend:
-  - amount: 600
-    unit: 元
-  - amount: 800
+  - amount: 50
     unit: 元
   - amount: 100
     unit: 元
   caps:
+  - amount: 60
+    unit: 元
   - amount: 50
     unit: 元
   sold_out: []
   quotes:
-  - 單筆消費滿 $600 享 8% 優惠，最高可折抵 $50。
-  - 單筆消費滿$800之消費門檻 即可獲得「萬家福、樂家康 $20 折抵券」 一張。
-  - 需先至「街口支付」活動頁領券，付款時才得以折券。
-  - （每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
-  note: 2026-12-07 換新。需先領券=required。每週限量折抵860名、每券限量2,500名為總量不入caps；「每人每券限使用一次」是券的使用次數，拿不準不記caps。最高可折抵$50與5號會員日最高$50同值只記一次。額滿皆條件句，無已額滿聲明。
+  - 每項任務皆需使用街口支付 APP 於指定通路完成 單筆實際支付滿 $50 才算完成。
+  - 每位會員每月最高可累積領取 60 元街口幣。
+  - 若選擇使用「華南銀行帳戶」 付款，於活動頁面進行登記，享全通路筆筆 10% 街口幣回饋！
+  - 當月 5 號 10:00 - 23:59 至指定通路單筆消費滿 $100 享 30% 街口幣回饋！（每人最高拿 $50 街口幣，回饋金額有限，先拿先贏）
+  note: 2026-12-28 換新(取代 jkopay-06)。會員任務集點3/5/8點領10/20/30元，每月最高60元；任務需單筆滿50元。華南與5號會員日需登記故 required。各階段名額是總預算不記 caps。額滿僅條件句，不記。
   provider: jkopay
-  url: https://mkt.jkopay.com/zh-TW/campaign/prosperityplaza
-  title: 週日去萬家福、樂家康最划算！
-  content_hash: fe904dc41596a5be
+  url: https://mkt.jkopay.com/zh-TW/campaign/jkomembertask
+  title: 街口會員精選任務，月月送好禮！
+  content_hash: 4ee9053b25f7bb05
 - id: opay-01
   provider: opay
   url: https://www.opay.tw/Announcement/DetailAnnouncement?nID=2334
@@ -854,30 +849,19 @@
   is_offer: true
   registration: required
   rewards:
-  - unit: 元
-    value: 1000
-  - unit: 元
-    value: 500
-  - unit: 元
-    value: 300
-  - unit: 元
-    value: 200
-  - unit: 元
-    value: 100
+  - unit: other
+    value: null
   min_spend: []
-  caps:
-  - amount: 1
-    unit: 份
+  caps: []
   sold_out: []
   quotes:
-  - 活動期間內於活動網頁完成登記以及相關個人資料告知及同意程序
+  - 活動期間內於活動網頁完成登記以及相關個人資料告知及同意程序，且符合本活動辦法所訂資格者，即可獲得抽獎資格。
   - 價值新臺幣 1,000 元好禮即享券
-  - 亦僅能憑身分證字號領取一份獎項，同一人不得重複領獎
-  note: 2026-12-14 換新（取代 pipay-04）。抽獎活動，須於活動網頁填單登記→required。獎項為價值 1,000／500／300／200／100 元好禮即享券，以元記。caps：同一人僅能領取一份獎項→1 份；『每位會員僅具一次抽獎資格』為抽獎機會不另記；每月名額、活動總名額為總名額不入 caps。無消費門檻。
+  note: 2026-12-28 換新。抽獎活動，獎品為好禮即享券(贈品記 other/null)。需活動頁登記。每位會員一次抽獎資格是機會次數不是回饋上限。
   provider: pipay
   url: https://web.piapp.com.tw/events-chubb2026/
   title: Pi拍錢包 X 安達產險〡月月抽千元好禮即享券🎉 填單留資即可抽！
-  content_hash: edf697a8eeff516e
+  content_hash: 1d98c7e8a5254bab
 - id: pluspay-01
   provider: pluspay
   url: https://www.pluspay.com.tw/Campaign/Promotion/202607Events
