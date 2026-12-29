@@ -1,17 +1,17 @@
 {
- "observed_at": "2026-12-28T08:50:30+08:00",
- "llm_calls": 0,
+ "observed_at": "2026-12-29T09:01:05+08:00",
+ "llm_calls": 4,
  "llm_failures": 0,
  "llm_usage": {
   "model": "sonnet",
-  "calls": 0,
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "cache_creation_tokens": 0,
-  "cache_read_tokens": 0,
-  "total_tokens": 0,
-  "cost_usd": 0.0,
-  "llm_seconds": 0.0
+  "calls": 4,
+  "input_tokens": 8,
+  "output_tokens": 8654,
+  "cache_creation_tokens": 79397,
+  "cache_read_tokens": 4895,
+  "total_tokens": 92954,
+  "cost_usd": 0.4051,
+  "llm_seconds": 52.7
  },
  "publishable": true,
  "messages": [],
@@ -19,13 +19,13 @@
   {
    "provider_id": "pxpayplus",
    "provider_name": "全支付",
-   "status": "ok",
+   "status": "failed",
    "entry_url": "https://service.pxpayplus.com/px-advertise/web/activity/detail/1",
-   "stubs": 70,
+   "stubs": 0,
    "activities": 70,
    "detail_failures": 0,
-   "message": "",
-   "carried": 0,
+   "message": "TypeError: sequence item 1: expected str instance, int found",
+   "carried": 70,
    "fallback": ""
   },
   {
