@@ -62,7 +62,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "b88813f50880181f",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -188,7 +188,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "b6f6da28195f500e",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -454,7 +454,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "4c513750728bfbc1",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -507,7 +507,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "cd80e6324d3cb4e9",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -828,7 +828,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8bfc63255cc33240",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -947,7 +947,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "82f0a7b096fc1989",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -1278,74 +1278,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "5811ac7dba9c8be4",
-  "observed_at": "2026-12-30T09:20:29+08:00",
-  "stale": false
- },
- {
-  "id": "easywallet-13ae0c56fc",
-  "provider_id": "easywallet",
-  "provider_name": "悠遊付",
-  "title": "【微風週三會員日】悠遊付單筆300送300",
-  "aliases": [],
-  "url": "https://easywallet.easycard.com.tw/benefit/content?id=1780892834",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-30",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "活動期間週三於微風廣場、微風南京、微風信義、微風南山、微風松高使用悠遊付消費滿額之人，視同參加本活動，為活動參加人。",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 500,
-    "quota_quote": "每月回饋上限500份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 300.0,
-      "unit": "元",
-      "quote": "贈300元悠遊付現金回饋券1份(100元面額*3張)"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿300元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "份",
-      "per": "month",
-      "quote": "每戶每月回饋上限1份"
-     }
-    ],
-    "new_users_only": "no",
-    "new_users_quote": "使用悠遊付消費滿額之人，視同參加本活動，為活動參加人。",
-    "where": "於微風廣場、微風南京、微風信義、微風南山、微風松高",
-    "how": "使用悠遊付扣款",
-    "limited": "yes",
-    "limited_quote": "每月回饋上限500份",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://easywallet.easycard.com.tw/benefit",
-  "review": [],
-  "content_hash": "dd4360f73c2c2fc1",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -1426,7 +1359,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "6c01985f379bf308",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -1559,7 +1492,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "deef2ff2e47dd032",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -1756,7 +1689,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "02db32092b74d473",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -1852,7 +1785,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8da4cb4eea92548c",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -1905,7 +1838,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "2f02437dc2e9c03b",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2103,7 +2036,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "255de4abc7bae5ea",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2162,7 +2095,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "f618a40a37d3ff66",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2241,7 +2174,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "e9a70628b6bdd155",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2314,7 +2247,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "afdc59fda7cd3d82",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2398,7 +2331,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "72b97bb4f6922be1",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2593,7 +2526,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "31131f1b9544bf0c",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2723,7 +2656,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "5550930bb4067e5e",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2790,7 +2723,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "13ba0d90a4908137",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2850,7 +2783,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "7c20030df1901191",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -2998,7 +2931,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "e68688308be5de14",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3112,7 +3045,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "306123a4dc90d037",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3214,7 +3147,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "01ee32d815976f88",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3267,7 +3200,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "ce9e52cb28407f1c",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3575,7 +3508,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8d8ca8961d779d36",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3635,7 +3568,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "4f079ddab2e8d171",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3697,7 +3630,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "1492890979662a9f",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3757,7 +3690,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "b8c87bd121e1f32c",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3893,7 +3826,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "27c255c6db0f7c65",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -3964,7 +3897,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "134fa7e7c05feb31",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4106,7 +4039,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "cdbb40e186ce8491",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4276,7 +4209,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "f375f636c63a3dfc",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4343,7 +4276,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "dba7b66c4bc696a8",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4396,7 +4329,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "e882c2a4d7f9375a",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4456,7 +4389,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "f4fa1c679ee1b0ce",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4527,7 +4460,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "3012ceb2cba1496e",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4608,7 +4541,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "30230b345491a3af",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4668,7 +4601,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "5a3addd8092f50c2",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4779,7 +4712,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "3ea58bb96cfd9648",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4846,7 +4779,595 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "57f7afe7679c1c0b",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
+  "stale": false
+ },
+ {
+  "id": "easywallet-90018683ff",
+  "provider_id": "easywallet",
+  "provider_name": "悠遊付",
+  "title": "悠遊卡生活購物嗶計畫 消費滿額享最高回饋8%",
+  "aliases": [],
+  "url": "https://easywallet.easycard.com.tw/benefit/content?id=1797562210",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "消費滿額之人，視同參加本活動，為活動參加人",
+  "offers": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 30000,
+    "quota_quote": "本通路優惠總限量30,000份/月",
+    "review": [
+     "子活動名稱不在原文中：美廉社"
+    ],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 15.0,
+      "unit": "元",
+      "quote": "享指定通路(美廉社)15元悠遊付現金回饋券一份"
+     },
+     {
+      "kind": "percent",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "最高享10%回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 150,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿新臺幣(下同)150元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "month",
+      "quote": "每一悠遊付會員回饋上限3份/月"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定通路(美廉社)",
+    "how": "悠遊付會員持記名悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本通路優惠總限量30,000份/月，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "國軍福利站",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 2000,
+    "quota_quote": "本通路優惠總限量2,000份/月",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 24.0,
+      "unit": "元",
+      "quote": "享全通路24元悠遊付現金回饋券一份"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿300元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "month",
+      "quote": "每一悠遊付會員回饋上限3份/月"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "",
+    "how": "悠遊付會員持記名悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本通路優惠總限量2,000份/月，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1000,
+    "quota_quote": "本通路優惠總限量1,000份/月",
+    "review": [
+     "子活動名稱不在原文中：棉花田"
+    ],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 24.0,
+      "unit": "元",
+      "quote": "享指定通路(棉花田)24元悠遊付現金回饋券一份"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿300元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "month",
+      "quote": "每一悠遊付會員回饋上限3份/月"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定通路(棉花田)",
+    "how": "悠遊付會員持記名悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本通路優惠總限量1,000份/月，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "楓康超市",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1000,
+    "quota_quote": "本通路優惠總限量1,000份/月",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 24.0,
+      "unit": "元",
+      "quote": "享指定通路(楓康超市)24元悠遊付現金回饋券一份"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿300元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "month",
+      "quote": "每一悠遊付會員回饋上限3份/月"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定通路(楓康超市)",
+    "how": "悠遊付會員持記名悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本通路優惠總限量1,000份/月，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1000,
+    "quota_quote": "本通路優惠總限量1,000份/月",
+    "review": [
+     "子活動名稱不在原文中：新東陽"
+    ],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 20.0,
+      "unit": "元",
+      "quote": "享指定通路(新東陽)20元悠遊付現金回饋券一份"
+     },
+     {
+      "kind": "percent",
+      "value": 10.0,
+      "unit": "%",
+      "quote": "最高享10%回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿200元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "month",
+      "quote": "每一悠遊付會員回饋上限3份/月"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定通路(新東陽)",
+    "how": "悠遊付會員持記名悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本通路優惠總限量1,000份/月，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1000,
+    "quota_quote": "本通路優惠限量1,000份/月",
+    "review": [
+     "子活動名稱不在原文中：喜互惠"
+    ],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 24.0,
+      "unit": "元",
+      "quote": "享指定通路(喜互惠生鮮超市)24元悠遊付現金回饋券一份"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿300元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "month",
+      "quote": "每一悠遊付會員回饋上限3份/月"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定通路(喜互惠生鮮超市)",
+    "how": "悠遊付會員持記名悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本通路優惠限量1,000份/月，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "喜美超市",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 1000,
+    "quota_quote": "本通路優惠總限量1,000份/月",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 24.0,
+      "unit": "元",
+      "quote": "享指定通路(喜美超市)24元悠遊付現金回饋券一份"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿300元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "month",
+      "quote": "每一悠遊付會員回饋上限3份/月"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定通路(喜美超市)",
+    "how": "悠遊付會員持記名悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本通路優惠總限量1,000份/月，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "小北百貨",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 6000,
+    "quota_quote": "本通路優惠總限量6,000份/月",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 24.0,
+      "unit": "元",
+      "quote": "享指定通路(小北百貨)24元悠遊付現金回饋券一份"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿300元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "份",
+      "per": "month",
+      "quote": "每一悠遊付會員回饋上限3份/月"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "指定通路(小北百貨)",
+    "how": "悠遊付會員持記名悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本通路優惠總限量6,000份/月，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 8000,
+    "quota_quote": "本指定通路優惠總限量8,000份",
+    "review": [
+     "子活動名稱不在原文中：萬家福"
+    ],
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 50.0,
+      "unit": "元",
+      "quote": "享50元現折優惠"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 599,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿599元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆回饋上限50元"
+     },
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "week",
+      "quote": "每週每卡限回饋一份"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "萬家福(量販店型)",
+    "how": "持悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本指定通路優惠總限量8,000份，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "元大銀行加碼活動詳情",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 6000,
+    "quota_quote": "本指定通路優惠總限量6,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50.0,
+      "unit": "元",
+      "quote": "加贈50元悠遊付現金回饋券"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 599,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿599元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆回饋上限50元"
+     },
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "week",
+      "quote": "每週每卡限回饋一份"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "萬家福(量販店型)",
+    "how": "悠遊付會員持指定元大銀行悠遊聯名卡",
+    "limited": "yes",
+    "limited_quote": "本指定通路優惠總限量6,000份，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "樂家康/",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 30000,
+    "quota_quote": "本指定通路優惠總限量30,000份",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 24.0,
+      "unit": "元",
+      "quote": "享24元現折優惠"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 299,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿299元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 24,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆回饋上限24元"
+     },
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "week",
+      "quote": "每週每卡限回饋一份"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "樂家康/MiaCbon(超市店型)",
+    "how": "持悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": "yes",
+    "limited_quote": "本指定通路優惠總限量30,000份，送完為止",
+    "sold_out": []
+   },
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": 7500,
+    "quota_quote": "本通路優惠總限量7,500份",
+    "review": [
+     "子活動名稱不在原文中：義美"
+    ],
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 50.0,
+      "unit": "點",
+      "quote": "送義美紅利點數50點"
+     },
+     {
+      "kind": "percent",
+      "value": 5.0,
+      "unit": "%",
+      "quote": "最高享5%回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 500,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿500元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "day",
+      "quote": "每一義美會員每日限贈一份"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "義美門市",
+    "how": "「義美會員」持悠遊卡、悠遊聯名卡、Debit卡、敬老卡、愛心卡",
+    "limited": "yes",
+    "limited_quote": "本通路優惠總限量7,500份，送完為止",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://easywallet.easycard.com.tw/benefit",
+  "review": [],
+  "content_hash": "cbcbe310d361db5f",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -4957,7 +5478,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "acb4d2fd4b3983f8",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -5070,7 +5591,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "9141f5698d1faf60",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -5277,7 +5798,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "de283b63155b1f6c",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -5448,7 +5969,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "91400f7bd5561b92",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -5521,7 +6042,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "86d764ef2a08489b",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -5604,7 +6125,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "8556ff4ca8e3797b",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -5669,7 +6190,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "a9032829f5155f89",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -5854,7 +6375,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "bcc0863585304327",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -5977,7 +6498,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "903ed233abbe16e2",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -6486,7 +7007,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "9210a1d4f4c79cd1",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -6596,74 +7117,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "16d8cd36e2ee2912",
-  "observed_at": "2026-12-30T09:20:29+08:00",
-  "stale": false
- },
- {
-  "id": "easywallet-c4b18b43f2",
-  "provider_id": "easywallet",
-  "provider_name": "悠遊付",
-  "title": "王道新戶綁悠遊付消費扣款3筆送500元 指定行動支付最高12.8%現金回饋",
-  "aliases": [],
-  "url": "https://easywallet.easycard.com.tw/benefit/content?id=1793608330",
-  "period_start": "2026-11-01",
-  "period_end": "2026-12-30",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "首次透過悠遊付指定連結成功開立王道銀行帳戶，並於帳戶啟用後30天內使用悠遊付綁定該帳戶消費扣款不限金額滿3筆",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 850,
-    "quota_quote": "本活動限前850名帳戶啟用之客戶參加",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 500.0,
-      "unit": "元",
-      "quote": "享新台幣500元現金回饋至王道銀行帳戶"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 3,
-      "unit": "筆",
-      "per": "campaign",
-      "quote": "消費扣款不限金額滿3筆"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "次",
-      "per": "campaign",
-      "quote": "每一悠遊付會員限回饋乙次"
-     }
-    ],
-    "new_users_only": "yes",
-    "new_users_quote": "首次透過悠遊付指定連結成功開立王道銀行帳戶",
-    "where": "",
-    "how": "使用悠遊付綁定該帳戶消費扣款",
-    "limited": "yes",
-    "limited_quote": "本活動限前850名帳戶啟用之客戶參加，額滿將於王道銀行官網公告",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://easywallet.easycard.com.tw/benefit",
-  "review": [],
-  "content_hash": "c41134f4a168dc7a",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -6730,7 +7184,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "f983ea6bef3b127c",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -7070,7 +7524,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "17a895fd73c96655",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -7208,7 +7662,143 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "e08caa1f80298680",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
+  "stale": false
+ },
+ {
+  "id": "easywallet-d53777d5d3",
+  "provider_id": "easywallet",
+  "provider_name": "悠遊付",
+  "title": "7-ELEVEN悠遊付錢包/帳戶滿百4% 7號領券滿額最高回饋13%",
+  "aliases": [],
+  "url": "https://easywallet.easycard.com.tw/benefit/content?id=1796739798",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "required",
+  "registration_quote": "請於悠遊付APP指定領券頁面點擊「立即領取」，即可獲得「7-ELEVEN滿額回饋7%」悠遊付現金回饋券 1張",
+  "offers": [
+   {
+    "name": "",
+    "slots": [
+     {
+      "start": "2027-01-07T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "活動期間每月7號(含)起開放領券",
+       "url": "https://easywallet.easycard.com.tw/benefit/content?id=1796739798"
+      }
+     },
+     {
+      "start": "2027-02-07T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "活動期間每月7號(含)起開放領券",
+       "url": "https://easywallet.easycard.com.tw/benefit/content?id=1796739798"
+      }
+     },
+     {
+      "start": "2027-03-07T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "活動期間每月7號(含)起開放領券",
+       "url": "https://easywallet.easycard.com.tw/benefit/content?id=1796739798"
+      }
+     }
+    ],
+    "rules": [
+     "活動期間每月7號(含)起開放領券",
+     "所領取之現金回券使用效期至開放領券當月月底止"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "每戶每月限領1張",
+    "order": "register_before_spend",
+    "order_quote": "請於付款前再次確認現金回饋券狀態",
+    "quota": 2200,
+    "quota_quote": "每月用券限量2,200張",
+    "review": [
+     "登錄時間為相對規則（例如消費後幾日內），沒有固定時點"
+    ],
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 4.0,
+      "unit": "%",
+      "quote": "單筆滿100元(含)以上享4%悠遊付回饋金"
+     },
+     {
+      "kind": "coupon",
+      "value": 7.0,
+      "unit": "%",
+      "quote": "單筆滿777元享7%回饋，每券回饋上限70元"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿100元(含)以上享4%悠遊付回饋金"
+     },
+     {
+      "amount": 777,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿777元享7%回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "month",
+      "quote": "每月每戶回饋上限1,000元"
+     },
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "month",
+      "quote": "每戶每月限領1張"
+     },
+     {
+      "amount": 70,
+      "unit": "元",
+      "per": "txn",
+      "quote": "每券回饋上限70元"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "於7-ELEVEN門市消費",
+    "how": "使用悠遊付錢包或綁定銀行帳戶",
+    "limited": "yes",
+    "limited_quote": "每月用券限量2,200張，用完即額滿",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://easywallet.easycard.com.tw/benefit",
+  "review": [],
+  "content_hash": "8884eed234b9ea0f",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -7281,7 +7871,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "fc2506d025fe054a",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -8099,7 +8689,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "ff76aa73594ea5c5",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -8280,7 +8870,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "44ac91f9b3fe17f8",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -8340,7 +8930,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "1fc36840aa50bd44",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -8576,7 +9166,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "d5f158224c810ddb",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -8755,7 +9345,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "7b44a58adae307ca",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -8980,7 +9570,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "c77ad854c39bc211",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -9040,7 +9630,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "2c24c5fbb08f39d6",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -9112,7 +9702,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "c8d93473e0d478a1",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -9172,7 +9762,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "85181e02d3c15b9f",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -9287,7 +9877,7 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "f1fe8d192db34ba7",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -9437,7 +10027,74 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "1de754a98dbb54be",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
+  "stale": false
+ },
+ {
+  "id": "easywallet-fa361d8a8d",
+  "provider_id": "easywallet",
+  "provider_name": "悠遊付",
+  "title": "週五會員日 滿百筆筆最高回饋5%",
+  "aliases": [],
+  "url": "https://easywallet.easycard.com.tw/benefit/content?id=1797306154",
+  "period_start": "2027-01-01",
+  "period_end": "2027-03-26",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "活動期間使用悠遊付消費之人，視同參加本活動，為活動參加人",
+  "offers": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "每日回饋總金額50萬元",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 2.0,
+      "unit": "%",
+      "quote": "單筆滿100元享2%回饋金"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿100元享2%回饋金"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "week",
+      "quote": "每週五每戶回饋上限100元"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "本活動扣款交易不限定通路",
+    "how": "悠遊付會員使用悠遊付錢包、綁定銀行帳戶或綁定信用卡扣款交易",
+    "limited": "yes",
+    "limited_quote": "每日回饋總金額50萬元，先扣款先得回饋，額滿即止",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://easywallet.easycard.com.tw/benefit",
+  "review": [],
+  "content_hash": "20b6b53b1fec3c4f",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  },
  {
@@ -9504,7 +10161,73 @@
   "portal_url": "https://easywallet.easycard.com.tw/benefit",
   "review": [],
   "content_hash": "4eeaff5f332e9912",
-  "observed_at": "2026-12-30T09:20:29+08:00",
+  "observed_at": "2026-12-31T09:17:23+08:00",
+  "stale": false
+ },
+ {
+  "id": "easywallet-ff6777b478",
+  "provider_id": "easywallet",
+  "provider_name": "悠遊付",
+  "title": "悠遊付逢1生活繳費享筆筆加碼2%回饋",
+  "aliases": [],
+  "url": "https://easywallet.easycard.com.tw/benefit/content?id=1797304516",
+  "period_start": "2027-01-11",
+  "period_end": "2027-03-31",
+  "category": "",
+  "terms_source": "official",
+  "external_url": "",
+  "is_offer": "yes",
+  "registration": "not_required",
+  "registration_quote": "(活動期間使用悠遊付繳納生活繳費之人，視同參加本活動，為活動參加人)",
+  "offers": [
+   {
+    "name": "",
+    "slots": [],
+    "rules": [],
+    "reregister": "unknown",
+    "reregister_quote": "",
+    "order": "unknown",
+    "order_quote": "",
+    "quota": null,
+    "quota_quote": "每日回饋總金額上限12萬元",
+    "review": [],
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 2.0,
+      "unit": "%",
+      "quote": "即享每筆加碼2%回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "day",
+      "quote": "每日每悠遊付帳戶回饋上限50元"
+     },
+     {
+      "amount": 120000,
+      "unit": "元",
+      "per": "day",
+      "quote": "每日回饋總金額上限12萬元"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "透過悠遊付APP首頁點選「生活繳費」進入頁面，繳納水費、電費、瓦斯費、電信費、有線電視費、國民年金、健保費、學雜費、停車費、交通違規罰鍰、台北市聯合醫院醫療費、台北市國/社宅租金維管費",
+    "how": "生活繳費適用悠遊付錢包或悠遊付綁定之銀行帳戶、綁定玉山/台新信用卡支付",
+    "limited": "yes",
+    "limited_quote": "先扣款先得回饋，額滿即止",
+    "sold_out": []
+   }
+  ],
+  "title_sold_out": [],
+  "portal_url": "https://easywallet.easycard.com.tw/benefit",
+  "review": [],
+  "content_hash": "9cc8880f890d792c",
+  "observed_at": "2026-12-31T09:17:23+08:00",
   "stale": false
  }
 ]

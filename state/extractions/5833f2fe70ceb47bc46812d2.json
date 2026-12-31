@@ -1,0 +1,71 @@
+{
+ "key": "5833f2fe70ceb47bc46812d2",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-31T01:19:21+00:00",
+ "title": "一指乾坤‧台灣Pay你遊故宮 消費回饋好運通",
+ "duration_ms": 4837,
+ "cost_usd": 0.065531,
+ "usage": {
+  "input": 2,
+  "output": 530,
+  "cache_creation": 14812,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "用戶於活動地點單筆消費不限金額可享15%現金回饋"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "用戶於活動地點單筆消費不限金額可享15%現金回饋"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 15,
+      "unit": "%",
+      "quote": "單筆消費不限金額可享15%現金回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "campaign",
+      "quote": "每一金融卡/帳戶於活動期間內回饋上限最高以新臺幣(以下同)300元為限"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "國立故宮博物院售票處(含人工售票、自助售票機台及線上售票網站https://npm.fonticket.com/。)",
+    "how": "以「台灣Pay」進行支付(限金融卡/帳戶)",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動回饋總金額上限110萬元"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "本活動回饋總金額上限110萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

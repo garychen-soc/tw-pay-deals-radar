@@ -1,0 +1,127 @@
+{
+ "key": "acb6934e5c8dc91143aba4f7",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-31T01:19:15+00:00",
+ "title": "歡慶桃捷「TWQR乘車碼」上線，全台捷運首乘免費搭",
+ "duration_ms": 10255,
+ "cost_usd": 0.09220800000000001,
+ "usage": {
+  "input": 2,
+  "output": 1016,
+  "cache_creation": 20511,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "立享當月「首筆」以「TWQR乘車碼」支付車資100%之回饋金"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "使用參與金融機構付款錢包之「TWQR乘車碼」支付車資，並扣款成功者，立享當月「首筆」以「TWQR乘車碼」支付車資100%之回饋金"
+  },
+  "subs": [
+   {
+    "name": "活動一:",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 100,
+      "unit": "%",
+      "quote": "立享當月「首筆」以「TWQR乘車碼」支付車資100%之回饋金"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "month",
+      "quote": "每一綁定「TWQR乘車碼」之帳戶每月限回饋乙次"
+     },
+     {
+      "amount": 100000,
+      "unit": "元",
+      "per": "month",
+      "quote": "每月最高回饋以10萬元為限"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "活動期間用戶搭乘桃園捷運",
+    "how": "使用參與金融機構付款錢包之「TWQR乘車碼」支付車資",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動回饋總金額上限新台幣60萬元"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "本活動回饋總金額上限新台幣60萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "活動二:",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 100,
+      "unit": "%",
+      "quote": "立享當月「首筆」以「TWQR乘車碼」支付車資100%之回饋金"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "month",
+      "quote": "每一綁定「TWQR乘車碼」之帳戶每月限回饋乙次"
+     },
+     {
+      "amount": 100000,
+      "unit": "元",
+      "per": "month",
+      "quote": "每月最高回饋以10萬元為限"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "用戶搭乘臺北捷運、新北捷運、台中捷運、高雄捷運(含輕軌)",
+    "how": "使用參與金融機構付款錢包之「TWQR乘車碼」支付車資",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動回饋總金額上限新台幣60萬元"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "本活動回饋總金額上限新台幣60萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

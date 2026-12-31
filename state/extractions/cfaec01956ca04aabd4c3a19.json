@@ -1,0 +1,71 @@
+{
+ "key": "cfaec01956ca04aabd4c3a19",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-31T01:19:11+00:00",
+ "title": "鮮花美玉好手藝 建國商圈20%消費祭",
+ "duration_ms": 6262,
+ "cost_usd": 0.08408,
+ "usage": {
+  "input": 2,
+  "output": 524,
+  "cache_creation": 19709,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "用戶於活動地點單筆消費不限金額可享20%現金回饋"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "用戶於活動地點單筆消費不限金額可享20%現金回饋"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 20,
+      "unit": "%",
+      "quote": "可享20%現金回饋"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "campaign",
+      "quote": "每一金融卡/帳戶於活動期間內回饋上限最高以新臺幣(以下同)1,000元為限"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "台北市建國假日花市、玉市及藝文特區受理「台灣Pay」交易支付之指定攤商",
+    "how": "以「台灣Pay」QRCode掃碼支付(限金融卡/帳戶)",
+    "limited": {
+     "value": "yes",
+     "quote": "本活動回饋總金額上限50萬元"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "本活動回饋總金額上限50萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

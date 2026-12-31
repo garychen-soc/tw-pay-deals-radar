@@ -1,0 +1,78 @@
+{
+ "key": "0ff2068b8c062047e91f5471",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2026-12-31T01:19:40+00:00",
+ "title": "週五會員日 滿百筆筆最高回饋5%",
+ "duration_ms": 5811,
+ "cost_usd": 0.07168699999999999,
+ "usage": {
+  "input": 2,
+  "output": 538,
+  "cache_creation": 16331,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆滿100元享2%回饋金，每週五每戶回饋上限100元"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間使用悠遊付消費之人，視同參加本活動，為活動參加人"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 2,
+      "unit": "%",
+      "quote": "單筆滿100元享2%回饋金"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿100元享2%回饋金"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "week",
+      "quote": "每週五每戶回饋上限100元"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "本活動扣款交易不限定通路",
+    "how": "悠遊付會員使用悠遊付錢包、綁定銀行帳戶或綁定信用卡扣款交易",
+    "limited": {
+     "value": "yes",
+     "quote": "每日回饋總金額50萬元，先扣款先得回饋，額滿即止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "每日回饋總金額50萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
