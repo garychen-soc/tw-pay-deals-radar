@@ -1,0 +1,286 @@
+{
+ "key": "b6da9f7daa18b41bd5592ad2",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:54:08+00:00",
+ "title": "天天領好券 悠遊付最高回饋20%",
+ "duration_ms": 15139,
+ "cost_usd": 0.08249899999999999,
+ "usage": {
+  "input": 2,
+  "output": 2348,
+  "cache_creation": 14509,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "至指定通路以悠遊付消費享最高20%回饋"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "悠遊付會員於指定領券頁面可領取下列各主題之現金回饋券"
+  },
+  "subs": [
+   {
+    "name": "【逛街趣】",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5,
+      "unit": "%",
+      "quote": "指定百貨消費滿額享5%"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定百貨",
+    "how": "以悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【美妝購】",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 10,
+      "unit": "%",
+      "quote": "指定藥妝消費滿額享10%"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定藥妝",
+    "how": "以悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【開心喝】",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 20,
+      "unit": "%",
+      "quote": "指定手搖消費滿額享20%"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定手搖",
+    "how": "以悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【吃好料】",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 8,
+      "unit": "%",
+      "quote": "指定餐廳消費滿額享8%"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定餐廳",
+    "how": "以悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【補貨日】",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 8,
+      "unit": "%",
+      "quote": "指定超市消費滿額享8%"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定超市",
+    "how": "以悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【油好康】",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5,
+      "unit": "%",
+      "quote": "指定加油消費滿額享5%"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定加油",
+    "how": "以悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【瘋網購】",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 300,
+      "unit": "元",
+      "quote": "指定電商消費滿額享$300"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "指定電商",
+    "how": "以悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "現金回饋券有用券數量上限，用完即額滿"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "key": "2642061a71120b45047492a8",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:53:43+00:00",
+ "title": "悠遊卡生活購物嗶計畫 週三萬家福/樂家康/Mia Cbon消費滿額享最高回饋8%",
+ "duration_ms": 10172,
+ "cost_usd": 0.080009,
+ "usage": {
+  "input": 2,
+  "output": 1321,
+  "cache_creation": 16454,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆消費滿599元(含)以上者，享50元現折優惠"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間使用悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)於萬家福、樂家康與Mia Cbon消費滿額之人，視同參加本活動"
+  },
+  "subs": [
+   {
+    "name": "萬家福(量販店型)",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 50,
+      "unit": "元",
+      "quote": "單筆消費滿599元(含)以上者，享50元現折優惠"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 599,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿599元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "week",
+      "quote": "每週每卡限回饋一份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "萬家福(量販店型)",
+    "how": "持悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": {
+     "value": "yes",
+     "quote": "本指定通路優惠總限量8,000份，送完為止"
+    },
+    "quota": {
+     "seats": 8000,
+     "quote": "本指定通路優惠總限量8,000份"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "悠遊付會員持指定元大銀行悠遊聯名卡至萬家福(量販店型)加碼",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "加贈50元悠遊付現金回饋券"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 599,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿599元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "week",
+      "quote": "每週每卡限回饋一份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "萬家福(量販店型)",
+    "how": "悠遊付會員持指定元大銀行悠遊聯名卡",
+    "limited": {
+     "value": "yes",
+     "quote": "本指定通路優惠總限量6,000份，送完為止"
+    },
+    "quota": {
+     "seats": 6000,
+     "quote": "本指定通路優惠總限量6,000份"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "樂家康/MiaCbon(超市店型)",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 24,
+      "unit": "元",
+      "quote": "享24元現折優惠"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 299,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿299元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "week",
+      "quote": "每週每卡限回饋一份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "樂家康/Mia Cbon(超市店型)",
+    "how": "持悠遊卡(包含悠遊聯名卡、Debit卡、敬老卡、愛心卡)",
+    "limited": {
+     "value": "yes",
+     "quote": "本指定通路優惠總限量30,000份，送完為止"
+    },
+    "quota": {
+     "seats": 30000,
+     "quote": "本指定通路優惠總限量30,000份"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

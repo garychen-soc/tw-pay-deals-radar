@@ -1,0 +1,64 @@
+{
+ "key": "680ce4ef50fd695ffe95123a",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:55:53+00:00",
+ "title": "歲末送暖公益企劃",
+ "duration_ms": 4666,
+ "cost_usd": 0.073659,
+ "usage": {
+  "input": 2,
+  "output": 410,
+  "cache_creation": 17144,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "若選擇使用「台新街口豬富卡」付款，筆筆享 1% 街口幣回饋無上限！"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "若選擇使用「台新街口豬富卡」付款，筆筆享 1% 街口幣回饋無上限！"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1,
+      "unit": "%",
+      "quote": "筆筆享 1% 街口幣回饋無上限"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "若選擇使用「台新街口豬富卡」付款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

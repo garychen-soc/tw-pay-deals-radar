@@ -57,7 +57,7 @@
   "review": [],
   "content_hash": "a30dd3b348ab14cd",
   "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "pipay-6ce02b1fe7",
@@ -138,7 +138,7 @@
   "review": [],
   "content_hash": "1d98c7e8a5254bab",
   "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "pipay-d47f14c7a3",
@@ -333,7 +333,7 @@
   ],
   "content_hash": "383d39b5c60ecead",
   "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
+  "stale": true
  },
  {
   "id": "pipay-ea89896fc1",
@@ -554,6 +554,6 @@
   ],
   "content_hash": "fb495abec57f465e",
   "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
+  "stale": true
  }
 ]

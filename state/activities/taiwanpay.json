@@ -1,58 +1,5 @@
 [
  {
-  "id": "taiwanpay-035be20345",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "台灣Pay跨行轉帳免手續費",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KF2XT3YTA116DDTAMGYM683G",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "活動期間透過參與金融機構「行動銀行」APP或「台灣行動支付」APP以「台灣Pay」QR Code掃碼進行轉帳，享免手續費。",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "other",
-      "value": null,
-      "unit": "other",
-      "quote": "以「台灣Pay」QR Code掃碼進行轉帳，享免手續費。"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "參與金融機構「行動銀行」APP或「台灣行動支付」APP",
-    "how": "以「台灣Pay」QR Code掃碼進行轉帳",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "826874960b3baa4d",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
   "id": "taiwanpay-036ccbb4bc",
   "provider_id": "taiwanpay",
   "provider_name": "台灣Pay",
@@ -139,7 +86,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "f8cff8071e48cf28",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -199,7 +146,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "21c883b9fee68ae6",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -259,7 +206,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "30dcc9bec4f68b00",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -319,7 +266,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "777a82d87fa282dc",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -398,7 +345,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "a1265cc2864d6419",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -477,7 +424,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "56a9d7b6d2ff1a2d",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -537,7 +484,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "65cb5d84a4191939",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -610,7 +557,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "8912a1977870109a",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -689,7 +636,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "dac97c7cd830928e",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -755,7 +702,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "1be8cc8f72652647",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -821,7 +768,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "85b2db36b720ec13",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -888,7 +835,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "35f7521bcc8863cd",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -941,225 +888,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "063ed80b900c85f5",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-524f691a7c",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "Autopass麻吉神助攻 用台灣Pay加油停車享20%回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KVZ2VVMHRVYN8583BTGMHTWB",
-  "period_start": "2026-06-29",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)進行支付，單筆消費不限金額享20%回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限110萬元，額滿為止",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "percent",
-      "value": 20.0,
-      "unit": "%",
-      "quote": "單筆消費不限金額享20%回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 800,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆交易回饋金上限800元"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "指定Autopass合作之加油站與停車場",
-    "how": "以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限110萬元，額滿為止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "cb2fcd2fdb0c539d",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-5692fe434b",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "大稻埕迪化商圈 Pay你吃喝玩樂 享20%回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KFN1089QDKBZFN388KPDWVSW",
-  "period_start": "2026-04-20",
-  "period_end": "2026-12-31",
-  "category": "條碼支付",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點消費，以「台灣Pay」掃碼支付，單筆結帳不限金額，可享20%回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "回饋總金額上限60萬元",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "percent",
-      "value": 20.0,
-      "unit": "%",
-      "quote": "可享20%回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 1000,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "每金融卡/帳戶/信用卡於活動期間回饋最高以新臺幣(以下同)1,000元為限"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "大稻埕、迪化商圈 (參與店家資訊詳第一銀行官網)",
-    "how": "以「台灣Pay」掃碼支付",
-    "limited": "yes",
-    "limited_quote": "回饋總金額上限60萬元，如達回饋總金額上限，即停止回饋",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "f426d0681b5e75f0",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-5d4c1aecd6",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "(活動額滿)長春商圈X台灣Pay消費20%回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KKK5WA82PMVAF6HVZ0W14ZX6",
-  "period_start": "2026-03-16",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "單筆不限消費金額可享20%現金回饋(非即時回饋，小數點後四捨五入)",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限47萬元",
-    "review": [
-     "額滿引句不在原文中：活動額滿"
-    ],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 20.0,
-      "unit": "%",
-      "quote": "單筆不限消費金額可享20%現金回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 1000,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "於活動期間每一金融卡號/帳戶最高回饋上限新臺幣(以下同)1,000元"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "台北市長春市場及鄰近路、街、道受理「台灣Pay」交易支付之指定店家",
-    "how": "以「台灣 Pay」QR Code 掃碼支付 (限金融卡/帳戶)",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限47萬元，如達回饋總金額上限，即停止回饋",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [
-   {
-    "scope_label": "",
-    "scope_start": null,
-    "scope_end": null,
-    "source": "title",
-    "evidence": {
-     "quote": "(活動額滿)長春商圈X台灣Pay消費20%回饋",
-     "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KKK5WA82PMVAF6HVZ0W14ZX6"
-    }
-   }
-  ],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "ff1808965de98f9f",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-647404129f",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "日本PayPay在台灣也能通！",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KPAYG3J6FN72P4F1NJHSNJTP",
-  "period_start": "2026-04-27",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "image",
-  "external_url": "",
-  "is_offer": "unknown",
-  "registration": "unknown",
-  "registration_quote": "",
-  "offers": [],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [
-   "官方頁面沒有可讀的條款文字（多半是圖片），請直接查看活動頁"
-  ],
-  "content_hash": "868549d5664a0227",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1219,7 +948,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "63c3b54da414b976",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1290,138 +1019,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "b2e6673d4038ab34",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-72123935b4",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "(活動額滿)TWQR玩澎湖，10%加碼帶回家",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KY4P1JMN4AEF403FYC7AZGPA",
-  "period_start": "2026-09-01",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動地點使用掃碼支付，單筆消費不限金額可享10%回饋現金或點數",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限10萬元，額滿為止",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "other",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "單筆消費不限金額可享10%回饋現金或點數"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 500,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "活動期間每一金融卡/帳戶、電子支付帳戶最高回饋500元等值點數或現金"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "澎湖地區標示TWQR店之家",
-    "how": "使用掃碼支付",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限10萬元，額滿為止，並公告於合作金庫官網",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [
-   {
-    "scope_label": "",
-    "scope_start": null,
-    "scope_end": null,
-    "source": "title",
-    "evidence": {
-     "quote": "(活動額滿)TWQR玩澎湖，10%加碼帶回家",
-     "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KY4P1JMN4AEF403FYC7AZGPA"
-    }
-   }
-  ],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "a35c26f1c02f011a",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-76af489b4b",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "老少咸宜作伙台灣Pay！華西街×師大商圈享20%回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KY4NSMDTNPBDFSGRJSYJETSM",
-  "period_start": "2026-09-15",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "活動期間至活動地點消費，使用「台灣Pay」(限金融卡/帳戶)以QR Code掃碼支付成功，單筆消費不限金額享20%現金回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額47萬元為上限",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 20.0,
-      "unit": "%",
-      "quote": "單筆消費不限金額享20%現金回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆交易回饋金上限新臺幣(以下同)300元"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "臺北市華西街商圈、臺北市師大龍泉商圈內受理「台灣Pay」之攤商店家",
-    "how": "使用「台灣Pay」(限金融卡/帳戶)以QR Code掃碼支付成功",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額47萬元為上限，額滿為止，並公告於兆豐銀行官網。",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "aa1e19cebc4ae0d1",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1481,80 +1079,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "1e60cb2611835476",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-7d2d0585a2",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "(活動額滿)暢遊馬祖享回饋，TWQR馬上Pay",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KY4P2NSY924DGFRPK4AS6GGR",
-  "period_start": "2026-09-01",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點掃碼支付，單筆消費不限金額享10%現金回饋或點數回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限30萬元",
-    "review": [
-     "額滿引句不在原文中：(活動額滿)"
-    ],
-    "rewards": [
-     {
-      "kind": "percent",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "單筆消費不限金額享10%現金回饋或點數回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 500,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣(以下同)500元現金或等值點數"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "連江縣(馬祖)地區標示TWQR店家",
-    "how": "於活動地點消費，進行掃碼支付",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限30萬元，額滿為止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [
-   {
-    "scope_label": "",
-    "scope_start": null,
-    "scope_end": null,
-    "source": "title",
-    "evidence": {
-     "quote": "(活動額滿)暢遊馬祖享回饋，TWQR馬上Pay",
-     "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KY4P2NSY924DGFRPK4AS6GGR"
-    }
-   }
-  ],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "c58d04455a94459a",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1614,7 +1139,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "c2276dfdb264aa8c",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1674,67 +1199,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "26193abc311c32be",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-9e6fab0591",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "來逛樂華夜市樂享10%回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KFZ9JVYJGQ9N9A1JRW69SF15",
-  "period_start": "2026-02-01",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間於活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)，單筆消費不限金額可享10%現金回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限30萬元",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "單筆消費不限金額可享10%現金回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費回饋上限新台幣(以下同)300元"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "新北市「樂華夜市商圈」受理「台灣Pay」交易之指定店家",
-    "how": "以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限30萬元，如達回饋金額上限，即停止回饋",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "5d87ed4b70a344e7",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1794,7 +1259,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "fbf12de052254181",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1854,266 +1319,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "98664840ae44b7c1",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-a3e6462481",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "微風集團【TWQR限定5%超回饋】",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KFMZ3BC9RGC6VX17SKYFTZMS",
-  "period_start": "2026-06-01",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "當日單筆消費達2,000元(含)以上，符合活動資格之用戶將由系統將自動發送【100元微風電子酬賓券】至用戶之會員中",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 100.0,
-      "unit": "元",
-      "quote": "即贈【100元微風電子酬賓券】乙份(可累贈)"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 2000,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿新臺幣(以下同)2,000元(含)以上"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 5,
-      "unit": "份",
-      "per": "txn",
-      "quote": "每筆交易回饋上限5份"
-     },
-     {
-      "amount": 1,
-      "unit": "份",
-      "per": "day",
-      "quote": "每位微風會員每日限獲得乙份【100元微風電子酬賓券】"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "微風南山、微風信義、微風廣場、微風南京、微風松高、微風台北車站、微風臺大醫院、微風中研院受理「iPASS MONEY」及「台灣Pay」交易之櫃位",
-    "how": "出示「iPASS MONEY」或「台灣Pay」付款條碼進行支付",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "fc9fe864944c6839",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-a859dc45fa",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "寧夏夜市愛逮玩 台灣Pay享20%回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KTBEPC9T5BE3J8C4EVX49RFD",
-  "period_start": "2026-07-01",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點消費，使用「台灣 Pay」QR Code掃碼支付成功者，單筆消費不限金額可享20%之現金回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限30萬元",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 20.0,
-      "unit": "%",
-      "quote": "單筆消費不限金額可享20%之現金回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 500,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "活動期間每一金融卡號/帳戶最高回饋500元為限"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "台北寧夏觀光夜市指定店家。",
-    "how": "使用「台灣 Pay」QR Code掃碼支付",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限30萬元，如達回饋總金額上限，即停止回饋",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "e788362298ac7ada",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-a9503447c0",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "Apple Rewards Store Pay你換新機 享10%回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KD77ZWDJ8TWJZC8F3VN9HTZ4",
-  "period_start": "2026-09-21",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "活動期間用戶至Apple Rewards Store電商平台以「台灣 Pay」（限金融卡/帳戶）進行消費，可享單筆交易不限金額10%現金回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限30萬元，額滿為止",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "可享單筆交易不限金額10%現金回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 500,
-      "unit": "元",
-      "per": "unknown",
-      "quote": "每帳戶回饋上限新臺幣500元"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "Apple Rewards Store電商平台",
-    "how": "「台灣 Pay」（限金融卡/帳戶）",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限30萬元，額滿為止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "58b763004a286825",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-ab88f022f0",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "臨江街觀光夜市超給利 台灣Pay單筆享20%現金回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KVZ3X49YBZMK7BVJG5DBPHE9",
-  "period_start": "2026-06-30",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點使用「台灣 Pay」(限金融卡/帳戶)以QR Code掃碼支付成功，單筆消費不限金額享20%現金回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限47萬元",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 20.0,
-      "unit": "%",
-      "quote": "單筆消費不限金額享20%現金回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 300,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆交易回饋金上限新臺幣(以下同)300元"
-     },
-     {
-      "amount": 1000,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "於活動期間每一金融卡號/帳戶最高回饋上限1,000元"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "臨江街觀光夜市商圈內受理「台灣Pay」交易之店家",
-    "how": "以QR Code掃碼支付成功",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限47萬元，額滿為止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "0609e4530df8b25c",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2173,144 +1379,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "4127c60770c3adf8",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-ac92fed6a7",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "(活動額滿)相揪汐止買菜趣 TWQR獨享20%回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25DF97H38K4205DRVJ2VYKJ",
-  "period_start": "2026-10-08",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "於活動期間至活動地點以「台灣Pay」QR Code掃碼支付，單筆消費不限金額可享20%現金回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限435,000元，額滿為止",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 20.0,
-      "unit": "%",
-      "quote": "單筆消費不限金額可享20%現金回饋"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 300,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "每一金融卡號/帳戶活動期間最高回饋新臺幣(以下同)300元為限"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "新北市汐止區秀豐市場、金龍市場、厚德市場、林森市場、汐止觀光夜市，及汐止區農會受理已加入「TWQR」之指定店家",
-    "how": "以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限435,000元，額滿為止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [
-   {
-    "scope_label": "",
-    "scope_start": null,
-    "scope_end": null,
-    "source": "title",
-    "evidence": {
-     "quote": "(活動額滿)相揪汐止買菜趣 TWQR獨享20%回饋",
-     "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25DF97H38K4205DRVJ2VYKJ"
-    }
-   }
-  ],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "ec21c67cb84f1ddc",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-bdfdb6c69c",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "十大商圈掃全支付TWQR單筆不限金額享10%回饋！",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01KPAX7T490S21W51F01QRABCJ",
-  "period_start": "2026-04-15",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動地點掃碼支付，除全支付可享單筆消費不限金額10%全點回饋外",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限300萬元(4月:20萬、5-12月:每月各35萬)",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "points",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "全支付可享單筆消費不限金額10%全點回饋"
-     },
-     {
-      "kind": "other",
-      "value": 10.0,
-      "unit": "%",
-      "quote": "其他參與機構支付採單筆消費不限金額10%回饋現金或等值點數"
-     }
-    ],
-    "min_spends": [],
-    "caps": [
-     {
-      "amount": 50,
-      "unit": "元",
-      "per": "month",
-      "quote": "活動期間每月每帳戶合計最高回饋新臺幣(以下同)50元現金或等值點數"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "10大指定商圈(西門町、永康商圈、淡水老街、士林夜市、逢甲夜市、基隆廟口、迪化街、一中街夜市、羅東夜市、九份老街)全支付標示TWQR之指定店家",
-    "how": "掃碼支付",
-    "limited": "yes",
-    "limited_quote": "本活動回饋總金額上限300萬元(4月:20萬、5-12月:每月各35萬)，額滿為止",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "a669bd4e906e00fc",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2370,7 +1439,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "16cb3fbf64aa3b59",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2430,7 +1499,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "b50e95032103e022",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2503,7 +1572,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "da3fcc44a4ba9b20",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2601,7 +1670,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "0c79bedb6a861c4d",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2661,7 +1730,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "4bd5bdaeb503f7dd",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2721,7 +1790,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "e8eeeb46f614fa4d",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2781,74 +1850,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "dab36d49776de3e1",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-ee4ada1163",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "台灣Pay x MyCard Pay 你一起玩遊戲，享最高 5% 回饋",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25DCMHR2FQ62P0SYB8BY8DR",
-  "period_start": "2026-10-08",
-  "period_end": "2026-12-31",
-  "category": "掃碼支付（TWQR）",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "活動期間內用戶於MyCard網站或MyCard APP，使用「台灣 Pay」(限金融卡/帳戶)付款，單筆消費滿新臺幣(以下同)1,000元(含)以上，可享5%現金回饋",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "本活動回饋總金額上限40萬元，如達回饋總金額上限，即停止回饋",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "cash",
-      "value": 5.0,
-      "unit": "%",
-      "quote": "可享5%現金回饋"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 1000,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆消費滿新臺幣(以下同)1,000元(含)以上"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 50,
-      "unit": "元",
-      "per": "campaign",
-      "quote": "活動期間每一金融卡號/帳戶最高回饋50元"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "MyCard網站或MyCard APP。",
-    "how": "使用「台灣 Pay」(限金融卡/帳戶)付款",
-    "limited": "yes",
-    "limited_quote": "本活動為限量回饋，將依用戶交易時序核算回饋資格",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "18f3202e2e8a5651",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2921,74 +1923,7 @@
   "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
   "review": [],
   "content_hash": "6ce724d429738a3d",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": false
- },
- {
-  "id": "taiwanpay-fe5825a258",
-  "provider_id": "taiwanpay",
-  "provider_name": "台灣Pay",
-  "title": "豐原太平洋百貨刷台灣Pay滿5,000元回饋500元",
-  "aliases": [],
-  "url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event/01M25D39QR8P9X0DACF3WBFGP8",
-  "period_start": "2026-11-12",
-  "period_end": "2026-12-31",
-  "category": "條碼支付",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "用戶於活動期間至活動地點出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": 2200,
-    "quota_quote": "限量2,200份",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "coupon",
-      "value": 500.0,
-      "unit": "元",
-      "quote": "即送「500元太平洋百貨贈品禮券」乙份"
-     }
-    ],
-    "min_spends": [
-     {
-      "amount": 5000,
-      "unit": "元",
-      "per": "day",
-      "quote": "當日全館消費累計滿新臺幣(以下同)5,000元"
-     }
-    ],
-    "caps": [
-     {
-      "amount": 1,
-      "unit": "份",
-      "per": "campaign",
-      "quote": "活動期間每一會員限兌換乙份"
-     }
-    ],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "豐原太平洋百貨(臺中市豐原區復興路2號)指定櫃位",
-    "how": "出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付",
-    "limited": "yes",
-    "limited_quote": "限量2,200份，如達回饋份數上限，活動即終止且停止兌換",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.taiwanpay.com.tw/fisc-tpay/news/event",
-  "review": [],
-  "content_hash": "099ad3d3c33b2f87",
-  "observed_at": "2026-12-31T09:17:23+08:00",
+  "observed_at": "2027-01-01T08:50:09+08:00",
   "stale": false
  }
 ]

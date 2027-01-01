@@ -1,0 +1,78 @@
+{
+ "key": "7f6ac5a2c8f8d70bd0d8454a",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:53:19+00:00",
+ "title": "元大悠遊聯名卡至萬家福單筆滿599元贈50元悠遊付回饋券!",
+ "duration_ms": 5081,
+ "cost_usd": 0.077711,
+ "usage": {
+  "input": 2,
+  "output": 590,
+  "cache_creation": 17707,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "贈全通路50元悠遊付現金回饋券1張，單筆不累贈，每悠遊付會員每月回饋上限3張"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "悠遊付會員持元大銀行悠遊聯名卡至【萬家福】全台實體門市，以悠遊卡功能單筆消費滿599元(含)以上者，贈全通路50元悠遊付現金回饋券1張"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "贈全通路50元悠遊付現金回饋券1張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 599,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿599元(含)以上者"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 3,
+      "unit": "other",
+      "per": "month",
+      "quote": "每悠遊付會員每月回饋上限3張"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "【萬家福】全台實體門市",
+    "how": "悠遊付會員持元大銀行悠遊聯名卡",
+    "limited": {
+     "value": "yes",
+     "quote": "優惠總限量3,000份，送完為止"
+    },
+    "quota": {
+     "seats": 3000,
+     "quote": "優惠總限量3,000份，送完為止"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

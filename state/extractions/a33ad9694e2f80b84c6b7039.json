@@ -1,0 +1,121 @@
+{
+ "key": "a33ad9694e2f80b84c6b7039",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:54:48+00:00",
+ "title": "週三開心喝 悠遊付週週領券享20%",
+ "duration_ms": 6817,
+ "cost_usd": 0.072623,
+ "usage": {
+  "input": 2,
+  "output": 902,
+  "cache_creation": 15655,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "於指定飲料品牌(清心福全、鮮茶道、龜記茗品、茶湯會、天仁釀茶所)以悠遊付消費達門檻享最高20%回饋"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "悠遊付會員於指定領券頁面可領取指定飲料品牌之現金回饋券"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 20,
+      "unit": "%",
+      "quote": "享最高20%回饋"
+     },
+     {
+      "kind": "cash",
+      "value": 20,
+      "unit": "元",
+      "quote": "每券回饋上限20元"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆滿100元可使用本券1張"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 20,
+      "unit": "元",
+      "per": "txn",
+      "quote": "每券回饋上限20元"
+     },
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "week",
+      "quote": "活動期間每券每會員每週限領取1張"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "悠遊付會員於指定領券頁面可領取指定飲料品牌之現金回饋券"
+    },
+    "where": "指定飲料品牌(清心福全、鮮茶道、龜記茗品、茶湯會、天仁釀茶所)",
+    "how": "以悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "每週用券限量350張，用完即額滿"
+    },
+    "quota": {
+     "seats": 350,
+     "quote": "每週用券限量350張"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "活動期間內每週三開放領券",
+      "kind": "other",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": 3,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     },
+     {
+      "quote": "使用效期至開放領券當週之星期日23:59止",
+      "kind": "other",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "活動期間每券每會員每週限領取1張"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "領券後將依照使用本券之交易時間排序提供回饋"
+    }
+   }
+  ]
+ }
+}

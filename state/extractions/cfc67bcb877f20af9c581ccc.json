@@ -1,0 +1,90 @@
+{
+ "key": "cfc67bcb877f20af9c581ccc",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:54:34+00:00",
+ "title": "悠遊康是美，週一滿額最高送120元",
+ "duration_ms": 5214,
+ "cost_usd": 0.067261,
+ "usage": {
+  "input": 2,
+  "output": 613,
+  "cache_creation": 15037,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "單筆消費滿299元(含)以上送「康是美30元現金折價券」"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "每週一持悠遊卡/悠遊聯名卡，以悠遊卡功能扣款單筆消費滿299元(含)以上送「康是美30元現金折價券」"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 30,
+      "unit": "元",
+      "quote": "送「康是美30元現金折價券」"
+     },
+     {
+      "kind": "coupon",
+      "value": 120,
+      "unit": "元",
+      "quote": "最高贈送120元現金折價券"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 299,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆消費滿299元(含)以上"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 4,
+      "unit": "份",
+      "per": "txn",
+      "quote": "單筆消費最高贈送4張"
+     },
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "day",
+      "quote": "每卡每日限享優惠乙次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "康是美實體門市",
+    "how": "持悠遊卡/悠遊聯名卡，以悠遊卡功能扣款",
+    "limited": {
+     "value": "yes",
+     "quote": "總回饋限量6,000張，送完為止"
+    },
+    "quota": {
+     "seats": 6000,
+     "quote": "總回饋限量6,000張"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

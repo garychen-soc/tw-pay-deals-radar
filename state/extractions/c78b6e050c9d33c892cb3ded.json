@@ -1,0 +1,403 @@
+{
+ "key": "c78b6e050c9d33c892cb3ded",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:53:22+00:00",
+ "title": "月級挑戰-筆筆最高3%回饋，升級享最高650元禮遇",
+ "duration_ms": 25689,
+ "cost_usd": 0.141444,
+ "usage": {
+  "input": 2,
+  "output": 3966,
+  "cache_creation": 25445,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "依會員等級享筆筆最高3%悠遊付回饋金、每月最高10次免費提領，更有會員加碼優惠，升級享最高650元禮遇"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "金級、白金級會員完成登錄及投保程序，並經保險公司同意承保者"
+  },
+  "subs": [
+   {
+    "name": "各等級會員專屬優惠",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 1,
+      "unit": "%",
+      "quote": "筆筆回饋1%"
+     },
+     {
+      "kind": "percent",
+      "value": 2,
+      "unit": "%",
+      "quote": "筆筆回饋2%"
+     },
+     {
+      "kind": "percent",
+      "value": 3,
+      "unit": "%",
+      "quote": "筆筆回饋3%"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 3,
+      "unit": "筆",
+      "per": "month",
+      "quote": "累計3筆(含)以上"
+     },
+     {
+      "amount": 10,
+      "unit": "筆",
+      "per": "month",
+      "quote": "累計10筆(含)以上"
+     },
+     {
+      "amount": 20,
+      "unit": "筆",
+      "per": "month",
+      "quote": "累計20筆(含)以上"
+     },
+     {
+      "amount": 2000,
+      "unit": "元",
+      "per": "month",
+      "quote": "累計2,000元(含)以上"
+     },
+     {
+      "amount": 5000,
+      "unit": "元",
+      "per": "month",
+      "quote": "累計5,000元(含)以上"
+     },
+     {
+      "amount": 10000,
+      "unit": "元",
+      "per": "month",
+      "quote": "累計10,000元(含)以上"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "month",
+      "quote": "每戶回饋上限/月\n100元\n150元\n300元"
+     },
+     {
+      "amount": 150,
+      "unit": "元",
+      "per": "month",
+      "quote": "每戶回饋上限/月\n100元\n150元\n300元"
+     },
+     {
+      "amount": 300,
+      "unit": "元",
+      "per": "month",
+      "quote": "每戶回饋上限/月\n100元\n150元\n300元"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "使用悠遊付錢包或綁定銀行帳戶扣款交易",
+    "limited": {
+     "value": "yes",
+     "quote": "每月「會員等級專屬優惠」總回饋金額上限為230萬元"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "每月「會員等級專屬優惠」總回饋金額上限為230萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【銀級、金級、白金級】首次自動儲值送$50",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "「50元全通路現金回饋券」1張"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "unclear",
+      "quote": "「首次自動儲值送$50」活動每會員限回饋一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "該帳戶從未有自動儲值交易紀錄"
+    },
+    "where": "",
+    "how": "於當月開啟自動儲值功能且完成首次不限金額之自動儲值交易",
+    "limited": {
+     "value": "yes",
+     "quote": "每月限量前2,000名"
+    },
+    "quota": {
+     "seats": 2000,
+     "quote": "每月限量前2,000名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【金級會員】生活繳費滿額送$100",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 100,
+      "unit": "元",
+      "quote": "「100元指定電商現金回饋券」1張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 2000,
+      "unit": "元",
+      "per": "month",
+      "quote": "累計交易金額達2,000元(含)以上"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "month",
+      "quote": "「金級會員生活繳費滿額」活動每會員每月限回饋一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "使用悠遊付錢包或綁定銀行帳戶扣款完成生活繳費",
+    "limited": {
+     "value": "yes",
+     "quote": "每月限量前10,000名"
+    },
+    "quota": {
+     "seats": 10000,
+     "quote": "每月限量前10,000名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【金級會員】乘車碼搭乘滿11趟送$25",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 25,
+      "unit": "元",
+      "quote": "「25元指定早餐現金回饋券」1張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 11,
+      "unit": "次",
+      "per": "month",
+      "quote": "使用悠遊付乘車碼累計滿11趟之不含0元扣款交易"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "month",
+      "quote": "「金級會員乘車碼搭乘滿趟」活動每會員每月限回饋一次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "使用悠遊付乘車碼",
+    "limited": {
+     "value": "yes",
+     "quote": "每月限量前1,800名"
+    },
+    "quota": {
+     "seats": 1800,
+     "quote": "每月限量前1,800名"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【白金級會員】停車/加油加碼3%",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 3,
+      "unit": "%",
+      "quote": "享筆筆加碼3%悠遊付回饋金"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 200,
+      "unit": "元",
+      "per": "month",
+      "quote": "每戶每月加碼回饋上限200元"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "在指定停車場、加油站",
+    "how": "使用悠遊付錢包或綁定銀行帳戶扣款交易",
+    "limited": {
+     "value": "yes",
+     "quote": "「白金級停車/加油加碼3%」每月總回饋金額上限為8萬元"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "「白金級停車/加油加碼3%」每月總回饋金額上限為8萬元"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【白金級會員】生日禮$100",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 100,
+      "unit": "元",
+      "quote": "「100元全通路現金回饋券」1張"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【金級、白金級】享萬元保障（須符合投保資格，並經保險公司同意承保）",
+    "rewards": [
+     {
+      "kind": "gift",
+      "value": null,
+      "unit": "other",
+      "quote": "可享有富邦科技保險代理人股份有限公司（以下簡稱富邦科技保代）提供之一年期【富邦產物個人資訊安全保障綜合保險】"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "活動期間內，每人限獲贈1份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

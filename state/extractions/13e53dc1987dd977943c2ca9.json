@@ -1,0 +1,80 @@
+{
+ "key": "13e53dc1987dd977943c2ca9",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:56:32+00:00",
+ "title": "看到 PayPay 就用街口",
+ "duration_ms": 4971,
+ "cost_usd": 0.083181,
+ "usage": {
+  "input": 2,
+  "output": 535,
+  "cache_creation": 19212,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "即可享免海外手續費 1.5% + 最高 8% 優惠"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "點擊領取店家優惠券，結帳時出示優惠條碼"
+  },
+  "subs": [
+   {
+    "name": "",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 8,
+      "unit": "%",
+      "quote": "即可享免海外手續費 1.5% + 最高 8% 優惠"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "依指示使用街口支付 APP 並「出示 PayPay 付款碼」結帳",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "點擊領取店家優惠券，結帳時出示優惠條碼",
+      "kind": "other",
+      "is_example": false,
+      "holiday": "none",
+      "start": null,
+      "end": null,
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "點擊領取店家優惠券，結帳時出示優惠條碼"
+    }
+   }
+  ]
+ }
+}

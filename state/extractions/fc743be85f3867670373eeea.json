@@ -1,0 +1,180 @@
+{
+ "key": "fc743be85f3867670373eeea",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:53:08+00:00",
+ "title": "【新光三越】悠遊付新上線 滿額最高贈1200點",
+ "duration_ms": 11692,
+ "cost_usd": 0.07647,
+ "usage": {
+  "input": 2,
+  "output": 1187,
+  "cache_creation": 15895,
+  "cache_read": 5080
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "活動期間於新光三越百貨使用悠遊付消費當日單筆滿100元贈100點skm points 1份"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "活動期間新加入新光三越會員，並輸入指定序號【easy2026】，即可獲得100點skm points 1份"
+  },
+  "subs": [
+   {
+    "name": "首筆消費禮",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 100,
+      "unit": "點",
+      "quote": "單筆滿100元贈100點skm points 1份"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "消費當日單筆滿100元贈100點skm points 1份"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "每戶限贈1份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "活動期間於新光三越百貨使用悠遊付消費",
+    "how": "使用悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "全台總限量20,000份"
+    },
+    "quota": {
+     "seats": 20000,
+     "quote": "全台總限量20,000份"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "滿額酬賓禮",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 1000,
+      "unit": "點",
+      "quote": "單筆滿1,888元贈1,000點skm points 1份"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1888,
+      "unit": "元",
+      "per": "txn",
+      "quote": "消費當日單筆滿1,888元贈1,000點skm points 1份"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "每戶限贈1份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "活動期間於新光三越百貨使用悠遊付消費",
+    "how": "使用悠遊付消費",
+    "limited": {
+     "value": "yes",
+     "quote": "全台總限量5,000份"
+    },
+    "quota": {
+     "seats": 5000,
+     "quote": "全台總限量5,000份"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "新會員禮",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 100,
+      "unit": "點",
+      "quote": "即可獲得100點skm points 1份"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "每新光三越新會員限贈1份"
+     }
+    ],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "活動期間新加入新光三越會員，並輸入指定序號【easy2026】"
+    },
+    "where": "",
+    "how": "輸入指定序號【easy2026】",
+    "limited": {
+     "value": "yes",
+     "quote": "全台限量1,000份"
+    },
+    "quota": {
+     "seats": 1000,
+     "quote": "全台限量1,000份"
+    },
+    "sold_out": [
+     {
+      "quote": "【已於12/31(四)額滿】",
+      "scope_label": "",
+      "scope_start": null,
+      "scope_end": null
+     }
+    ],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

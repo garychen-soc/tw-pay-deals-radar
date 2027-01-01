@@ -1,0 +1,128 @@
+{
+ "key": "1da175c2d52f31286239fb9c",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:53:32+00:00",
+ "title": "韓國旅遊｜悠遊付現金回饋最高20%",
+ "duration_ms": 8115,
+ "cost_usd": 0.083011,
+ "usage": {
+  "input": 2,
+  "output": 1122,
+  "cache_creation": 17702,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "活動期間每筆交易享18.5%悠遊付回饋金，每會員每月回饋上限600元悠遊付回饋金。"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間於韓國標示TWQR店家，使用悠遊付付款碼功能消費之人，並以悠遊付錢包或綁定銀行帳戶扣款支付，視同參加活動"
+  },
+  "subs": [
+   {
+    "name": "活動一:筆筆最高20%回饋",
+    "rewards": [
+     {
+      "kind": "cash",
+      "value": 18.5,
+      "unit": "%",
+      "quote": "活動期間每筆交易享18.5%悠遊付回饋金"
+     },
+     {
+      "kind": "percent",
+      "value": 1.5,
+      "unit": "%",
+      "quote": "活動期間享免付1.5%海外交易手續費，合併筆筆最高20%"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 600,
+      "unit": "元",
+      "per": "month",
+      "quote": "每會員每月回饋上限600元悠遊付回饋金"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "悠遊付會員至韓國貼有TWQR標誌之特約店家"
+    },
+    "where": "韓國貼有TWQR標誌之特約店家",
+    "how": "使用悠遊付付款碼功能，並以悠遊付錢包或綁定銀行帳戶扣款支付",
+    "limited": {
+     "value": "yes",
+     "quote": "活動一總回饋金上限1月新臺幣(下同)13萬元，2月15.5萬元，3月13萬元。"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "活動一總回饋金上限1月新臺幣(下同)13萬元，2月15.5萬元，3月13萬元。"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "活動二:遊韓再送$100樂天免稅店券",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 100,
+      "unit": "元",
+      "quote": "即贈「100元韓國樂天免稅店現金回饋券」1張"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆交易金額滿新臺幣100元以上，可獲100元悠遊付回饋金"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "month",
+      "quote": "每會員每月限贈1張"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "悠遊付會員至韓國貼有TWQR標誌之特約店家"
+    },
+    "where": "韓國樂天實體免稅店",
+    "how": "使用悠遊付付款碼功能，並以悠遊付錢包或綁定銀行帳戶扣款支付",
+    "limited": {
+     "value": "yes",
+     "quote": "每月總限量2,000張"
+    },
+    "quota": {
+     "seats": 2000,
+     "quote": "每月總限量2,000張"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

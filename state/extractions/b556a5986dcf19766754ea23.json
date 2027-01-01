@@ -1,0 +1,382 @@
+{
+ "key": "b556a5986dcf19766754ea23",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:55:42+00:00",
+ "title": "嗶桃園市好運卡，享專屬藥妝/生活百貨加碼優惠",
+ "duration_ms": 12453,
+ "cost_usd": 0.082755,
+ "usage": {
+  "input": 2,
+  "output": 2184,
+  "cache_creation": 14983,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "活動期間持桃園市好運卡至桃園市行政區指定藥妝/生活百貨通路，即享專屬加碼優惠"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間持桃園市好運卡至桃園市行政區指定藥妝/生活百貨通路，即享專屬加碼優惠"
+  },
+  "subs": [
+   {
+    "name": "【康是美】",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 100,
+      "unit": "元",
+      "quote": "持好運卡消費享滿千折百"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "unclear",
+      "quote": "持好運卡消費享滿千折百"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "桃園市行政區指定藥妝/生活百貨通路",
+    "how": "持好運卡消費",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【屈臣氏】",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": null,
+      "unit": "other",
+      "quote": "實體門市出示好運卡並加入會員即享指定商品優惠價"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "實體門市",
+    "how": "出示好運卡並加入會員",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【寶雅】",
+    "rewards": [
+     {
+      "kind": "gift",
+      "value": null,
+      "unit": "other",
+      "quote": "即享「新生祝福禮包」"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "yes",
+     "quote": "首次加入POYA寶雅會員"
+    },
+    "where": "",
+    "how": "持好運卡扣款",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【大樹】",
+    "rewards": [
+     {
+      "kind": "coupon",
+      "value": 50,
+      "unit": "元",
+      "quote": "全館滿五百折$50"
+     },
+     {
+      "kind": "coupon",
+      "value": 100,
+      "unit": "元",
+      "quote": "保健品滿千折$100"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 500,
+      "unit": "元",
+      "per": "unclear",
+      "quote": "全館滿五百折$50"
+     },
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "unclear",
+      "quote": "保健品滿千折$100"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "加入大樹官方LINE完成綁定",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【杏一】",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 9,
+      "unit": "折",
+      "quote": "指定品9折"
+     },
+     {
+      "kind": "discount",
+      "value": 199,
+      "unit": "元",
+      "quote": "媽媽首購禮$199優惠"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "加入杏一會員並持好運卡",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【佑全】",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 95,
+      "unit": "折",
+      "quote": "指定商品會員價95折起"
+     },
+     {
+      "kind": "gift",
+      "value": 1,
+      "unit": "份",
+      "quote": "送媽媽大禮包乙份"
+     }
+    ],
+    "min_spends": [],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "份",
+      "per": "campaign",
+      "quote": "孕期限領一份"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "持好運卡消費",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【丁丁】",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 100,
+      "unit": "元",
+      "quote": "持好運卡扣款消費享滿千折百優惠"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1000,
+      "unit": "元",
+      "per": "unclear",
+      "quote": "持好運卡扣款消費享滿千折百優惠"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "持好運卡扣款消費",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "【小北】",
+    "rewards": [
+     {
+      "kind": "discount",
+      "value": 20,
+      "unit": "元",
+      "quote": "200元折20元"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 200,
+      "unit": "元",
+      "per": "txn",
+      "quote": "會員持好運卡單筆享200元折20元"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "",
+    "how": "會員持好運卡",
+    "limited": {
+     "value": "yes",
+     "quote": "數量有限，送完為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "數量有限，送完為止"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}

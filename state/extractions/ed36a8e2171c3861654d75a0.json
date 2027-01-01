@@ -1,0 +1,159 @@
+{
+ "key": "ed36a8e2171c3861654d75a0",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-01T00:54:58+00:00",
+ "title": "MyCard X 悠遊付 新春好禮三重送",
+ "duration_ms": 7426,
+ "cost_usd": 0.069099,
+ "usage": {
+  "input": 2,
+  "output": 1050,
+  "cache_creation": 14404,
+  "cache_read": 4895
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "活動期間，使用悠遊付於MyCard購點可享以下活動一、活動二、活動三優惠！"
+  },
+  "registration": {
+   "value": "not_required",
+   "quote": "活動期間，使用悠遊付錢包或綁定銀行帳戶購點，達指定面額至MyCard會員帳號中，每筆購點享最高8%悠遊付回饋金。"
+  },
+  "subs": [
+   {
+    "name": "活動一:最高8%悠遊付回饋金",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 8,
+      "unit": "%",
+      "quote": "每筆購點享最高8%悠遊付回饋金"
+     }
+    ],
+    "min_spends": [],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "MyCard",
+    "how": "使用悠遊付錢包或綁定銀行帳戶購點",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "活動二:MyCard x 悠遊付 獨家回饋活動",
+    "rewards": [
+     {
+      "kind": "points",
+      "value": 15,
+      "unit": "點",
+      "quote": "即可領取MyCard會員點數15點"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 500,
+      "unit": "點",
+      "per": "txn",
+      "quote": "使用悠遊付單筆購點達500點至MyCard會員帳號中"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 1,
+      "unit": "次",
+      "per": "campaign",
+      "quote": "每一MyCard會員限領1次"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "MyCard",
+    "how": "使用悠遊付單筆購點",
+    "limited": {
+     "value": "yes",
+     "quote": "數量有限，領完為止"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "數量有限，領完為止"
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   },
+   {
+    "name": "活動三:MyCard x 悠遊付 專屬加碼抽獎",
+    "rewards": [
+     {
+      "kind": "other",
+      "value": null,
+      "unit": "other",
+      "quote": "即可享抽獎資格"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 5000,
+      "unit": "點",
+      "per": "unclear",
+      "quote": "最高滿5,000點可享5次抽獎機會"
+     }
+    ],
+    "caps": [],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "MyCard",
+    "how": "使用悠遊付購點",
+    "limited": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "quota": {
+     "seats": null,
+     "quote": ""
+    },
+    "sold_out": [],
+    "rules": [],
+    "reregister": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "order": {
+     "value": "unclear",
+     "quote": ""
+    }
+   }
+  ]
+ }
+}
