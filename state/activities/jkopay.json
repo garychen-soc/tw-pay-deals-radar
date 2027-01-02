@@ -260,7 +260,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "c91b40153e183f6a",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -285,7 +285,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4be8f0876616ffd1",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -338,7 +338,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "a9c64efff570ae50",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -531,7 +531,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "622157f9e2334325",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -874,7 +874,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "22c3daefa3ffd012",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1132,7 +1132,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "70139947d4601450",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1462,7 +1462,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "16d96b555812afb9",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -1728,7 +1728,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "1cdecfc42dfd2255",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2171,7 +2171,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "0f41b25b297c74ba",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2429,7 +2429,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "7fefaf581face361",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2727,7 +2727,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "1816e173dce02776",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2880,7 +2880,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "60930506a43752b0",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -2905,7 +2905,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "518e2774536b335b",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3069,7 +3069,7 @@
    "需登錄或領券，但官方未寫時點"
   ],
   "content_hash": "8f06ddb969597461",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3174,7 +3174,7 @@
      "登記時間:每月1號到5號 00:00 - 23:59"
     ],
     "reregister": "each_period",
-    "reregister_quote": "每月 1 號開放登記當月活動",
+    "reregister_quote": "登記時間:每月1號到5號 00:00 - 23:59",
     "order": "register_before_spend",
     "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
     "quota": null,
@@ -3185,7 +3185,7 @@
       "kind": "percent",
       "value": 30.0,
       "unit": "%",
-      "quote": "滿$100可獲得30%街口幣回饋"
+      "quote": "單筆實際支付滿 $100 可獲得 30% 街口幣回饋"
      }
     ],
     "min_spends": [
@@ -3201,19 +3201,19 @@
       "amount": 50,
       "unit": "元",
       "per": "month",
-      "quote": "每人每月最高回饋 $50 街口幣"
+      "quote": "每人每月最高回饋 $50 街口幣，先拿先贏"
      }
     ],
     "new_users_only": "no",
     "new_users_quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動",
     "where": "指定採買通路 / 品牌",
-    "how": "使用街口支付單筆實際支付滿 $100 可獲得 30% 街口幣回饋",
+    "how": "使用街口支付單筆實際支付滿 $100",
     "limited": "yes",
     "limited_quote": "先拿先贏",
     "sold_out": []
    },
    {
-    "name": "旅遊指定品牌",
+    "name": "Klook/KKday 加碼 5% 回饋",
     "slots": [
      {
       "start": "2027-01-01T00:00:00+08:00",
@@ -3295,11 +3295,10 @@
      }
     ],
     "rules": [
-     "Klook/KKday 加碼 5% 回饋:2027/1/1 - 6/5 每月 1 號至當月 5 號開放登記當月活動",
-     "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動"
+     "Klook/KKday 加碼 5% 回饋:2027/1/1 - 6/5 每月 1 號至當月 5 號開放登記當月活動"
     ],
     "reregister": "each_period",
-    "reregister_quote": "每月 1 號開放登記當月活動",
+    "reregister_quote": "每月 1 號至當月 5 號開放登記當月活動",
     "order": "register_before_spend",
     "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
     "quota": null,
@@ -3319,12 +3318,6 @@
       "unit": "元",
       "per": "txn",
       "quote": "單筆實際支付實際支付金額滿 $1,500 即可享 5% 街口幣回饋"
-     },
-     {
-      "amount": 600,
-      "unit": "元",
-      "per": "txn",
-      "quote": "單筆實際支付實際支付金額滿 $600 即可享 5% 街口幣回饋"
      }
     ],
     "caps": [
@@ -3337,59 +3330,142 @@
     ],
     "new_users_only": "unknown",
     "new_users_quote": "",
-    "where": "「Klook / KKday」",
-    "how": "於街口支付 App 活動頁登記街口幣回饋活動，並於回饋期間至「Klook / KKday」消費使用街口支付付款",
+    "where": "Klook / KKday",
+    "how": "使用街口支付付款",
     "limited": "yes",
     "limited_quote": "回饋上限$20,000/月",
     "sold_out": []
    },
    {
-    "name": "眾多付款優惠｜最高 3.5%回饋",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
+    "name": "即享券加碼 5% 回饋",
+    "slots": [
+     {
+      "start": "2027-01-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomemberday"
+      }
+     },
+     {
+      "start": "2027-02-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomemberday"
+      }
+     },
+     {
+      "start": "2027-03-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomemberday"
+      }
+     },
+     {
+      "start": "2027-04-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomemberday"
+      }
+     },
+     {
+      "start": "2027-05-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomemberday"
+      }
+     },
+     {
+      "start": "2027-06-01T00:00:00+08:00",
+      "end": null,
+      "kind": "opens_at",
+      "origin": "rule",
+      "precision": "day",
+      "holiday_shifted": false,
+      "note": "",
+      "evidence": {
+       "quote": "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動",
+       "url": "https://mkt.jkopay.com/zh-TW/campaign/jkomemberday"
+      }
+     }
+    ],
+    "rules": [
+     "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動"
+    ],
+    "reregister": "each_period",
+    "reregister_quote": "每月 1 號開放登記當月活動",
+    "order": "register_before_spend",
+    "order_quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。",
     "quota": null,
-    "quota_quote": "",
+    "quota_quote": "回饋上限$50,000/月",
     "review": [],
     "rewards": [
      {
       "kind": "percent",
-      "value": 3.5,
+      "value": 5.0,
       "unit": "%",
-      "quote": "於精選通路消費最高享 3.5% 街口幣回饋"
-     },
-     {
-      "kind": "percent",
-      "value": 2.5,
-      "unit": "%",
-      "quote": "享最高 2.5% 街口幣回饋"
-     },
-     {
-      "kind": "percent",
-      "value": 1.0,
-      "unit": "%",
-      "quote": "筆筆享 1% 街口幣回饋無上限"
+      "quote": "單筆實際支付實際支付金額滿 $600 即可享 5% 街口幣回饋"
      }
     ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "no",
-    "new_users_quote": "銀牌會員以上，筆筆享 1% 街口幣回饋無上限",
-    "where": "精選通路",
-    "how": "若選擇使用「台新街口豬富卡」付款",
-    "limited": "unknown",
-    "limited_quote": "",
+    "min_spends": [
+     {
+      "amount": 600,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆實際支付實際支付金額滿 $600 即可享 5% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "month",
+      "quote": "每人每月最高回饋 $50 街口幣"
+     }
+    ],
+    "new_users_only": "unknown",
+    "new_users_quote": "",
+    "where": "即享券專區",
+    "how": "使用街口支付付款",
+    "limited": "yes",
+    "limited_quote": "回饋上限$50,000/月",
     "sold_out": []
    }
   ],
   "title_sold_out": [],
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
-  "content_hash": "28d0794fe17649e8",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "content_hash": "2d93c9105bcaeaa0",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3414,7 +3490,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "caa64783e39dc5ed",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3471,7 +3547,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "9576065c3eca6360",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -3848,7 +3924,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "cbc9f367cea22295",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4132,7 +4208,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "05b341483b296a49",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4345,7 +4421,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "de18125fdc74e061",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4370,7 +4446,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "79b2001702573887",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4628,7 +4704,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "6bfddc3c053d924e",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4653,7 +4729,7 @@
    "條款在合作方網站，未抽取，請點官方頁確認"
   ],
   "content_hash": "4f81ce274bfea9d8",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  },
  {
@@ -4878,7 +4954,7 @@
   "portal_url": "https://mkt.jkopay.com/zh-TW/campaign/newevent",
   "review": [],
   "content_hash": "4b58a750c77a06b1",
-  "observed_at": "2027-01-01T08:50:09+08:00",
+  "observed_at": "2027-01-02T08:50:09+08:00",
   "stale": false
  }
 ]

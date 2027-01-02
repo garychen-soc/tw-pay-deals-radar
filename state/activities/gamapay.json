@@ -49,60 +49,7 @@
   "portal_url": "https://www.gamapay.com.tw/news_list.html",
   "review": [],
   "content_hash": "0fdebca88b57d3f8",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": true
- },
- {
-  "id": "gamapay-ba0075e70e",
-  "provider_id": "gamapay",
-  "provider_name": "橘子支付",
-  "title": "📢 台中市 | 智慧停車無紙化，綁定橘子支付繳費享6折優惠 🚗",
-  "aliases": [],
-  "url": "https://www.gamapay.com.tw/news.html?id=4977",
-  "period_start": null,
-  "period_end": "2026-12-31",
-  "category": "",
-  "terms_source": "official",
-  "external_url": "",
-  "is_offer": "yes",
-  "registration": "not_required",
-  "registration_quote": "綁定橘子支付並設定自動代扣款，每筆享6折優惠！",
-  "offers": [
-   {
-    "name": "",
-    "slots": [],
-    "rules": [],
-    "reregister": "unknown",
-    "reregister_quote": "",
-    "order": "unknown",
-    "order_quote": "",
-    "quota": null,
-    "quota_quote": "",
-    "review": [],
-    "rewards": [
-     {
-      "kind": "discount",
-      "value": 6.0,
-      "unit": "折",
-      "quote": "每筆享6折優惠"
-     }
-    ],
-    "min_spends": [],
-    "caps": [],
-    "new_users_only": "unknown",
-    "new_users_quote": "",
-    "where": "",
-    "how": "綁定橘子支付並設定自動代扣款",
-    "limited": "unknown",
-    "limited_quote": "",
-    "sold_out": []
-   }
-  ],
-  "title_sold_out": [],
-  "portal_url": "https://www.gamapay.com.tw/news_list.html",
-  "review": [],
-  "content_hash": "f45b5e9825514020",
-  "observed_at": "2026-12-31T09:17:23+08:00",
-  "stale": true
+  "observed_at": "2027-01-02T08:50:09+08:00",
+  "stale": false
  }
 ]

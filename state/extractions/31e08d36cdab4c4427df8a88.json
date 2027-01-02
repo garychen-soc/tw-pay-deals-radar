@@ -1,0 +1,260 @@
+{
+ "key": "31e08d36cdab4c4427df8a88",
+ "prompt_version": "2026-11-10.2",
+ "model": "sonnet",
+ "created_at": "2027-01-02T00:52:10+00:00",
+ "title": "街口 5 號會員日",
+ "duration_ms": 10233,
+ "cost_usd": 0.114442,
+ "usage": {
+  "input": 2,
+  "output": 1965,
+  "cache_creation": 23697,
+  "cache_read": 0
+ },
+ "output": {
+  "is_offer": {
+   "value": "yes",
+   "quote": "滿$100可獲得30%街口幣回饋"
+  },
+  "registration": {
+   "value": "required",
+   "quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。"
+  },
+  "subs": [
+   {
+    "name": "登記最高拿 $50街口幣",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 30,
+      "unit": "%",
+      "quote": "單筆實際支付滿 $100 可獲得 30% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆實際支付滿 $100 可獲得 30% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "month",
+      "quote": "每人每月最高回饋 $50 街口幣，先拿先贏"
+     }
+    ],
+    "new_users_only": {
+     "value": "no",
+     "quote": "當月 1 號起不分會員等級可登記會員日街口幣回饋活動"
+    },
+    "where": "指定採買通路 / 品牌",
+    "how": "使用街口支付單筆實際支付滿 $100",
+    "limited": {
+     "value": "yes",
+     "quote": "先拿先贏"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "回饋金額有限，先拿先贏"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "登記時間:每月1號到5號 00:00 - 23:59",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": null,
+       "day": 1,
+       "hour": 0,
+       "minute": 0
+      },
+      "end": {
+       "year": null,
+       "month": null,
+       "day": 5,
+       "hour": 23,
+       "minute": 59
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "登記時間:每月1號到5號 00:00 - 23:59"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。"
+    }
+   },
+   {
+    "name": "Klook/KKday 加碼 5% 回饋",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5,
+      "unit": "%",
+      "quote": "單筆實際支付實際支付金額滿 $1,500 即可享 5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 1500,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆實際支付實際支付金額滿 $1,500 即可享 5% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 100,
+      "unit": "元",
+      "per": "month",
+      "quote": "每人每月最高回饋 $100 街口幣"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "Klook / KKday",
+    "how": "使用街口支付付款",
+    "limited": {
+     "value": "yes",
+     "quote": "回饋上限$20,000/月"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "回饋上限$20,000/月"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "Klook/KKday 加碼 5% 回饋:2027/1/1 - 6/5 每月 1 號至當月 5 號開放登記當月活動",
+      "kind": "range",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": null,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": {
+       "year": null,
+       "month": null,
+       "day": 5,
+       "hour": null,
+       "minute": null
+      },
+      "days_of_month": [],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "每月 1 號至當月 5 號開放登記當月活動"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。"
+    }
+   },
+   {
+    "name": "即享券加碼 5% 回饋",
+    "rewards": [
+     {
+      "kind": "percent",
+      "value": 5,
+      "unit": "%",
+      "quote": "單筆實際支付實際支付金額滿 $600 即可享 5% 街口幣回饋"
+     }
+    ],
+    "min_spends": [
+     {
+      "amount": 600,
+      "unit": "元",
+      "per": "txn",
+      "quote": "單筆實際支付實際支付金額滿 $600 即可享 5% 街口幣回饋"
+     }
+    ],
+    "caps": [
+     {
+      "amount": 50,
+      "unit": "元",
+      "per": "month",
+      "quote": "每人每月最高回饋 $50 街口幣"
+     }
+    ],
+    "new_users_only": {
+     "value": "unclear",
+     "quote": ""
+    },
+    "where": "即享券專區",
+    "how": "使用街口支付付款",
+    "limited": {
+     "value": "yes",
+     "quote": "回饋上限$50,000/月"
+    },
+    "quota": {
+     "seats": null,
+     "quote": "回饋上限$50,000/月"
+    },
+    "sold_out": [],
+    "rules": [
+     {
+      "quote": "即享券加碼 5% 回饋:2027/1/1 - 6/30 每月 1 號開放登記當月活動",
+      "kind": "opens_at",
+      "is_example": false,
+      "holiday": "none",
+      "start": {
+       "year": null,
+       "month": null,
+       "day": 1,
+       "hour": null,
+       "minute": null
+      },
+      "end": null,
+      "days_of_month": [
+       1
+      ],
+      "nth": null,
+      "weekday": null,
+      "dates": [],
+      "open_time": null,
+      "close_time": null,
+      "end_of_month": false
+     }
+    ],
+    "reregister": {
+     "value": "each_period",
+     "quote": "每月 1 號開放登記當月活動"
+    },
+    "order": {
+     "value": "register_before_spend",
+     "quote": "需先至「街口支付」活動頁登記參與回饋活動，付款時才得獲得回饋。"
+    }
+   }
+  ]
+ }
+}
